@@ -272,95 +272,178 @@ DESCRIPTION:TAGESZIEL: Ich kann zu einer IP-Adresse mit Subnetzmaske Netzad
  s lösen\; Begriffe laut in eigenen Worten erklären (keine Karteikarten).
 END:VEVENT
 BEGIN:VEVENT
-UID:a52e014ccd9e16103cca9e0ff19d534c@lernplan-hs26
-DTSTAMP:20261023T120000Z
-DTSTART;TZID=Europe/Zurich:20261119T134000
-DTEND;TZID=Europe/Zurich:20261119T142000
-SUMMARY:Lernen wmt: LE13 Nutzwertanalyse: Folien wmt_LE13 durchgehen (Vorge
- hen!)\, dann Foodtruck-Fall: 3 Angebote\, 4–5 Kriterien\, Gewichtung = 1
- 00 %\, Bewertung 1–10\, Nutzwert berechnen
-DESCRIPTION:TAGESZIEL: Ich kann eine Nutzwertanalyse selbst aufbauen und be
- i SWOT sicher zwischen internen und externen Faktoren unterscheiden.\n\nTo
- -do heute:\n☐ LE13 Nutzwertanalyse: Folien wmt_LE13 durchgehen (Vorgehen
- !)\, dann Foodtruck-Fall: 3 Angebote\, 4–5 Kriterien\, Gewichtung = 100 
- %\, Bewertung 1–10\, Nutzwert berechnen\n☐ LE10 SWOT: Aufgabenblatt wm
- t_LE10_Aufgabe\, Aufgabe 1 (Malerei Wiesel) – Stärken/Schwächen (inter
- n) vs. Chancen/Gefahren (extern)\n\nSo lernen: Methode an einem eigenen Be
- ispiel durchspielen (z.B. Foodtruck HERBY)\, dann formative Prüfung der L
- E.
-END:VEVENT
-BEGIN:VEVENT
-UID:70ed0d855e82f053f49dbb6ba1c4e0a1@lernplan-hs26
-DTSTAMP:20261023T120000Z
-DTSTART;TZID=Europe/Zurich:20261119T143000
-DTEND;TZID=Europe/Zurich:20261119T150000
-SUMMARY:Lernen wmt: LE10 SWOT: Aufgabenblatt wmt_LE10_Aufgabe\, Aufgabe 1 (
- Malerei Wiesel) – Stärken/Schwächen (intern) vs. Chancen/Gefahren (ext
- ern)
-DESCRIPTION:TAGESZIEL: Ich kann eine Nutzwertanalyse selbst aufbauen und be
- i SWOT sicher zwischen internen und externen Faktoren unterscheiden.\n\nTo
- -do heute:\n☐ LE13 Nutzwertanalyse: Folien wmt_LE13 durchgehen (Vorgehen
- !)\, dann Foodtruck-Fall: 3 Angebote\, 4–5 Kriterien\, Gewichtung = 100 
- %\, Bewertung 1–10\, Nutzwert berechnen\n☐ LE10 SWOT: Aufgabenblatt wm
- t_LE10_Aufgabe\, Aufgabe 1 (Malerei Wiesel) – Stärken/Schwächen (inter
- n) vs. Chancen/Gefahren (extern)\n\nSo lernen: Methode an einem eigenen Be
- ispiel durchspielen (z.B. Foodtruck HERBY)\, dann formative Prüfung der L
- E.
-END:VEVENT
-BEGIN:VEVENT
 UID:e02a2d69e2d729298b3453f1375abd89@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261120T083000
 DTEND;TZID=Europe/Zurich:20261120T093000
 SUMMARY:Lernen krecht: Grundlagen & juristische Methodik (LC S. 19–35\, 1
  54–195)
-DESCRIPTION:TAGESZIEL: Ich kenne den Aufbau der Rechtsordnung und kann eine
- n einfachen Vertragsfall mit dem OR lösen.\n\nTo-do heute:\n☐ Grundlage
- n & juristische Methodik (LC S. 19–35\, 154–195)\n☐ Vertragsrecht: Z
- ustandekommen\, Mängel\, Erfüllung (LC S. 36–48) + einen Fall mit OR l
- ösen\n\nSo lernen: Fall lösen mit OR/ZGB in der Hand\; Zusammenfassung +
-  Legal Controlling. Quizfragen aus dem Unterricht nutzen.
+DESCRIPTION:TAGESZIEL: Grundlagen Recht (Block 1). Rest auf Mo 23.11. versc
+ hoben.\n\nTo-do heute:\n☐ Grundlagen & juristische Methodik ✓\n☐ Ver
+ tragsrecht + Banken-Lücken → Mo 23.11.\n\nSo lernen: Fall lösen mit OR
+ /ZGB in der Hand\; Zusammenfassung + Legal Controlling. Quizfragen aus dem
+  Unterricht nutzen.
 END:VEVENT
 BEGIN:VEVENT
-UID:90dd5c18efa31b021e9f0c3e05d45c58@lernplan-hs26
+UID:81d094b536385f4f9143449684a3cb4e@lernplan-hs26
 DTSTAMP:20261023T120000Z
-DTSTART;TZID=Europe/Zurich:20261120T094500
-DTEND;TZID=Europe/Zurich:20261120T104500
-SUMMARY:Lernen krecht: Vertragsrecht: Zustandekommen\, Mängel\, Erfüllung
-  (LC S. 36–48) + einen Fall mit OR lösen
-DESCRIPTION:TAGESZIEL: Ich kenne den Aufbau der Rechtsordnung und kann eine
- n einfachen Vertragsfall mit dem OR lösen.\n\nTo-do heute:\n☐ Grundlage
- n & juristische Methodik (LC S. 19–35\, 154–195)\n☐ Vertragsrecht: Z
- ustandekommen\, Mängel\, Erfüllung (LC S. 36–48) + einen Fall mit OR l
- ösen\n\nSo lernen: Fall lösen mit OR/ZGB in der Hand\; Zusammenfassung +
-  Legal Controlling. Quizfragen aus dem Unterricht nutzen.
+DTSTART;TZID=Europe/Zurich:20261123T103000
+DTEND;TZID=Europe/Zurich:20261123T113000
+SUMMARY:Lernen krecht: Recht: die 10 Kontrollfragen zu Grundlagen & Methodi
+ k beantworten (Erklärbilder vom 20.11. als Hilfe)\, dann mit Kurztest 1 v
+ ergleichen (Ordner Krecht › 02. … › Kurztest 1. Vorlesung)
+DESCRIPTION:TAGESZIEL: Nachholtag: Recht-Grundlagen & Vertragsrecht I sitze
+ n\, Nutzwertanalyse & SWOT kann ich anwenden\, Banken-Lücken geschlossen\
+ , beor-Folien fertig.\n\nTo-do heute:\n☐ Recht: die 10 Kontrollfragen zu
+  Grundlagen & Methodik beantworten (Erklärbilder vom 20.11. als Hilfe)\, 
+ dann mit Kurztest 1 vergleichen (Ordner Krecht › 02. … › Kurztest 1.
+  Vorlesung)\n☐ Recht: Vertragsrecht I – Folien «Verträge verhandeln 
+ und abschliessen» (Ordner 01) durchgehen\, dann Kurztest 2 (Vertragsrecht
+  I) ohne Lösung beantworten und vergleichen\n☐ WING (von Do): LE13 Nutz
+ wertanalyse – Folien durchgehen\, dann Foodtruck-Fall: 3 Angebote\, 4–
+ 5 Kriterien\, Gewichte = 100 %\, Bewertung 1–10\, Nutzwert\n☐ WING (vo
+ n Do): LE10 SWOT – Aufgabe 1 Malerei Wiesel: Stärken/Schwächen (intern
+ ) vs. Chancen/Gefahren (extern)\n☐ BWL (von Fr): Banken-Lücken – Kred
+ itsicherheiten (Faustpfand/Lombard\, Belehnung 80 %\, einfache vs. Solidar
+ bürgschaft)\, aktiv/passiv/indifferent\, Hypothekenrechnung mit 800'000 /
+  20 % EK selbst rechnen\, Begriffsliste Banken_Wertpapiere\n☐ beor-Präs
+ entation 30.11.: Folien fertigstellen (Auftrag: Beor › Gruppenarbeit_beo
+ r_HS26.pdf)\n\nSo lernen: Fall lösen mit OR/ZGB in der Hand\; Zusammenfas
+ sung + Legal Controlling. Quizfragen aus dem Unterricht nutzen.
 END:VEVENT
 BEGIN:VEVENT
-UID:f4793c1427d72c7a1333203d23a3ffa6@lernplan-hs26
+UID:5dcebfca66164d17ac24d98aad5c156d@lernplan-hs26
 DTSTAMP:20261023T120000Z
-DTSTART;TZID=Europe/Zurich:20261120T110000
-DTEND;TZID=Europe/Zurich:20261120T120000
-SUMMARY:Lernen kbwl: Banken-Lücken aus formativem Test: Kreditsicherheiten
-  (Faustpfand/Lombard\, Belehnungsgrenzen\, einfache vs. Solidarbürgschaft
- )\, Bankbilanz aktiv/passiv/indifferent\, Tragbarkeitsrechnung Hypothek no
- chmals rechnen · Begriffsliste Banken_Wertpapiere
-DESCRIPTION:TAGESZIEL: Ich kenne den Aufbau der Rechtsordnung und kann eine
- n einfachen Vertragsfall mit dem OR lösen.\n\nTo-do heute:\n☐ Grundlage
- n & juristische Methodik (LC S. 19–35\, 154–195)\n☐ Vertragsrecht: Z
- ustandekommen\, Mängel\, Erfüllung (LC S. 36–48) + einen Fall mit OR l
- ösen\n\nSo lernen: Aufgaben/formative Tests lösen\; Begriffe laut in eig
- enen Worten erklären (keine Karteikarten).
+DTSTART;TZID=Europe/Zurich:20261123T114000
+DTEND;TZID=Europe/Zurich:20261123T124000
+SUMMARY:Lernen krecht: Recht: Vertragsrecht I – Folien «Verträge verhan
+ deln und abschliessen» (Ordner 01) durchgehen\, dann Kurztest 2 (Vertrags
+ recht I) ohne Lösung beantworten und vergleichen
+DESCRIPTION:TAGESZIEL: Nachholtag: Recht-Grundlagen & Vertragsrecht I sitze
+ n\, Nutzwertanalyse & SWOT kann ich anwenden\, Banken-Lücken geschlossen\
+ , beor-Folien fertig.\n\nTo-do heute:\n☐ Recht: die 10 Kontrollfragen zu
+  Grundlagen & Methodik beantworten (Erklärbilder vom 20.11. als Hilfe)\, 
+ dann mit Kurztest 1 vergleichen (Ordner Krecht › 02. … › Kurztest 1.
+  Vorlesung)\n☐ Recht: Vertragsrecht I – Folien «Verträge verhandeln 
+ und abschliessen» (Ordner 01) durchgehen\, dann Kurztest 2 (Vertragsrecht
+  I) ohne Lösung beantworten und vergleichen\n☐ WING (von Do): LE13 Nutz
+ wertanalyse – Folien durchgehen\, dann Foodtruck-Fall: 3 Angebote\, 4–
+ 5 Kriterien\, Gewichte = 100 %\, Bewertung 1–10\, Nutzwert\n☐ WING (vo
+ n Do): LE10 SWOT – Aufgabe 1 Malerei Wiesel: Stärken/Schwächen (intern
+ ) vs. Chancen/Gefahren (extern)\n☐ BWL (von Fr): Banken-Lücken – Kred
+ itsicherheiten (Faustpfand/Lombard\, Belehnung 80 %\, einfache vs. Solidar
+ bürgschaft)\, aktiv/passiv/indifferent\, Hypothekenrechnung mit 800'000 /
+  20 % EK selbst rechnen\, Begriffsliste Banken_Wertpapiere\n☐ beor-Präs
+ entation 30.11.: Folien fertigstellen (Auftrag: Beor › Gruppenarbeit_beo
+ r_HS26.pdf)\n\nSo lernen: Fall lösen mit OR/ZGB in der Hand\; Zusammenfas
+ sung + Legal Controlling. Quizfragen aus dem Unterricht nutzen.
 END:VEVENT
 BEGIN:VEVENT
-UID:5e0a2470e41653e1c316ad1abc26969b@lernplan-hs26
+UID:f5d8ddccc32c93167a365a3e223838f6@lernplan-hs26
 DTSTAMP:20261023T120000Z
-DTSTART;TZID=Europe/Zurich:20261123T173000
-DTEND;TZID=Europe/Zurich:20261123T183000
-SUMMARY:Lernen beor: Präsentation: Folien fertigstellen
-DESCRIPTION:TAGESZIEL: Meine Präsentationsfolien für den 30.11. sind fert
- ig.\n\nTo-do heute:\n☐ Präsentation: Folien fertigstellen\n\nSo lernen:
-  Kapitel der Zusammenfassung durchgehen und mit eigenem Beispiel (Hotelkü
- che/Foodtruck) verknüpfen.
+DTSTART;TZID=Europe/Zurich:20261123T132000
+DTEND;TZID=Europe/Zurich:20261123T140000
+SUMMARY:Lernen wmt: WING (von Do): LE13 Nutzwertanalyse – Folien durchgeh
+ en\, dann Foodtruck-Fall: 3 Angebote\, 4–5 Kriterien\, Gewichte = 100 %\
+ , Bewertung 1–10\, Nutzwert
+DESCRIPTION:TAGESZIEL: Nachholtag: Recht-Grundlagen & Vertragsrecht I sitze
+ n\, Nutzwertanalyse & SWOT kann ich anwenden\, Banken-Lücken geschlossen\
+ , beor-Folien fertig.\n\nTo-do heute:\n☐ Recht: die 10 Kontrollfragen zu
+  Grundlagen & Methodik beantworten (Erklärbilder vom 20.11. als Hilfe)\, 
+ dann mit Kurztest 1 vergleichen (Ordner Krecht › 02. … › Kurztest 1.
+  Vorlesung)\n☐ Recht: Vertragsrecht I – Folien «Verträge verhandeln 
+ und abschliessen» (Ordner 01) durchgehen\, dann Kurztest 2 (Vertragsrecht
+  I) ohne Lösung beantworten und vergleichen\n☐ WING (von Do): LE13 Nutz
+ wertanalyse – Folien durchgehen\, dann Foodtruck-Fall: 3 Angebote\, 4–
+ 5 Kriterien\, Gewichte = 100 %\, Bewertung 1–10\, Nutzwert\n☐ WING (vo
+ n Do): LE10 SWOT – Aufgabe 1 Malerei Wiesel: Stärken/Schwächen (intern
+ ) vs. Chancen/Gefahren (extern)\n☐ BWL (von Fr): Banken-Lücken – Kred
+ itsicherheiten (Faustpfand/Lombard\, Belehnung 80 %\, einfache vs. Solidar
+ bürgschaft)\, aktiv/passiv/indifferent\, Hypothekenrechnung mit 800'000 /
+  20 % EK selbst rechnen\, Begriffsliste Banken_Wertpapiere\n☐ beor-Präs
+ entation 30.11.: Folien fertigstellen (Auftrag: Beor › Gruppenarbeit_beo
+ r_HS26.pdf)\n\nSo lernen: Methode an einem eigenen Beispiel durchspielen (
+ z.B. Foodtruck HERBY)\, dann formative Prüfung der LE.
+END:VEVENT
+BEGIN:VEVENT
+UID:a1c7cc6ce04e3f1fb9db0f72709a6169@lernplan-hs26
+DTSTAMP:20261023T120000Z
+DTSTART;TZID=Europe/Zurich:20261123T140500
+DTEND;TZID=Europe/Zurich:20261123T143500
+SUMMARY:Lernen wmt: WING (von Do): LE10 SWOT – Aufgabe 1 Malerei Wiesel: 
+ Stärken/Schwächen (intern) vs. Chancen/Gefahren (extern)
+DESCRIPTION:TAGESZIEL: Nachholtag: Recht-Grundlagen & Vertragsrecht I sitze
+ n\, Nutzwertanalyse & SWOT kann ich anwenden\, Banken-Lücken geschlossen\
+ , beor-Folien fertig.\n\nTo-do heute:\n☐ Recht: die 10 Kontrollfragen zu
+  Grundlagen & Methodik beantworten (Erklärbilder vom 20.11. als Hilfe)\, 
+ dann mit Kurztest 1 vergleichen (Ordner Krecht › 02. … › Kurztest 1.
+  Vorlesung)\n☐ Recht: Vertragsrecht I – Folien «Verträge verhandeln 
+ und abschliessen» (Ordner 01) durchgehen\, dann Kurztest 2 (Vertragsrecht
+  I) ohne Lösung beantworten und vergleichen\n☐ WING (von Do): LE13 Nutz
+ wertanalyse – Folien durchgehen\, dann Foodtruck-Fall: 3 Angebote\, 4–
+ 5 Kriterien\, Gewichte = 100 %\, Bewertung 1–10\, Nutzwert\n☐ WING (vo
+ n Do): LE10 SWOT – Aufgabe 1 Malerei Wiesel: Stärken/Schwächen (intern
+ ) vs. Chancen/Gefahren (extern)\n☐ BWL (von Fr): Banken-Lücken – Kred
+ itsicherheiten (Faustpfand/Lombard\, Belehnung 80 %\, einfache vs. Solidar
+ bürgschaft)\, aktiv/passiv/indifferent\, Hypothekenrechnung mit 800'000 /
+  20 % EK selbst rechnen\, Begriffsliste Banken_Wertpapiere\n☐ beor-Präs
+ entation 30.11.: Folien fertigstellen (Auftrag: Beor › Gruppenarbeit_beo
+ r_HS26.pdf)\n\nSo lernen: Methode an einem eigenen Beispiel durchspielen (
+ z.B. Foodtruck HERBY)\, dann formative Prüfung der LE.
+END:VEVENT
+BEGIN:VEVENT
+UID:64b1ff22b2d935f4971fca7b3be0c510@lernplan-hs26
+DTSTAMP:20261023T120000Z
+DTSTART;TZID=Europe/Zurich:20261123T144500
+DTEND;TZID=Europe/Zurich:20261123T154500
+SUMMARY:Lernen kbwl: BWL (von Fr): Banken-Lücken – Kreditsicherheiten (F
+ austpfand/Lombard\, Belehnung 80 %\, einfache vs. Solidarbürgschaft)\, ak
+ tiv/passiv/indifferent\, Hypothekenrechnung mit 800'000 / 20 % EK selbst r
+ echnen\, Begriffsliste Banken_Wertpapiere
+DESCRIPTION:TAGESZIEL: Nachholtag: Recht-Grundlagen & Vertragsrecht I sitze
+ n\, Nutzwertanalyse & SWOT kann ich anwenden\, Banken-Lücken geschlossen\
+ , beor-Folien fertig.\n\nTo-do heute:\n☐ Recht: die 10 Kontrollfragen zu
+  Grundlagen & Methodik beantworten (Erklärbilder vom 20.11. als Hilfe)\, 
+ dann mit Kurztest 1 vergleichen (Ordner Krecht › 02. … › Kurztest 1.
+  Vorlesung)\n☐ Recht: Vertragsrecht I – Folien «Verträge verhandeln 
+ und abschliessen» (Ordner 01) durchgehen\, dann Kurztest 2 (Vertragsrecht
+  I) ohne Lösung beantworten und vergleichen\n☐ WING (von Do): LE13 Nutz
+ wertanalyse – Folien durchgehen\, dann Foodtruck-Fall: 3 Angebote\, 4–
+ 5 Kriterien\, Gewichte = 100 %\, Bewertung 1–10\, Nutzwert\n☐ WING (vo
+ n Do): LE10 SWOT – Aufgabe 1 Malerei Wiesel: Stärken/Schwächen (intern
+ ) vs. Chancen/Gefahren (extern)\n☐ BWL (von Fr): Banken-Lücken – Kred
+ itsicherheiten (Faustpfand/Lombard\, Belehnung 80 %\, einfache vs. Solidar
+ bürgschaft)\, aktiv/passiv/indifferent\, Hypothekenrechnung mit 800'000 /
+  20 % EK selbst rechnen\, Begriffsliste Banken_Wertpapiere\n☐ beor-Präs
+ entation 30.11.: Folien fertigstellen (Auftrag: Beor › Gruppenarbeit_beo
+ r_HS26.pdf)\n\nSo lernen: Aufgaben/formative Tests lösen\; Begriffe laut 
+ in eigenen Worten erklären (keine Karteikarten).
+END:VEVENT
+BEGIN:VEVENT
+UID:810f373fae2559f63aa5acb2d766ea6d@lernplan-hs26
+DTSTAMP:20261023T120000Z
+DTSTART;TZID=Europe/Zurich:20261123T155500
+DTEND;TZID=Europe/Zurich:20261123T170000
+SUMMARY:Lernen beor: beor-Präsentation 30.11.: Folien fertigstellen (Auftr
+ ag: Beor › Gruppenarbeit_beor_HS26.pdf)
+DESCRIPTION:TAGESZIEL: Nachholtag: Recht-Grundlagen & Vertragsrecht I sitze
+ n\, Nutzwertanalyse & SWOT kann ich anwenden\, Banken-Lücken geschlossen\
+ , beor-Folien fertig.\n\nTo-do heute:\n☐ Recht: die 10 Kontrollfragen zu
+  Grundlagen & Methodik beantworten (Erklärbilder vom 20.11. als Hilfe)\, 
+ dann mit Kurztest 1 vergleichen (Ordner Krecht › 02. … › Kurztest 1.
+  Vorlesung)\n☐ Recht: Vertragsrecht I – Folien «Verträge verhandeln 
+ und abschliessen» (Ordner 01) durchgehen\, dann Kurztest 2 (Vertragsrecht
+  I) ohne Lösung beantworten und vergleichen\n☐ WING (von Do): LE13 Nutz
+ wertanalyse – Folien durchgehen\, dann Foodtruck-Fall: 3 Angebote\, 4–
+ 5 Kriterien\, Gewichte = 100 %\, Bewertung 1–10\, Nutzwert\n☐ WING (vo
+ n Do): LE10 SWOT – Aufgabe 1 Malerei Wiesel: Stärken/Schwächen (intern
+ ) vs. Chancen/Gefahren (extern)\n☐ BWL (von Fr): Banken-Lücken – Kred
+ itsicherheiten (Faustpfand/Lombard\, Belehnung 80 %\, einfache vs. Solidar
+ bürgschaft)\, aktiv/passiv/indifferent\, Hypothekenrechnung mit 800'000 /
+  20 % EK selbst rechnen\, Begriffsliste Banken_Wertpapiere\n☐ beor-Präs
+ entation 30.11.: Folien fertigstellen (Auftrag: Beor › Gruppenarbeit_beo
+ r_HS26.pdf)\n\nSo lernen: Kapitel der Zusammenfassung durchgehen und mit e
+ igenem Beispiel (Hotelküche/Foodtruck) verknüpfen.
 END:VEVENT
 BEGIN:VEVENT
 UID:66588c6c71d210ee16b03f812779eae2@lernplan-hs26
@@ -2185,37 +2268,45 @@ DESCRIPTION:To-do:\n☐ Ordner 06_05_IP-Subnetting: Folien 01_Grundlagen-IP
  ch Ordner 07: OSI-Layer kurz überfliegen (Vorlesung heute Abend)
 END:VEVENT
 BEGIN:VEVENT
-UID:797288f61542d5c0bee7fe2e4a6dd344@lernplan-hs26
+UID:28f2ff8361e017978b865f66e5546a04@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
-SUMMARY:Ziel WING-Methoden: Ich kann eine Nutzwertanalyse selbst aufbauen u
- nd bei SWOT sicher zwischen internen und externen Faktoren unterscheiden.
-DESCRIPTION:To-do:\n☐ LE13 Nutzwertanalyse: Folien wmt_LE13 durchgehen (V
- orgehen!)\, dann Foodtruck-Fall: 3 Angebote\, 4–5 Kriterien\, Gewichtung
-  = 100 %\, Bewertung 1–10\, Nutzwert berechnen\n☐ LE10 SWOT: Aufgabenb
- latt wmt_LE10_Aufgabe\, Aufgabe 1 (Malerei Wiesel) – Stärken/Schwächen
-  (intern) vs. Chancen/Gefahren (extern)
+SUMMARY:Ziel WING-Methoden: Verschoben auf Mo 23.11.
+DESCRIPTION:To-do:\n☐ → siehe Mo 23.11.
 END:VEVENT
 BEGIN:VEVENT
-UID:e1af3237af6bf572335c3eebb23c56bb@lernplan-hs26
+UID:ddeae57821362dc368650cf26680b739@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
-SUMMARY:Ziel Konvergenz Recht: Ich kenne den Aufbau der Rechtsordnung und k
- ann einen einfachen Vertragsfall mit dem OR lösen.
-DESCRIPTION:To-do:\n☐ Grundlagen & juristische Methodik (LC S. 19–35\, 
- 154–195)\n☐ Vertragsrecht: Zustandekommen\, Mängel\, Erfüllung (LC S
- . 36–48) + einen Fall mit OR lösen
+SUMMARY:Ziel Konvergenz Recht: Grundlagen Recht (Block 1). Rest auf Mo 23.1
+ 1. verschoben.
+DESCRIPTION:To-do:\n☐ Grundlagen & juristische Methodik ✓\n☐ Vertrags
+ recht + Banken-Lücken → Mo 23.11.
 END:VEVENT
 BEGIN:VEVENT
-UID:ea0e7a109bc1d20bc8bdcd6fa07668e1@lernplan-hs26
+UID:b2e85359167e130416dbf310da3b802c@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
-SUMMARY:Ziel Betriebsorganisation: Meine Präsentationsfolien für den 30.1
- 1. sind fertig.
-DESCRIPTION:To-do:\n☐ Präsentation: Folien fertigstellen
+SUMMARY:Ziel Nachholtag: Nachholtag: Recht-Grundlagen & Vertragsrecht I sit
+ zen\, Nutzwertanalyse & SWOT kann ich anwenden\, Banken-Lücken geschlosse
+ n\, beor-Folien fertig.
+DESCRIPTION:To-do:\n☐ Recht: die 10 Kontrollfragen zu Grundlagen & Method
+ ik beantworten (Erklärbilder vom 20.11. als Hilfe)\, dann mit Kurztest 1 
+ vergleichen (Ordner Krecht › 02. … › Kurztest 1. Vorlesung)\n☐ Rec
+ ht: Vertragsrecht I – Folien «Verträge verhandeln und abschliessen» (
+ Ordner 01) durchgehen\, dann Kurztest 2 (Vertragsrecht I) ohne Lösung bea
+ ntworten und vergleichen\n☐ WING (von Do): LE13 Nutzwertanalyse – Foli
+ en durchgehen\, dann Foodtruck-Fall: 3 Angebote\, 4–5 Kriterien\, Gewich
+ te = 100 %\, Bewertung 1–10\, Nutzwert\n☐ WING (von Do): LE10 SWOT –
+  Aufgabe 1 Malerei Wiesel: Stärken/Schwächen (intern) vs. Chancen/Gefahr
+ en (extern)\n☐ BWL (von Fr): Banken-Lücken – Kreditsicherheiten (Faus
+ tpfand/Lombard\, Belehnung 80 %\, einfache vs. Solidarbürgschaft)\, aktiv
+ /passiv/indifferent\, Hypothekenrechnung mit 800'000 / 20 % EK selbst rech
+ nen\, Begriffsliste Banken_Wertpapiere\n☐ beor-Präsentation 30.11.: Fol
+ ien fertigstellen (Auftrag: Beor › Gruppenarbeit_beor_HS26.pdf)
 END:VEVENT
 BEGIN:VEVENT
 UID:7cc2b6ad65bbaf20b619abd73cec2b8e@lernplan-hs26
