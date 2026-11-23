@@ -1240,14 +1240,18 @@ DESCRIPTION:Kennzahlen Bilanz-/Erfolgsanalyse\n\nSo lernen: Aufgaben/format
  karten).\n\nLernziel nachher im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
-UID:047f5bdc14d1f7a575878a88a4a03596@lernplan-hs26
+UID:0c254d35fa26a6b5e567718521f75a30@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261229T144500
 DTEND;TZID=Europe/Zurich:20261229T154500
-SUMMARY:Lernen wmt: Repetition LE08–10
-DESCRIPTION:Repetition LE08–10\n\nSo lernen: Methode an einem eigenen Bei
- spiel durchspielen (z.B. Foodtruck HERBY)\, dann formative Prüfung der LE
- .\n\nLernziel nachher im Tracker abhaken.
+SUMMARY:Lernen wmt: Repetition LE08–10 · Fokus Lücken vom 23.11.: SWOT-
+ Strategien (SO/WO/ST/WT) konkret formulieren\, Benchmark = Vergleich mit d
+ en Besten\, Reifegradmodell (Stufen\, Ist-/Soll-Reifegrad)
+DESCRIPTION:Repetition LE08–10 · Fokus Lücken vom 23.11.: SWOT-Strategi
+ en (SO/WO/ST/WT) konkret formulieren\, Benchmark = Vergleich mit den Beste
+ n\, Reifegradmodell (Stufen\, Ist-/Soll-Reifegrad)\n\nSo lernen: Methode a
+ n einem eigenen Beispiel durchspielen (z.B. Foodtruck HERBY)\, dann format
+ ive Prüfung der LE.\n\nLernziel nachher im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
 UID:fc63857995b03886d8c9679a8e2bbc6c@lernplan-hs26
