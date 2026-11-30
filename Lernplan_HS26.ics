@@ -677,6 +677,21 @@ DESCRIPTION:TAGESZIEL: Mein Teil vom Marketingplan (Mitbewerberanalyse) ist
  rchgang wieder. Ca. 30 Fragen pro Block.
 END:VEVENT
 BEGIN:VEVENT
+UID:abe8e6cc1d7dd88ef50dd08e2c12d663@lernplan-hs26
+DTSTAMP:20261023T120000Z
+DTSTART;TZID=Europe/Zurich:20261204T110000
+DTEND;TZID=Europe/Zurich:20261204T114500
+SUMMARY:Lernen kbwl: BWL Banken-Mini-Repetition (Lücken 30.11.): aktiv/pas
+ siv/indifferent nochmals zuordnen · 4 Zinsfaktoren (Fristigkeit\, Bonitä
+ t\, Verfügbarkeit\, Marktverhältnisse) · Hypothekenrechnung: Zins immer
+  auf den Hypothekenbetrag\, nicht auf den Hauspreis!
+DESCRIPTION:TAGESZIEL: Mein Teil vom Marketingplan (Mitbewerberanalyse) ist
+  fertig geschrieben.\n\nTo-do heute:\n☐ Marketingplan: eigenen Teil fert
+ igstellen\n☐ 333 Fragen Nr. 1–52 (falls noch offen)\, Fehler notieren\
+ n\nSo lernen: Aufgaben/formative Tests lösen\; Begriffe laut in eigenen W
+ orten erklären (keine Karteikarten).
+END:VEVENT
+BEGIN:VEVENT
 UID:99cb39fc5fa8e91c52583a8282b727e6@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261207T083000
