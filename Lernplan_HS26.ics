@@ -538,381 +538,379 @@ DESCRIPTION:TAGESZIEL: Ich kann Haftpflicht (inkl. Produkthaftpflicht) und
  ntrolling. Quizfragen aus dem Unterricht nutzen.
 END:VEVENT
 BEGIN:VEVENT
-UID:b594695645f3608a4ce40b5a51161ad1@lernplan-hs26
-DTSTAMP:20261023T120000Z
-DTSTART;TZID=Europe/Zurich:20261201T083000
-DTEND;TZID=Europe/Zurich:20261201T093000
-SUMMARY:Lernen krw: AG & GmbH: Gewinnverwendung\, Reserven
-DESCRIPTION:TAGESZIEL: Ich kann Abschlüsse bei AG/GmbH\, Abschreibungen un
- d Rechnungsabgrenzungen buchen.\n\nTo-do heute:\n☐ AG & GmbH: Gewinnverw
- endung\, Reserven\n☐ Abschreibungen & Verluste aus Forderungen\n☐ Rech
- nungsabgrenzungen & Rückstellungen\; Abendtest: 5 Aufgaben\n☐ Nachholen
-  vom 15./17.11.: Kap. 21 Einzelunternehmung (21.01\, 21.02\, 21.04) + Aufg
- aben 12.01–12.04 · Quiz Fibu 4\n\nSo lernen: Aufgaben aus dem Leimgrube
- r zuerst ohne Lösung lösen\, dann korrigieren. Jeden Fehler in die Fehle
- rliste schreiben.
-END:VEVENT
-BEGIN:VEVENT
-UID:52c673760a75186f4f33494788e4475b@lernplan-hs26
-DTSTAMP:20261023T120000Z
-DTSTART;TZID=Europe/Zurich:20261201T094500
-DTEND;TZID=Europe/Zurich:20261201T104500
-SUMMARY:Lernen krw: Abschreibungen & Verluste aus Forderungen
-DESCRIPTION:TAGESZIEL: Ich kann Abschlüsse bei AG/GmbH\, Abschreibungen un
- d Rechnungsabgrenzungen buchen.\n\nTo-do heute:\n☐ AG & GmbH: Gewinnverw
- endung\, Reserven\n☐ Abschreibungen & Verluste aus Forderungen\n☐ Rech
- nungsabgrenzungen & Rückstellungen\; Abendtest: 5 Aufgaben\n☐ Nachholen
-  vom 15./17.11.: Kap. 21 Einzelunternehmung (21.01\, 21.02\, 21.04) + Aufg
- aben 12.01–12.04 · Quiz Fibu 4\n\nSo lernen: Aufgaben aus dem Leimgrube
- r zuerst ohne Lösung lösen\, dann korrigieren. Jeden Fehler in die Fehle
- rliste schreiben.
-END:VEVENT
-BEGIN:VEVENT
-UID:d3fb4bb5b3b228ba9be85bafdbe2da5d@lernplan-hs26
-DTSTAMP:20261023T120000Z
-DTSTART;TZID=Europe/Zurich:20261201T140000
-DTEND;TZID=Europe/Zurich:20261201T150000
-SUMMARY:Lernen krw: Rechnungsabgrenzungen & Rückstellungen\; Abendtest: 5 
- Aufgaben
-DESCRIPTION:TAGESZIEL: Ich kann Abschlüsse bei AG/GmbH\, Abschreibungen un
- d Rechnungsabgrenzungen buchen.\n\nTo-do heute:\n☐ AG & GmbH: Gewinnverw
- endung\, Reserven\n☐ Abschreibungen & Verluste aus Forderungen\n☐ Rech
- nungsabgrenzungen & Rückstellungen\; Abendtest: 5 Aufgaben\n☐ Nachholen
-  vom 15./17.11.: Kap. 21 Einzelunternehmung (21.01\, 21.02\, 21.04) + Aufg
- aben 12.01–12.04 · Quiz Fibu 4\n\nSo lernen: Aufgaben aus dem Leimgrube
- r zuerst ohne Lösung lösen\, dann korrigieren. Jeden Fehler in die Fehle
- rliste schreiben.
-END:VEVENT
-BEGIN:VEVENT
-UID:26def6b9f16a72ee6923e96a15ffa9bd@lernplan-hs26
-DTSTAMP:20261023T120000Z
-DTSTART;TZID=Europe/Zurich:20261201T151500
-DTEND;TZID=Europe/Zurich:20261201T161500
-SUMMARY:Lernen krw: Nachholen vom 15./17.11.: Kap. 21 Einzelunternehmung (2
- 1.01\, 21.02\, 21.04) + Aufgaben 12.01–12.04 · Quiz Fibu 4
-DESCRIPTION:TAGESZIEL: Ich kann Abschlüsse bei AG/GmbH\, Abschreibungen un
- d Rechnungsabgrenzungen buchen.\n\nTo-do heute:\n☐ AG & GmbH: Gewinnverw
- endung\, Reserven\n☐ Abschreibungen & Verluste aus Forderungen\n☐ Rech
- nungsabgrenzungen & Rückstellungen\; Abendtest: 5 Aufgaben\n☐ Nachholen
-  vom 15./17.11.: Kap. 21 Einzelunternehmung (21.01\, 21.02\, 21.04) + Aufg
- aben 12.01–12.04 · Quiz Fibu 4\n\nSo lernen: Aufgaben aus dem Leimgrube
- r zuerst ohne Lösung lösen\, dann korrigieren. Jeden Fehler in die Fehle
- rliste schreiben.
-END:VEVENT
-BEGIN:VEVENT
-UID:b0571bd8b93215a75373476a623252e8@lernplan-hs26
-DTSTAMP:20261023T120000Z
-DTSTART;TZID=Europe/Zurich:20261202T083000
-DTEND;TZID=Europe/Zurich:20261202T093000
-SUMMARY:Lernen infgl: Datenbanken & Normalisierung verstehen
-DESCRIPTION:TAGESZIEL: Mein Datenbanken-Teil ist fertig und ich kann Normal
- isierung erklären.\n\nTo-do heute:\n☐ Datenbanken & Normalisierung vers
- tehen\n☐ Folien für meinen Teil fertig\n☐ Subnetting-Repetition (Lüc
- ke vom 18.11.): /CIDR → Subnetzmaske\, Blockgrösse\, Netz-/Broadcast-Ad
- resse\, Hosts · uebungsaufgaben_IP_1–3 nochmals ohne Lösung · dazu 1
- × Gleitkomma normalisieren (1\,xxx · 2ⁿ)\n\nSo lernen: Kurzes Erklärv
- ideo\, dann Aufgaben rechnen bis es ohne Hilfe klappt. Material: Informati
- k ZF Aufgaben_Alen_Thi + ZF.
-END:VEVENT
-BEGIN:VEVENT
-UID:5efff1511e52a69d0e463f16c5a82d3c@lernplan-hs26
-DTSTAMP:20261023T120000Z
-DTSTART;TZID=Europe/Zurich:20261202T094500
-DTEND;TZID=Europe/Zurich:20261202T104500
-SUMMARY:Lernen infgl: Folien für meinen Teil fertig
-DESCRIPTION:TAGESZIEL: Mein Datenbanken-Teil ist fertig und ich kann Normal
- isierung erklären.\n\nTo-do heute:\n☐ Datenbanken & Normalisierung vers
- tehen\n☐ Folien für meinen Teil fertig\n☐ Subnetting-Repetition (Lüc
- ke vom 18.11.): /CIDR → Subnetzmaske\, Blockgrösse\, Netz-/Broadcast-Ad
- resse\, Hosts · uebungsaufgaben_IP_1–3 nochmals ohne Lösung · dazu 1
- × Gleitkomma normalisieren (1\,xxx · 2ⁿ)\n\nSo lernen: Kurzes Erklärv
- ideo\, dann Aufgaben rechnen bis es ohne Hilfe klappt. Material: Informati
- k ZF Aufgaben_Alen_Thi + ZF.
-END:VEVENT
-BEGIN:VEVENT
-UID:c01d783296154fae8cbf7f92f1e9b8b0@lernplan-hs26
-DTSTAMP:20261023T120000Z
-DTSTART;TZID=Europe/Zurich:20261202T140000
-DTEND;TZID=Europe/Zurich:20261202T150000
-SUMMARY:Lernen infgl: Subnetting-Repetition (Lücke vom 18.11.): /CIDR → 
- Subnetzmaske\, Blockgrösse\, Netz-/Broadcast-Adresse\, Hosts · uebungsau
- fgaben_IP_1–3 nochmals ohne Lösung · dazu 1× Gleitkomma normalisieren
-  (1\,xxx · 2ⁿ)
-DESCRIPTION:TAGESZIEL: Mein Datenbanken-Teil ist fertig und ich kann Normal
- isierung erklären.\n\nTo-do heute:\n☐ Datenbanken & Normalisierung vers
- tehen\n☐ Folien für meinen Teil fertig\n☐ Subnetting-Repetition (Lüc
- ke vom 18.11.): /CIDR → Subnetzmaske\, Blockgrösse\, Netz-/Broadcast-Ad
- resse\, Hosts · uebungsaufgaben_IP_1–3 nochmals ohne Lösung · dazu 1
- × Gleitkomma normalisieren (1\,xxx · 2ⁿ)\n\nSo lernen: Kurzes Erklärv
- ideo\, dann Aufgaben rechnen bis es ohne Hilfe klappt. Material: Informati
- k ZF Aufgaben_Alen_Thi + ZF.
-END:VEVENT
-BEGIN:VEVENT
-UID:bd761a155e333c815d86d655433c50d8@lernplan-hs26
-DTSTAMP:20261023T120000Z
-DTSTART;TZID=Europe/Zurich:20261204T083000
-DTEND;TZID=Europe/Zurich:20261204T093000
-SUMMARY:Lernen mkt: Marketingplan: eigenen Teil fertigstellen
-DESCRIPTION:TAGESZIEL: Mein Teil vom Marketingplan (Mitbewerberanalyse) ist
-  fertig geschrieben.\n\nTo-do heute:\n☐ Marketingplan: eigenen Teil fert
- igstellen\n☐ 333 Fragen Nr. 1–52 (falls noch offen)\, Fehler notieren\
- n\nSo lernen: 333 Fragen: Frage in Teil I lesen\, Antwort laut oder stichw
- ortartig selbst formulieren\, erst dann in Teil II vergleichen. Falsche od
- er unsichere Fragen-Nummern notieren (Fehlerliste) – die kommen im 2. Du
- rchgang wieder. Ca. 30 Fragen pro Block.
-END:VEVENT
-BEGIN:VEVENT
-UID:40421beed3a6f6494a4a4bd127ece40c@lernplan-hs26
-DTSTAMP:20261023T120000Z
-DTSTART;TZID=Europe/Zurich:20261204T094500
-DTEND;TZID=Europe/Zurich:20261204T104500
-SUMMARY:Lernen mkt: 333 Fragen Nr. 1–52 (falls noch offen)\, Fehler notie
- ren
-DESCRIPTION:TAGESZIEL: Mein Teil vom Marketingplan (Mitbewerberanalyse) ist
-  fertig geschrieben.\n\nTo-do heute:\n☐ Marketingplan: eigenen Teil fert
- igstellen\n☐ 333 Fragen Nr. 1–52 (falls noch offen)\, Fehler notieren\
- n\nSo lernen: 333 Fragen: Frage in Teil I lesen\, Antwort laut oder stichw
- ortartig selbst formulieren\, erst dann in Teil II vergleichen. Falsche od
- er unsichere Fragen-Nummern notieren (Fehlerliste) – die kommen im 2. Du
- rchgang wieder. Ca. 30 Fragen pro Block.
-END:VEVENT
-BEGIN:VEVENT
-UID:abe8e6cc1d7dd88ef50dd08e2c12d663@lernplan-hs26
-DTSTAMP:20261023T120000Z
-DTSTART;TZID=Europe/Zurich:20261204T110000
-DTEND;TZID=Europe/Zurich:20261204T114500
-SUMMARY:Lernen kbwl: BWL Banken-Mini-Repetition (Lücken 30.11.): aktiv/pas
- siv/indifferent nochmals zuordnen · 4 Zinsfaktoren (Fristigkeit\, Bonitä
- t\, Verfügbarkeit\, Marktverhältnisse) · Hypothekenrechnung: Zins immer
-  auf den Hypothekenbetrag\, nicht auf den Hauspreis!
-DESCRIPTION:TAGESZIEL: Mein Teil vom Marketingplan (Mitbewerberanalyse) ist
-  fertig geschrieben.\n\nTo-do heute:\n☐ Marketingplan: eigenen Teil fert
- igstellen\n☐ 333 Fragen Nr. 1–52 (falls noch offen)\, Fehler notieren\
- n\nSo lernen: Aufgaben/formative Tests lösen\; Begriffe laut in eigenen W
- orten erklären (keine Karteikarten).
-END:VEVENT
-BEGIN:VEVENT
-UID:99cb39fc5fa8e91c52583a8282b727e6@lernplan-hs26
-DTSTAMP:20261023T120000Z
-DTSTART;TZID=Europe/Zurich:20261207T083000
-DTEND;TZID=Europe/Zurich:20261207T093000
-SUMMARY:Lernen krecht: Fallbearbeitung 2 Kalt AG: eigener Teil
-DESCRIPTION:TAGESZIEL: Mein Teil der Fallbearbeitung Kalt AG steht und ich 
- kenne die Grundzüge des Immaterialgüter- und Wettbewerbsrechts.\n\nTo-do
-  heute:\n☐ Fallbearbeitung 2 Kalt AG: eigener Teil\n☐ Immaterialgüter
- - & Wettbewerbsrecht (LC S. 83–128)\n☐ Quizfragen aus dem Unterricht w
- iederholen\n\nSo lernen: Fall lösen mit OR/ZGB in der Hand\; Zusammenfass
- ung + Legal Controlling. Quizfragen aus dem Unterricht nutzen.
-END:VEVENT
-BEGIN:VEVENT
-UID:e2175fb5a5fc490512fd0efac29c82bc@lernplan-hs26
-DTSTAMP:20261023T120000Z
-DTSTART;TZID=Europe/Zurich:20261207T094500
-DTEND;TZID=Europe/Zurich:20261207T104500
-SUMMARY:Lernen krecht: Immaterialgüter- & Wettbewerbsrecht (LC S. 83–128
- )
-DESCRIPTION:TAGESZIEL: Mein Teil der Fallbearbeitung Kalt AG steht und ich 
- kenne die Grundzüge des Immaterialgüter- und Wettbewerbsrechts.\n\nTo-do
-  heute:\n☐ Fallbearbeitung 2 Kalt AG: eigener Teil\n☐ Immaterialgüter
- - & Wettbewerbsrecht (LC S. 83–128)\n☐ Quizfragen aus dem Unterricht w
- iederholen\n\nSo lernen: Fall lösen mit OR/ZGB in der Hand\; Zusammenfass
- ung + Legal Controlling. Quizfragen aus dem Unterricht nutzen.
-END:VEVENT
-BEGIN:VEVENT
-UID:f18b13d782864ab45577e729a3b6f75e@lernplan-hs26
-DTSTAMP:20261023T120000Z
-DTSTART;TZID=Europe/Zurich:20261207T140000
-DTEND;TZID=Europe/Zurich:20261207T150000
-SUMMARY:Lernen krecht: Quizfragen aus dem Unterricht wiederholen
-DESCRIPTION:TAGESZIEL: Mein Teil der Fallbearbeitung Kalt AG steht und ich 
- kenne die Grundzüge des Immaterialgüter- und Wettbewerbsrechts.\n\nTo-do
-  heute:\n☐ Fallbearbeitung 2 Kalt AG: eigener Teil\n☐ Immaterialgüter
- - & Wettbewerbsrecht (LC S. 83–128)\n☐ Quizfragen aus dem Unterricht w
- iederholen\n\nSo lernen: Fall lösen mit OR/ZGB in der Hand\; Zusammenfass
- ung + Legal Controlling. Quizfragen aus dem Unterricht nutzen.
-END:VEVENT
-BEGIN:VEVENT
-UID:0840c9640e9ae565a5f0a0ebdf69be2a@lernplan-hs26
+UID:af558939d7be3a82dd31ea1ab43dad75@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261208T083000
 DTEND;TZID=Europe/Zurich:20261208T093000
-SUMMARY:Lernen krw: Warenhandel & Kalkulation
-DESCRIPTION:TAGESZIEL: Ich kann Warenhandel buchen\, im Handel kalkulieren 
- und eine einfache Geldflussrechnung erstellen.\n\nTo-do heute:\n☐ Warenh
- andel & Kalkulation\n☐ Mehrstufige Erfolgsrechnung\n☐ Geldflussrechnun
- g\; Abendtest: 1 gemischte Aufgabe\n\nSo lernen: Aufgaben aus dem Leimgrub
- er zuerst ohne Lösung lösen\, dann korrigieren. Jeden Fehler in die Fehl
- erliste schreiben.
+SUMMARY:Lernen krw: Kap. 21 Einzelunternehmung: Theorie + 21.01\, 21.02\, 2
+ 1.04 · Aufgaben 12.01–12.04 · Quiz Fibu 4
+DESCRIPTION:TAGESZIEL: Ich kann Einzelunternehmung\, AG-Gründung\, Gewinnv
+ erwendung\, Abschreibungen\, Forderungsverluste\, Abgrenzungen und Rückst
+ ellungen buchen – Abendtest bestanden.\n\nTo-do heute:\n☐ Kap. 21 Einz
+ elunternehmung: Theorie + 21.01\, 21.02\, 21.04 · Aufgaben 12.01–12.04 
+ · Quiz Fibu 4\n☐ Kap. 23/24 AG & GmbH: Gründung/Liberierung + Gewinnve
+ rwendung (Büchlein-Anleitung A+B) · 23.01–23.09 · Quiz Fibu 5\n☐ Ka
+ p. 25 Abschreibungen linear/degressiv\, direkt/indirekt\, Verkauf (Anleitu
+ ng C) · 25.01–25.04\, 25.06 · Quiz 6a\n☐ Kap. 26 Verluste aus Forder
+ ungen & Delkredere + Kap. 27 Rechnungsabgrenzungen (Anleitung D+E) · 26.0
+ 1–26.04 · 27.01–27.04 · Quiz 6b\n☐ Kap. 28 Rückstellungen (Anleit
+ ung F) · Aufgaben 28 · Quiz Fibu 8 · Büchlein fertigschreiben\n☐ ABE
+ NDTEST RW (14 Aufgaben\, ohne Unterlagen ausser Kontenrahmen) – danach L
+ ösungen bei Claude holen\n\nSo lernen: Aufgaben aus dem Leimgruber zuerst
+  ohne Lösung lösen\, dann korrigieren. Jeden Fehler in die Fehlerliste s
+ chreiben.
 END:VEVENT
 BEGIN:VEVENT
-UID:a62ded9d8c3fcb38fcaf1104bd43fc17@lernplan-hs26
+UID:1a3105234f55cb420ac5576d2f1c362f@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261208T094500
 DTEND;TZID=Europe/Zurich:20261208T104500
-SUMMARY:Lernen krw: Mehrstufige Erfolgsrechnung
-DESCRIPTION:TAGESZIEL: Ich kann Warenhandel buchen\, im Handel kalkulieren 
- und eine einfache Geldflussrechnung erstellen.\n\nTo-do heute:\n☐ Warenh
- andel & Kalkulation\n☐ Mehrstufige Erfolgsrechnung\n☐ Geldflussrechnun
- g\; Abendtest: 1 gemischte Aufgabe\n\nSo lernen: Aufgaben aus dem Leimgrub
- er zuerst ohne Lösung lösen\, dann korrigieren. Jeden Fehler in die Fehl
- erliste schreiben.
+SUMMARY:Lernen krw: Kap. 23/24 AG & GmbH: Gründung/Liberierung + Gewinnver
+ wendung (Büchlein-Anleitung A+B) · 23.01–23.09 · Quiz Fibu 5
+DESCRIPTION:TAGESZIEL: Ich kann Einzelunternehmung\, AG-Gründung\, Gewinnv
+ erwendung\, Abschreibungen\, Forderungsverluste\, Abgrenzungen und Rückst
+ ellungen buchen – Abendtest bestanden.\n\nTo-do heute:\n☐ Kap. 21 Einz
+ elunternehmung: Theorie + 21.01\, 21.02\, 21.04 · Aufgaben 12.01–12.04 
+ · Quiz Fibu 4\n☐ Kap. 23/24 AG & GmbH: Gründung/Liberierung + Gewinnve
+ rwendung (Büchlein-Anleitung A+B) · 23.01–23.09 · Quiz Fibu 5\n☐ Ka
+ p. 25 Abschreibungen linear/degressiv\, direkt/indirekt\, Verkauf (Anleitu
+ ng C) · 25.01–25.04\, 25.06 · Quiz 6a\n☐ Kap. 26 Verluste aus Forder
+ ungen & Delkredere + Kap. 27 Rechnungsabgrenzungen (Anleitung D+E) · 26.0
+ 1–26.04 · 27.01–27.04 · Quiz 6b\n☐ Kap. 28 Rückstellungen (Anleit
+ ung F) · Aufgaben 28 · Quiz Fibu 8 · Büchlein fertigschreiben\n☐ ABE
+ NDTEST RW (14 Aufgaben\, ohne Unterlagen ausser Kontenrahmen) – danach L
+ ösungen bei Claude holen\n\nSo lernen: Aufgaben aus dem Leimgruber zuerst
+  ohne Lösung lösen\, dann korrigieren. Jeden Fehler in die Fehlerliste s
+ chreiben.
 END:VEVENT
 BEGIN:VEVENT
-UID:5c2f7344a6603459ff11ca6cde95137b@lernplan-hs26
+UID:a48b2c0908b81f003ed7881f0ce1ec72@lernplan-hs26
 DTSTAMP:20261023T120000Z
-DTSTART;TZID=Europe/Zurich:20261208T140000
-DTEND;TZID=Europe/Zurich:20261208T150000
-SUMMARY:Lernen krw: Geldflussrechnung\; Abendtest: 1 gemischte Aufgabe
-DESCRIPTION:TAGESZIEL: Ich kann Warenhandel buchen\, im Handel kalkulieren 
- und eine einfache Geldflussrechnung erstellen.\n\nTo-do heute:\n☐ Warenh
- andel & Kalkulation\n☐ Mehrstufige Erfolgsrechnung\n☐ Geldflussrechnun
- g\; Abendtest: 1 gemischte Aufgabe\n\nSo lernen: Aufgaben aus dem Leimgrub
- er zuerst ohne Lösung lösen\, dann korrigieren. Jeden Fehler in die Fehl
- erliste schreiben.
+DTSTART;TZID=Europe/Zurich:20261208T110000
+DTEND;TZID=Europe/Zurich:20261208T120000
+SUMMARY:Lernen krw: Kap. 25 Abschreibungen linear/degressiv\, direkt/indire
+ kt\, Verkauf (Anleitung C) · 25.01–25.04\, 25.06 · Quiz 6a
+DESCRIPTION:TAGESZIEL: Ich kann Einzelunternehmung\, AG-Gründung\, Gewinnv
+ erwendung\, Abschreibungen\, Forderungsverluste\, Abgrenzungen und Rückst
+ ellungen buchen – Abendtest bestanden.\n\nTo-do heute:\n☐ Kap. 21 Einz
+ elunternehmung: Theorie + 21.01\, 21.02\, 21.04 · Aufgaben 12.01–12.04 
+ · Quiz Fibu 4\n☐ Kap. 23/24 AG & GmbH: Gründung/Liberierung + Gewinnve
+ rwendung (Büchlein-Anleitung A+B) · 23.01–23.09 · Quiz Fibu 5\n☐ Ka
+ p. 25 Abschreibungen linear/degressiv\, direkt/indirekt\, Verkauf (Anleitu
+ ng C) · 25.01–25.04\, 25.06 · Quiz 6a\n☐ Kap. 26 Verluste aus Forder
+ ungen & Delkredere + Kap. 27 Rechnungsabgrenzungen (Anleitung D+E) · 26.0
+ 1–26.04 · 27.01–27.04 · Quiz 6b\n☐ Kap. 28 Rückstellungen (Anleit
+ ung F) · Aufgaben 28 · Quiz Fibu 8 · Büchlein fertigschreiben\n☐ ABE
+ NDTEST RW (14 Aufgaben\, ohne Unterlagen ausser Kontenrahmen) – danach L
+ ösungen bei Claude holen\n\nSo lernen: Aufgaben aus dem Leimgruber zuerst
+  ohne Lösung lösen\, dann korrigieren. Jeden Fehler in die Fehlerliste s
+ chreiben.
 END:VEVENT
 BEGIN:VEVENT
-UID:599cc619d4a4aaae704cb007615c31fc@lernplan-hs26
+UID:aed1b241abd952dfc2e09ecaf5b11174@lernplan-hs26
+DTSTAMP:20261023T120000Z
+DTSTART;TZID=Europe/Zurich:20261208T133000
+DTEND;TZID=Europe/Zurich:20261208T143000
+SUMMARY:Lernen krw: Kap. 26 Verluste aus Forderungen & Delkredere + Kap. 27
+  Rechnungsabgrenzungen (Anleitung D+E) · 26.01–26.04 · 27.01–27.04 
+ · Quiz 6b
+DESCRIPTION:TAGESZIEL: Ich kann Einzelunternehmung\, AG-Gründung\, Gewinnv
+ erwendung\, Abschreibungen\, Forderungsverluste\, Abgrenzungen und Rückst
+ ellungen buchen – Abendtest bestanden.\n\nTo-do heute:\n☐ Kap. 21 Einz
+ elunternehmung: Theorie + 21.01\, 21.02\, 21.04 · Aufgaben 12.01–12.04 
+ · Quiz Fibu 4\n☐ Kap. 23/24 AG & GmbH: Gründung/Liberierung + Gewinnve
+ rwendung (Büchlein-Anleitung A+B) · 23.01–23.09 · Quiz Fibu 5\n☐ Ka
+ p. 25 Abschreibungen linear/degressiv\, direkt/indirekt\, Verkauf (Anleitu
+ ng C) · 25.01–25.04\, 25.06 · Quiz 6a\n☐ Kap. 26 Verluste aus Forder
+ ungen & Delkredere + Kap. 27 Rechnungsabgrenzungen (Anleitung D+E) · 26.0
+ 1–26.04 · 27.01–27.04 · Quiz 6b\n☐ Kap. 28 Rückstellungen (Anleit
+ ung F) · Aufgaben 28 · Quiz Fibu 8 · Büchlein fertigschreiben\n☐ ABE
+ NDTEST RW (14 Aufgaben\, ohne Unterlagen ausser Kontenrahmen) – danach L
+ ösungen bei Claude holen\n\nSo lernen: Aufgaben aus dem Leimgruber zuerst
+  ohne Lösung lösen\, dann korrigieren. Jeden Fehler in die Fehlerliste s
+ chreiben.
+END:VEVENT
+BEGIN:VEVENT
+UID:6175e0df31702f4714eb2184bf45e5d2@lernplan-hs26
+DTSTAMP:20261023T120000Z
+DTSTART;TZID=Europe/Zurich:20261208T144500
+DTEND;TZID=Europe/Zurich:20261208T154500
+SUMMARY:Lernen krw: Kap. 28 Rückstellungen (Anleitung F) · Aufgaben 28 ·
+  Quiz Fibu 8 · Büchlein fertigschreiben
+DESCRIPTION:TAGESZIEL: Ich kann Einzelunternehmung\, AG-Gründung\, Gewinnv
+ erwendung\, Abschreibungen\, Forderungsverluste\, Abgrenzungen und Rückst
+ ellungen buchen – Abendtest bestanden.\n\nTo-do heute:\n☐ Kap. 21 Einz
+ elunternehmung: Theorie + 21.01\, 21.02\, 21.04 · Aufgaben 12.01–12.04 
+ · Quiz Fibu 4\n☐ Kap. 23/24 AG & GmbH: Gründung/Liberierung + Gewinnve
+ rwendung (Büchlein-Anleitung A+B) · 23.01–23.09 · Quiz Fibu 5\n☐ Ka
+ p. 25 Abschreibungen linear/degressiv\, direkt/indirekt\, Verkauf (Anleitu
+ ng C) · 25.01–25.04\, 25.06 · Quiz 6a\n☐ Kap. 26 Verluste aus Forder
+ ungen & Delkredere + Kap. 27 Rechnungsabgrenzungen (Anleitung D+E) · 26.0
+ 1–26.04 · 27.01–27.04 · Quiz 6b\n☐ Kap. 28 Rückstellungen (Anleit
+ ung F) · Aufgaben 28 · Quiz Fibu 8 · Büchlein fertigschreiben\n☐ ABE
+ NDTEST RW (14 Aufgaben\, ohne Unterlagen ausser Kontenrahmen) – danach L
+ ösungen bei Claude holen\n\nSo lernen: Aufgaben aus dem Leimgruber zuerst
+  ohne Lösung lösen\, dann korrigieren. Jeden Fehler in die Fehlerliste s
+ chreiben.
+END:VEVENT
+BEGIN:VEVENT
+UID:74579ccbdf3e4284e91b9b5b0ee132c2@lernplan-hs26
+DTSTAMP:20261023T120000Z
+DTSTART;TZID=Europe/Zurich:20261208T160000
+DTEND;TZID=Europe/Zurich:20261208T170000
+SUMMARY:Lernen krw: ABENDTEST RW (14 Aufgaben\, ohne Unterlagen ausser Kont
+ enrahmen) – danach Lösungen bei Claude holen
+DESCRIPTION:TAGESZIEL: Ich kann Einzelunternehmung\, AG-Gründung\, Gewinnv
+ erwendung\, Abschreibungen\, Forderungsverluste\, Abgrenzungen und Rückst
+ ellungen buchen – Abendtest bestanden.\n\nTo-do heute:\n☐ Kap. 21 Einz
+ elunternehmung: Theorie + 21.01\, 21.02\, 21.04 · Aufgaben 12.01–12.04 
+ · Quiz Fibu 4\n☐ Kap. 23/24 AG & GmbH: Gründung/Liberierung + Gewinnve
+ rwendung (Büchlein-Anleitung A+B) · 23.01–23.09 · Quiz Fibu 5\n☐ Ka
+ p. 25 Abschreibungen linear/degressiv\, direkt/indirekt\, Verkauf (Anleitu
+ ng C) · 25.01–25.04\, 25.06 · Quiz 6a\n☐ Kap. 26 Verluste aus Forder
+ ungen & Delkredere + Kap. 27 Rechnungsabgrenzungen (Anleitung D+E) · 26.0
+ 1–26.04 · 27.01–27.04 · Quiz 6b\n☐ Kap. 28 Rückstellungen (Anleit
+ ung F) · Aufgaben 28 · Quiz Fibu 8 · Büchlein fertigschreiben\n☐ ABE
+ NDTEST RW (14 Aufgaben\, ohne Unterlagen ausser Kontenrahmen) – danach L
+ ösungen bei Claude holen\n\nSo lernen: Aufgaben aus dem Leimgruber zuerst
+  ohne Lösung lösen\, dann korrigieren. Jeden Fehler in die Fehlerliste s
+ chreiben.
+END:VEVENT
+BEGIN:VEVENT
+UID:f4fc261adaf2bfb254d6d25f5636163f@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261209T083000
 DTEND;TZID=Europe/Zurich:20261209T093000
-SUMMARY:Lernen infgl: Vortrag Datenbanken mit dem Team proben
-DESCRIPTION:TAGESZIEL: Ich halte heute Abend den Datenbanken-Vortrag sicher
- .\n\nTo-do heute:\n☐ Vortrag Datenbanken mit dem Team proben\n☐ Letzte
- r Check Folien & Technik\n☐ Router\, Switch\, Routing – Überblick + 5
-  Subnetting-Aufgaben zum Aufwärmen\n\nSo lernen: Kurzes Erklärvideo\, da
- nn Aufgaben rechnen bis es ohne Hilfe klappt. Material: Informatik ZF Aufg
- aben_Alen_Thi + ZF.
+SUMMARY:Lernen infgl: Datenbanken & Normalisierung verstehen + Folien für 
+ meinen Teil fertigstellen
+DESCRIPTION:TAGESZIEL: Mein Datenbanken-Vortrag sitzt (heute Abend\, Zulass
+ ung!) und ich kann Subnetting mit den 5 Schritten lösen.\n\nTo-do heute:\
+ n☐ Datenbanken & Normalisierung verstehen + Folien für meinen Teil fert
+ igstellen\n☐ Vortrag mit dem Team proben\, Zeit stoppen\, Technik-Check\
+ n☐ Subnetting-Repetition: 5 Schritte · Test 10.0.5.200/27 · uebungsauf
+ gaben_IP_1–3 ohne Lösung\n☐ Letzter Durchlauf Vortrag (allein\, laut)
+ \n\nSo lernen: Kurzes Erklärvideo\, dann Aufgaben rechnen bis es ohne Hil
+ fe klappt. Material: Informatik ZF Aufgaben_Alen_Thi + ZF.
 END:VEVENT
 BEGIN:VEVENT
-UID:9ef94ed33c45e89191402a30436ef427@lernplan-hs26
+UID:4273d9962c04906cf110e82e4c21c9f1@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261209T094500
 DTEND;TZID=Europe/Zurich:20261209T104500
-SUMMARY:Lernen infgl: Letzter Check Folien & Technik
-DESCRIPTION:TAGESZIEL: Ich halte heute Abend den Datenbanken-Vortrag sicher
- .\n\nTo-do heute:\n☐ Vortrag Datenbanken mit dem Team proben\n☐ Letzte
- r Check Folien & Technik\n☐ Router\, Switch\, Routing – Überblick + 5
-  Subnetting-Aufgaben zum Aufwärmen\n\nSo lernen: Kurzes Erklärvideo\, da
- nn Aufgaben rechnen bis es ohne Hilfe klappt. Material: Informatik ZF Aufg
- aben_Alen_Thi + ZF.
+SUMMARY:Lernen infgl: Vortrag mit dem Team proben\, Zeit stoppen\, Technik-
+ Check
+DESCRIPTION:TAGESZIEL: Mein Datenbanken-Vortrag sitzt (heute Abend\, Zulass
+ ung!) und ich kann Subnetting mit den 5 Schritten lösen.\n\nTo-do heute:\
+ n☐ Datenbanken & Normalisierung verstehen + Folien für meinen Teil fert
+ igstellen\n☐ Vortrag mit dem Team proben\, Zeit stoppen\, Technik-Check\
+ n☐ Subnetting-Repetition: 5 Schritte · Test 10.0.5.200/27 · uebungsauf
+ gaben_IP_1–3 ohne Lösung\n☐ Letzter Durchlauf Vortrag (allein\, laut)
+ \n\nSo lernen: Kurzes Erklärvideo\, dann Aufgaben rechnen bis es ohne Hil
+ fe klappt. Material: Informatik ZF Aufgaben_Alen_Thi + ZF.
 END:VEVENT
 BEGIN:VEVENT
-UID:fa5d251968e1ca690cf81aca484ee9da@lernplan-hs26
+UID:cdbe4a776c66cda2b945ca2cf36ca535@lernplan-hs26
+DTSTAMP:20261023T120000Z
+DTSTART;TZID=Europe/Zurich:20261209T110000
+DTEND;TZID=Europe/Zurich:20261209T120000
+SUMMARY:Lernen infgl: Subnetting-Repetition: 5 Schritte · Test 10.0.5.200/
+ 27 · uebungsaufgaben_IP_1–3 ohne Lösung
+DESCRIPTION:TAGESZIEL: Mein Datenbanken-Vortrag sitzt (heute Abend\, Zulass
+ ung!) und ich kann Subnetting mit den 5 Schritten lösen.\n\nTo-do heute:\
+ n☐ Datenbanken & Normalisierung verstehen + Folien für meinen Teil fert
+ igstellen\n☐ Vortrag mit dem Team proben\, Zeit stoppen\, Technik-Check\
+ n☐ Subnetting-Repetition: 5 Schritte · Test 10.0.5.200/27 · uebungsauf
+ gaben_IP_1–3 ohne Lösung\n☐ Letzter Durchlauf Vortrag (allein\, laut)
+ \n\nSo lernen: Kurzes Erklärvideo\, dann Aufgaben rechnen bis es ohne Hil
+ fe klappt. Material: Informatik ZF Aufgaben_Alen_Thi + ZF.
+END:VEVENT
+BEGIN:VEVENT
+UID:287131fbb645a396a50b274cfe5fd615@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261209T140000
-DTEND;TZID=Europe/Zurich:20261209T150000
-SUMMARY:Lernen infgl: Router\, Switch\, Routing – Überblick + 5 Subnetti
- ng-Aufgaben zum Aufwärmen
-DESCRIPTION:TAGESZIEL: Ich halte heute Abend den Datenbanken-Vortrag sicher
- .\n\nTo-do heute:\n☐ Vortrag Datenbanken mit dem Team proben\n☐ Letzte
- r Check Folien & Technik\n☐ Router\, Switch\, Routing – Überblick + 5
-  Subnetting-Aufgaben zum Aufwärmen\n\nSo lernen: Kurzes Erklärvideo\, da
- nn Aufgaben rechnen bis es ohne Hilfe klappt. Material: Informatik ZF Aufg
- aben_Alen_Thi + ZF.
+DTEND;TZID=Europe/Zurich:20261209T144500
+SUMMARY:Lernen infgl: Letzter Durchlauf Vortrag (allein\, laut)
+DESCRIPTION:TAGESZIEL: Mein Datenbanken-Vortrag sitzt (heute Abend\, Zulass
+ ung!) und ich kann Subnetting mit den 5 Schritten lösen.\n\nTo-do heute:\
+ n☐ Datenbanken & Normalisierung verstehen + Folien für meinen Teil fert
+ igstellen\n☐ Vortrag mit dem Team proben\, Zeit stoppen\, Technik-Check\
+ n☐ Subnetting-Repetition: 5 Schritte · Test 10.0.5.200/27 · uebungsauf
+ gaben_IP_1–3 ohne Lösung\n☐ Letzter Durchlauf Vortrag (allein\, laut)
+ \n\nSo lernen: Kurzes Erklärvideo\, dann Aufgaben rechnen bis es ohne Hil
+ fe klappt. Material: Informatik ZF Aufgaben_Alen_Thi + ZF.
 END:VEVENT
 BEGIN:VEVENT
-UID:c62e89675c86be780debb4d6bd94d25f@lernplan-hs26
+UID:3d4736ca637c807a3bbe2a1bf01dca8d@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261211T083000
 DTEND;TZID=Europe/Zurich:20261211T093000
-SUMMARY:Lernen mkt: Marketingplan Schlusskontrolle: Zitate\, KI-Dokumentati
- on\, PDF
-DESCRIPTION:TAGESZIEL: Marketingplan ist abgabebereit (Abgabe Sa 12.12.\, 1
- 2:00) und die Präsentation ist geübt.\n\nTo-do heute:\n☐ Marketingplan
-  Schlusskontrolle: Zitate\, KI-Dokumentation\, PDF\n☐ Abschlusspräsenta
- tion mit Team proben\n\nSo lernen: 333 Fragen: Frage in Teil I lesen\, Ant
- wort laut oder stichwortartig selbst formulieren\, erst dann in Teil II ve
- rgleichen. Falsche oder unsichere Fragen-Nummern notieren (Fehlerliste) 
- – die kommen im 2. Durchgang wieder. Ca. 30 Fragen pro Block.
+SUMMARY:Lernen mkt: Marketingplan: eigenen Teil (Mitbewerberanalyse) fertig
+  + Schlusskontrolle (Zitate\, KI-Doku\, PDF)
+DESCRIPTION:TAGESZIEL: Marketingplan ist abgabebereit (Sa 12.12.\, 12:00) u
+ nd die Abschlusspräsentation (14.12.) ist geprobt.\n\nTo-do heute:\n☐ M
+ arketingplan: eigenen Teil (Mitbewerberanalyse) fertig + Schlusskontrolle 
+ (Zitate\, KI-Doku\, PDF)\n☐ Abschlusspräsentation mit dem Team proben\n
+ ☐ Nur falls Marketingplan fertig: 333 Fragen Nr. 1–52\, Fehler notiere
+ n\n\nSo lernen: 333 Fragen: Frage in Teil I lesen\, Antwort laut oder stic
+ hwortartig selbst formulieren\, erst dann in Teil II vergleichen. Falsche 
+ oder unsichere Fragen-Nummern notieren (Fehlerliste) – die kommen im 2. 
+ Durchgang wieder. Ca. 30 Fragen pro Block.
 END:VEVENT
 BEGIN:VEVENT
-UID:145d57b029a80b689a225f7e9ff2facc@lernplan-hs26
+UID:b04ba8c087ff55e4721e3b9ea372373d@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261211T094500
 DTEND;TZID=Europe/Zurich:20261211T104500
-SUMMARY:Lernen mkt: Abschlusspräsentation mit Team proben
-DESCRIPTION:TAGESZIEL: Marketingplan ist abgabebereit (Abgabe Sa 12.12.\, 1
- 2:00) und die Präsentation ist geübt.\n\nTo-do heute:\n☐ Marketingplan
-  Schlusskontrolle: Zitate\, KI-Dokumentation\, PDF\n☐ Abschlusspräsenta
- tion mit Team proben\n\nSo lernen: 333 Fragen: Frage in Teil I lesen\, Ant
- wort laut oder stichwortartig selbst formulieren\, erst dann in Teil II ve
- rgleichen. Falsche oder unsichere Fragen-Nummern notieren (Fehlerliste) 
- – die kommen im 2. Durchgang wieder. Ca. 30 Fragen pro Block.
+SUMMARY:Lernen mkt: Abschlusspräsentation mit dem Team proben
+DESCRIPTION:TAGESZIEL: Marketingplan ist abgabebereit (Sa 12.12.\, 12:00) u
+ nd die Abschlusspräsentation (14.12.) ist geprobt.\n\nTo-do heute:\n☐ M
+ arketingplan: eigenen Teil (Mitbewerberanalyse) fertig + Schlusskontrolle 
+ (Zitate\, KI-Doku\, PDF)\n☐ Abschlusspräsentation mit dem Team proben\n
+ ☐ Nur falls Marketingplan fertig: 333 Fragen Nr. 1–52\, Fehler notiere
+ n\n\nSo lernen: 333 Fragen: Frage in Teil I lesen\, Antwort laut oder stic
+ hwortartig selbst formulieren\, erst dann in Teil II vergleichen. Falsche 
+ oder unsichere Fragen-Nummern notieren (Fehlerliste) – die kommen im 2. 
+ Durchgang wieder. Ca. 30 Fragen pro Block.
 END:VEVENT
 BEGIN:VEVENT
-UID:1d2e7742b97fb03412ecb7de75fca8eb@lernplan-hs26
+UID:15c1cbf3aab71fe30972b0af47833263@lernplan-hs26
+DTSTAMP:20261023T120000Z
+DTSTART;TZID=Europe/Zurich:20261211T110000
+DTEND;TZID=Europe/Zurich:20261211T120000
+SUMMARY:Lernen mkt: Nur falls Marketingplan fertig: 333 Fragen Nr. 1–52\,
+  Fehler notieren
+DESCRIPTION:TAGESZIEL: Marketingplan ist abgabebereit (Sa 12.12.\, 12:00) u
+ nd die Abschlusspräsentation (14.12.) ist geprobt.\n\nTo-do heute:\n☐ M
+ arketingplan: eigenen Teil (Mitbewerberanalyse) fertig + Schlusskontrolle 
+ (Zitate\, KI-Doku\, PDF)\n☐ Abschlusspräsentation mit dem Team proben\n
+ ☐ Nur falls Marketingplan fertig: 333 Fragen Nr. 1–52\, Fehler notiere
+ n\n\nSo lernen: 333 Fragen: Frage in Teil I lesen\, Antwort laut oder stic
+ hwortartig selbst formulieren\, erst dann in Teil II vergleichen. Falsche 
+ oder unsichere Fragen-Nummern notieren (Fehlerliste) – die kommen im 2. 
+ Durchgang wieder. Ca. 30 Fragen pro Block.
+END:VEVENT
+BEGIN:VEVENT
+UID:77b8a7aa1676d83e0801d7fafe8a98d6@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261214T083000
 DTEND;TZID=Europe/Zurich:20261214T093000
-SUMMARY:Lernen krecht: Präsentation Kalt AG (17.12.) proben
-DESCRIPTION:TAGESZIEL: Ich kann die Kalt-AG-Präsentation halten und kenne 
- SchKG\, Steuer-/SV-Recht und Datenschutz in Grundzügen.\n\nTo-do heute:\n
- ☐ Präsentation Kalt AG (17.12.) proben\n☐ SchKG & Verfahrensrecht (LC
-  S. 130–153)\n☐ Steuer-/SV-Recht & Datenschutz (DSG)\n\nSo lernen: Fal
- l lösen mit OR/ZGB in der Hand\; Zusammenfassung + Legal Controlling. Qui
- zfragen aus dem Unterricht nutzen.
+SUMMARY:Lernen krecht: Fallbearbeitung 2 Kalt AG: eigenen Teil fertigstelle
+ n (Bewertungsraster beachten)
+DESCRIPTION:TAGESZIEL: Mein Teil der Fallbearbeitung Kalt AG steht und die 
+ Präsentation (17.12.) sitzt.\n\nTo-do heute:\n☐ Fallbearbeitung 2 Kalt 
+ AG: eigenen Teil fertigstellen (Bewertungsraster beachten)\n☐ Präsentat
+ ion Kalt AG proben\n☐ Immaterialgüter- & Wettbewerbsrecht (Folien Ordne
+ r 06) + Kurztest dazu\n\nSo lernen: Fall lösen mit OR/ZGB in der Hand\; Z
+ usammenfassung + Legal Controlling. Quizfragen aus dem Unterricht nutzen.
 END:VEVENT
 BEGIN:VEVENT
-UID:bd1380d8f900b88b9677cba91e90b4ad@lernplan-hs26
+UID:c9176dadefa737c5eff5fba5ee37dcdd@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261214T094500
 DTEND;TZID=Europe/Zurich:20261214T104500
-SUMMARY:Lernen krecht: SchKG & Verfahrensrecht (LC S. 130–153)
-DESCRIPTION:TAGESZIEL: Ich kann die Kalt-AG-Präsentation halten und kenne 
- SchKG\, Steuer-/SV-Recht und Datenschutz in Grundzügen.\n\nTo-do heute:\n
- ☐ Präsentation Kalt AG (17.12.) proben\n☐ SchKG & Verfahrensrecht (LC
-  S. 130–153)\n☐ Steuer-/SV-Recht & Datenschutz (DSG)\n\nSo lernen: Fal
- l lösen mit OR/ZGB in der Hand\; Zusammenfassung + Legal Controlling. Qui
- zfragen aus dem Unterricht nutzen.
+SUMMARY:Lernen krecht: Präsentation Kalt AG proben
+DESCRIPTION:TAGESZIEL: Mein Teil der Fallbearbeitung Kalt AG steht und die 
+ Präsentation (17.12.) sitzt.\n\nTo-do heute:\n☐ Fallbearbeitung 2 Kalt 
+ AG: eigenen Teil fertigstellen (Bewertungsraster beachten)\n☐ Präsentat
+ ion Kalt AG proben\n☐ Immaterialgüter- & Wettbewerbsrecht (Folien Ordne
+ r 06) + Kurztest dazu\n\nSo lernen: Fall lösen mit OR/ZGB in der Hand\; Z
+ usammenfassung + Legal Controlling. Quizfragen aus dem Unterricht nutzen.
 END:VEVENT
 BEGIN:VEVENT
-UID:38b594443c4946ff8f6b56c5259f1b76@lernplan-hs26
+UID:46ffcc313fc030d6fcf5eb7ca1f02593@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261214T140000
 DTEND;TZID=Europe/Zurich:20261214T150000
-SUMMARY:Lernen krecht: Steuer-/SV-Recht & Datenschutz (DSG)
-DESCRIPTION:TAGESZIEL: Ich kann die Kalt-AG-Präsentation halten und kenne 
- SchKG\, Steuer-/SV-Recht und Datenschutz in Grundzügen.\n\nTo-do heute:\n
- ☐ Präsentation Kalt AG (17.12.) proben\n☐ SchKG & Verfahrensrecht (LC
-  S. 130–153)\n☐ Steuer-/SV-Recht & Datenschutz (DSG)\n\nSo lernen: Fal
- l lösen mit OR/ZGB in der Hand\; Zusammenfassung + Legal Controlling. Qui
- zfragen aus dem Unterricht nutzen.
+SUMMARY:Lernen krecht: Immaterialgüter- & Wettbewerbsrecht (Folien Ordner 
+ 06) + Kurztest dazu
+DESCRIPTION:TAGESZIEL: Mein Teil der Fallbearbeitung Kalt AG steht und die 
+ Präsentation (17.12.) sitzt.\n\nTo-do heute:\n☐ Fallbearbeitung 2 Kalt 
+ AG: eigenen Teil fertigstellen (Bewertungsraster beachten)\n☐ Präsentat
+ ion Kalt AG proben\n☐ Immaterialgüter- & Wettbewerbsrecht (Folien Ordne
+ r 06) + Kurztest dazu\n\nSo lernen: Fall lösen mit OR/ZGB in der Hand\; Z
+ usammenfassung + Legal Controlling. Quizfragen aus dem Unterricht nutzen.
 END:VEVENT
 BEGIN:VEVENT
-UID:9006f897b598490b59b5e1e5bb944245@lernplan-hs26
+UID:83349f73205e5af4d6590f2bef8a2662@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261215T083000
 DTEND;TZID=Europe/Zurich:20261215T093000
-SUMMARY:Lernen krw: Gemischte Serie wie Prüfung lösen
-DESCRIPTION:TAGESZIEL: Ich bin bereit für die formative Prüfung 3 (17.12.
- ).\n\nTo-do heute:\n☐ Gemischte Serie wie Prüfung lösen\n☐ Fehlerlis
- te durchgehen\n☐ Schwächste Themen nochmals üben\n\nSo lernen: Aufgabe
- n aus dem Leimgruber zuerst ohne Lösung lösen\, dann korrigieren. Jeden 
- Fehler in die Fehlerliste schreiben.
+SUMMARY:Lernen krw: Warenhandel & Kalkulation (Folien krw_8 + Aufgaben)
+DESCRIPTION:TAGESZIEL: Ich kann Warenhandel buchen\, kalkulieren\, eine meh
+ rstufige ER und eine Geldflussrechnung erstellen – formative Prüfung 2 
+ gelöst.\n\nTo-do heute:\n☐ Warenhandel & Kalkulation (Folien krw_8 + Au
+ fgaben)\n☐ Mehrstufige Erfolgsrechnung (Folien krw_9)\n☐ Geldflussrech
+ nung (Folien krw10\, Übung Fussballverein)\n☐ Formative Prüfung 2 ohne
+  Lösung lösen\, dann korrigieren\n☐ Fehlerliste durchgehen (Vorbereitu
+ ng FP3 am 17.12.)\n\nSo lernen: Aufgaben aus dem Leimgruber zuerst ohne L
+ ösung lösen\, dann korrigieren. Jeden Fehler in die Fehlerliste schreibe
+ n.
 END:VEVENT
 BEGIN:VEVENT
-UID:422ff6bf7dce6d5a049f9b5e6cecf874@lernplan-hs26
+UID:93ed03921c165934136d1bf0b22c441c@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261215T094500
 DTEND;TZID=Europe/Zurich:20261215T104500
-SUMMARY:Lernen krw: Fehlerliste durchgehen
-DESCRIPTION:TAGESZIEL: Ich bin bereit für die formative Prüfung 3 (17.12.
- ).\n\nTo-do heute:\n☐ Gemischte Serie wie Prüfung lösen\n☐ Fehlerlis
- te durchgehen\n☐ Schwächste Themen nochmals üben\n\nSo lernen: Aufgabe
- n aus dem Leimgruber zuerst ohne Lösung lösen\, dann korrigieren. Jeden 
- Fehler in die Fehlerliste schreiben.
+SUMMARY:Lernen krw: Mehrstufige Erfolgsrechnung (Folien krw_9)
+DESCRIPTION:TAGESZIEL: Ich kann Warenhandel buchen\, kalkulieren\, eine meh
+ rstufige ER und eine Geldflussrechnung erstellen – formative Prüfung 2 
+ gelöst.\n\nTo-do heute:\n☐ Warenhandel & Kalkulation (Folien krw_8 + Au
+ fgaben)\n☐ Mehrstufige Erfolgsrechnung (Folien krw_9)\n☐ Geldflussrech
+ nung (Folien krw10\, Übung Fussballverein)\n☐ Formative Prüfung 2 ohne
+  Lösung lösen\, dann korrigieren\n☐ Fehlerliste durchgehen (Vorbereitu
+ ng FP3 am 17.12.)\n\nSo lernen: Aufgaben aus dem Leimgruber zuerst ohne L
+ ösung lösen\, dann korrigieren. Jeden Fehler in die Fehlerliste schreibe
+ n.
 END:VEVENT
 BEGIN:VEVENT
-UID:45d553b9f584359d38fad2c0bcab960a@lernplan-hs26
+UID:2cdae13f5812c667a23c15ba37aa7d6b@lernplan-hs26
+DTSTAMP:20261023T120000Z
+DTSTART;TZID=Europe/Zurich:20261215T110000
+DTEND;TZID=Europe/Zurich:20261215T120000
+SUMMARY:Lernen krw: Geldflussrechnung (Folien krw10\, Übung Fussballverein
+ )
+DESCRIPTION:TAGESZIEL: Ich kann Warenhandel buchen\, kalkulieren\, eine meh
+ rstufige ER und eine Geldflussrechnung erstellen – formative Prüfung 2 
+ gelöst.\n\nTo-do heute:\n☐ Warenhandel & Kalkulation (Folien krw_8 + Au
+ fgaben)\n☐ Mehrstufige Erfolgsrechnung (Folien krw_9)\n☐ Geldflussrech
+ nung (Folien krw10\, Übung Fussballverein)\n☐ Formative Prüfung 2 ohne
+  Lösung lösen\, dann korrigieren\n☐ Fehlerliste durchgehen (Vorbereitu
+ ng FP3 am 17.12.)\n\nSo lernen: Aufgaben aus dem Leimgruber zuerst ohne L
+ ösung lösen\, dann korrigieren. Jeden Fehler in die Fehlerliste schreibe
+ n.
+END:VEVENT
+BEGIN:VEVENT
+UID:eae0019daa3cd5ef5e0fbb63b73c50b4@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261215T140000
 DTEND;TZID=Europe/Zurich:20261215T150000
-SUMMARY:Lernen krw: Schwächste Themen nochmals üben
-DESCRIPTION:TAGESZIEL: Ich bin bereit für die formative Prüfung 3 (17.12.
- ).\n\nTo-do heute:\n☐ Gemischte Serie wie Prüfung lösen\n☐ Fehlerlis
- te durchgehen\n☐ Schwächste Themen nochmals üben\n\nSo lernen: Aufgabe
- n aus dem Leimgruber zuerst ohne Lösung lösen\, dann korrigieren. Jeden 
- Fehler in die Fehlerliste schreiben.
+SUMMARY:Lernen krw: Formative Prüfung 2 ohne Lösung lösen\, dann korrigi
+ eren
+DESCRIPTION:TAGESZIEL: Ich kann Warenhandel buchen\, kalkulieren\, eine meh
+ rstufige ER und eine Geldflussrechnung erstellen – formative Prüfung 2 
+ gelöst.\n\nTo-do heute:\n☐ Warenhandel & Kalkulation (Folien krw_8 + Au
+ fgaben)\n☐ Mehrstufige Erfolgsrechnung (Folien krw_9)\n☐ Geldflussrech
+ nung (Folien krw10\, Übung Fussballverein)\n☐ Formative Prüfung 2 ohne
+  Lösung lösen\, dann korrigieren\n☐ Fehlerliste durchgehen (Vorbereitu
+ ng FP3 am 17.12.)\n\nSo lernen: Aufgaben aus dem Leimgruber zuerst ohne L
+ ösung lösen\, dann korrigieren. Jeden Fehler in die Fehlerliste schreibe
+ n.
+END:VEVENT
+BEGIN:VEVENT
+UID:d56760149837f95ed88c011c70353802@lernplan-hs26
+DTSTAMP:20261023T120000Z
+DTSTART;TZID=Europe/Zurich:20261215T151500
+DTEND;TZID=Europe/Zurich:20261215T160000
+SUMMARY:Lernen krw: Fehlerliste durchgehen (Vorbereitung FP3 am 17.12.)
+DESCRIPTION:TAGESZIEL: Ich kann Warenhandel buchen\, kalkulieren\, eine meh
+ rstufige ER und eine Geldflussrechnung erstellen – formative Prüfung 2 
+ gelöst.\n\nTo-do heute:\n☐ Warenhandel & Kalkulation (Folien krw_8 + Au
+ fgaben)\n☐ Mehrstufige Erfolgsrechnung (Folien krw_9)\n☐ Geldflussrech
+ nung (Folien krw10\, Übung Fussballverein)\n☐ Formative Prüfung 2 ohne
+  Lösung lösen\, dann korrigieren\n☐ Fehlerliste durchgehen (Vorbereitu
+ ng FP3 am 17.12.)\n\nSo lernen: Aufgaben aus dem Leimgruber zuerst ohne L
+ ösung lösen\, dann korrigieren. Jeden Fehler in die Fehlerliste schreibe
+ n.
 END:VEVENT
 BEGIN:VEVENT
 UID:09d7884d17dafaf85d3fdc3b7a57fc2a@lernplan-hs26
@@ -962,9 +960,9 @@ SUMMARY:Lernen kbwl: Versicherungen & Risk Management
 DESCRIPTION:TAGESZIEL: Ich kann Versicherungsarten unterscheiden und Einkom
  mens-/Vermögenssteuer berechnen.\n\nTo-do heute:\n☐ Versicherungen & Ri
  sk Management\n☐ Steuern rechnen (Vorlesung von gestern nachbereiten)\n
- ☐ Nachholen vom 15.11.: formativen BWL-Test lösen & korrigieren\n\nSo l
- ernen: Aufgaben/formative Tests lösen\; Begriffe laut in eigenen Worten e
- rklären (keine Karteikarten).
+ ☐ Nachholen vom 15.11.: formativen BWL-Test lösen & korrigieren\n☐ Ba
+ nken-Mini-Repetition (von 4.12.)\n\nSo lernen: Aufgaben/formative Tests l
+ ösen\; Begriffe laut in eigenen Worten erklären (keine Karteikarten).
 END:VEVENT
 BEGIN:VEVENT
 UID:13d743a941184743170ad6ac05a71db6@lernplan-hs26
@@ -975,9 +973,9 @@ SUMMARY:Lernen kbwl: Steuern rechnen (Vorlesung von gestern nachbereiten)
 DESCRIPTION:TAGESZIEL: Ich kann Versicherungsarten unterscheiden und Einkom
  mens-/Vermögenssteuer berechnen.\n\nTo-do heute:\n☐ Versicherungen & Ri
  sk Management\n☐ Steuern rechnen (Vorlesung von gestern nachbereiten)\n
- ☐ Nachholen vom 15.11.: formativen BWL-Test lösen & korrigieren\n\nSo l
- ernen: Aufgaben/formative Tests lösen\; Begriffe laut in eigenen Worten e
- rklären (keine Karteikarten).
+ ☐ Nachholen vom 15.11.: formativen BWL-Test lösen & korrigieren\n☐ Ba
+ nken-Mini-Repetition (von 4.12.)\n\nSo lernen: Aufgaben/formative Tests l
+ ösen\; Begriffe laut in eigenen Worten erklären (keine Karteikarten).
 END:VEVENT
 BEGIN:VEVENT
 UID:8ad59b9f222b4a4f1c3f828c4758b195@lernplan-hs26
@@ -989,9 +987,24 @@ SUMMARY:Lernen kbwl: Nachholen vom 15.11.: formativen BWL-Test lösen & kor
 DESCRIPTION:TAGESZIEL: Ich kann Versicherungsarten unterscheiden und Einkom
  mens-/Vermögenssteuer berechnen.\n\nTo-do heute:\n☐ Versicherungen & Ri
  sk Management\n☐ Steuern rechnen (Vorlesung von gestern nachbereiten)\n
- ☐ Nachholen vom 15.11.: formativen BWL-Test lösen & korrigieren\n\nSo l
- ernen: Aufgaben/formative Tests lösen\; Begriffe laut in eigenen Worten e
- rklären (keine Karteikarten).
+ ☐ Nachholen vom 15.11.: formativen BWL-Test lösen & korrigieren\n☐ Ba
+ nken-Mini-Repetition (von 4.12.)\n\nSo lernen: Aufgaben/formative Tests l
+ ösen\; Begriffe laut in eigenen Worten erklären (keine Karteikarten).
+END:VEVENT
+BEGIN:VEVENT
+UID:ffbfa4f42c3a72265492fb79f9e5e163@lernplan-hs26
+DTSTAMP:20261023T120000Z
+DTSTART;TZID=Europe/Zurich:20261218T120000
+DTEND;TZID=Europe/Zurich:20261218T124500
+SUMMARY:Lernen kbwl: Banken-Mini-Repetition (von 4.12.): aktiv/passiv/indif
+ ferent · 4 Zinsfaktoren · Hypothekenrechnung (Zins auf Hypothekenbetrag!
+ )
+DESCRIPTION:TAGESZIEL: Ich kann Versicherungsarten unterscheiden und Einkom
+ mens-/Vermögenssteuer berechnen.\n\nTo-do heute:\n☐ Versicherungen & Ri
+ sk Management\n☐ Steuern rechnen (Vorlesung von gestern nachbereiten)\n
+ ☐ Nachholen vom 15.11.: formativen BWL-Test lösen & korrigieren\n☐ Ba
+ nken-Mini-Repetition (von 4.12.)\n\nSo lernen: Aufgaben/formative Tests l
+ ösen\; Begriffe laut in eigenen Worten erklären (keine Karteikarten).
 END:VEVENT
 BEGIN:VEVENT
 UID:6ea3e86926fb86ee8bbf783d52d43e20@lernplan-hs26
@@ -2370,103 +2383,108 @@ DESCRIPTION:To-do:\n☐ Haftpflicht\, Produkthaftpflicht\, Gewährleistung
  en
 END:VEVENT
 BEGIN:VEVENT
-UID:e96c8a1400e51105071e5a327e156d19@lernplan-hs26
+UID:44bb7269a659049847a26d369e8db36c@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
-SUMMARY:Ziel Konvergenz Rechnungswesen: Ich kann Abschlüsse bei AG/GmbH\, 
- Abschreibungen und Rechnungsabgrenzungen buchen.
-DESCRIPTION:To-do:\n☐ AG & GmbH: Gewinnverwendung\, Reserven\n☐ Abschre
- ibungen & Verluste aus Forderungen\n☐ Rechnungsabgrenzungen & Rückstell
- ungen\; Abendtest: 5 Aufgaben\n☐ Nachholen vom 15./17.11.: Kap. 21 Einze
- lunternehmung (21.01\, 21.02\, 21.04) + Aufgaben 12.01–12.04 · Quiz Fib
- u 4
+SUMMARY:Ziel Konvergenz Rechnungswesen: Nicht gemacht – verschoben (Neupl
+ anung 07.12.).
+DESCRIPTION:To-do:\n☐ → siehe ab Di 8.12.
 END:VEVENT
 BEGIN:VEVENT
-UID:066e2aebc889911e472bdabbb00f694f@lernplan-hs26
+UID:b3f0457a150dcf470000e6839a8caae8@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-SUMMARY:Ziel Informatik Grundlagen: Mein Datenbanken-Teil ist fertig und ic
- h kann Normalisierung erklären.
-DESCRIPTION:To-do:\n☐ Datenbanken & Normalisierung verstehen\n☐ Folien 
- für meinen Teil fertig\n☐ Subnetting-Repetition (Lücke vom 18.11.): /C
- IDR → Subnetzmaske\, Blockgrösse\, Netz-/Broadcast-Adresse\, Hosts · u
- ebungsaufgaben_IP_1–3 nochmals ohne Lösung · dazu 1× Gleitkomma norma
- lisieren (1\,xxx · 2ⁿ)
+SUMMARY:Ziel Informatik Grundlagen: Nicht gemacht – verschoben (Neuplanun
+ g 07.12.).
+DESCRIPTION:To-do:\n☐ → siehe ab Di 8.12.
 END:VEVENT
 BEGIN:VEVENT
-UID:1e256d76e6b15b3ef6ffbe35ce5528fb@lernplan-hs26
+UID:436a522d4c0be2874aa0d1a7816c9dd4@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
-SUMMARY:Ziel Marketing: Mein Teil vom Marketingplan (Mitbewerberanalyse) is
- t fertig geschrieben.
-DESCRIPTION:To-do:\n☐ Marketingplan: eigenen Teil fertigstellen\n☐ 333 
- Fragen Nr. 1–52 (falls noch offen)\, Fehler notieren
+SUMMARY:Ziel Marketing: Nicht gemacht – verschoben (Neuplanung 07.12.).
+DESCRIPTION:To-do:\n☐ → siehe ab Di 8.12.
 END:VEVENT
 BEGIN:VEVENT
-UID:35e5e7cd62fcb2c2e9692fa2880acc9c@lernplan-hs26
+UID:c0d1082fbfbd3e6d71003dcdd3ed9e4d@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
-SUMMARY:Ziel Konvergenz Recht: Mein Teil der Fallbearbeitung Kalt AG steht 
- und ich kenne die Grundzüge des Immaterialgüter- und Wettbewerbsrechts.
-DESCRIPTION:To-do:\n☐ Fallbearbeitung 2 Kalt AG: eigener Teil\n☐ Immate
- rialgüter- & Wettbewerbsrecht (LC S. 83–128)\n☐ Quizfragen aus dem Un
- terricht wiederholen
+SUMMARY:Ziel Konvergenz Recht: Nicht gemacht – verschoben (Neuplanung 07.
+ 12.).
+DESCRIPTION:To-do:\n☐ → siehe ab Di 8.12.
 END:VEVENT
 BEGIN:VEVENT
-UID:7dc405eb5e414589c8c336d821a5bcd3@lernplan-hs26
+UID:088bc65a95b5db96f34b12cfc5eea3d6@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-SUMMARY:Ziel Konvergenz Rechnungswesen: Ich kann Warenhandel buchen\, im Ha
- ndel kalkulieren und eine einfache Geldflussrechnung erstellen.
-DESCRIPTION:To-do:\n☐ Warenhandel & Kalkulation\n☐ Mehrstufige Erfolgsr
- echnung\n☐ Geldflussrechnung\; Abendtest: 1 gemischte Aufgabe
+SUMMARY:Ziel Konvergenz Rechnungswesen: Ich kann Einzelunternehmung\, AG-Gr
+ ündung\, Gewinnverwendung\, Abschreibungen\, Forderungsverluste\, Abgrenz
+ ungen und Rückstellungen buchen – Abendtest bestanden.
+DESCRIPTION:To-do:\n☐ Kap. 21 Einzelunternehmung: Theorie + 21.01\, 21.02
+ \, 21.04 · Aufgaben 12.01–12.04 · Quiz Fibu 4\n☐ Kap. 23/24 AG & Gmb
+ H: Gründung/Liberierung + Gewinnverwendung (Büchlein-Anleitung A+B) · 2
+ 3.01–23.09 · Quiz Fibu 5\n☐ Kap. 25 Abschreibungen linear/degressiv\,
+  direkt/indirekt\, Verkauf (Anleitung C) · 25.01–25.04\, 25.06 · Quiz 
+ 6a\n☐ Kap. 26 Verluste aus Forderungen & Delkredere + Kap. 27 Rechnungsa
+ bgrenzungen (Anleitung D+E) · 26.01–26.04 · 27.01–27.04 · Quiz 6b\n
+ ☐ Kap. 28 Rückstellungen (Anleitung F) · Aufgaben 28 · Quiz Fibu 8 ·
+  Büchlein fertigschreiben\n☐ ABENDTEST RW (14 Aufgaben\, ohne Unterlage
+ n ausser Kontenrahmen) – danach Lösungen bei Claude holen
 END:VEVENT
 BEGIN:VEVENT
-UID:12ded4bfa39763c13df49df31e04ac30@lernplan-hs26
+UID:eabd16f4586573f8b3ab5c0d1da987c5@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
-SUMMARY:Ziel Informatik Grundlagen: Ich halte heute Abend den Datenbanken-V
- ortrag sicher.
-DESCRIPTION:To-do:\n☐ Vortrag Datenbanken mit dem Team proben\n☐ Letzte
- r Check Folien & Technik\n☐ Router\, Switch\, Routing – Überblick + 5
-  Subnetting-Aufgaben zum Aufwärmen
+SUMMARY:Ziel Informatik Grundlagen: Mein Datenbanken-Vortrag sitzt (heute A
+ bend\, Zulassung!) und ich kann Subnetting mit den 5 Schritten lösen.
+DESCRIPTION:To-do:\n☐ Datenbanken & Normalisierung verstehen + Folien fü
+ r meinen Teil fertigstellen\n☐ Vortrag mit dem Team proben\, Zeit stoppe
+ n\, Technik-Check\n☐ Subnetting-Repetition: 5 Schritte · Test 10.0.5.20
+ 0/27 · uebungsaufgaben_IP_1–3 ohne Lösung\n☐ Letzter Durchlauf Vortr
+ ag (allein\, laut)
 END:VEVENT
 BEGIN:VEVENT
-UID:1d31e2d8f43ab893e27eb04154dcf875@lernplan-hs26
+UID:64b6ffb66fc932f6d518a05bb052b4ed@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-SUMMARY:Ziel Marketing: Marketingplan ist abgabebereit (Abgabe Sa 12.12.\, 
- 12:00) und die Präsentation ist geübt.
-DESCRIPTION:To-do:\n☐ Marketingplan Schlusskontrolle: Zitate\, KI-Dokumen
- tation\, PDF\n☐ Abschlusspräsentation mit Team proben
+SUMMARY:Ziel Marketing: Marketingplan ist abgabebereit (Sa 12.12.\, 12:00) 
+ und die Abschlusspräsentation (14.12.) ist geprobt.
+DESCRIPTION:To-do:\n☐ Marketingplan: eigenen Teil (Mitbewerberanalyse) fe
+ rtig + Schlusskontrolle (Zitate\, KI-Doku\, PDF)\n☐ Abschlusspräsentati
+ on mit dem Team proben\n☐ Nur falls Marketingplan fertig: 333 Fragen Nr.
+  1–52\, Fehler notieren
 END:VEVENT
 BEGIN:VEVENT
-UID:102f572d5b579f3f1653fde92a7809a1@lernplan-hs26
+UID:afe5fbb377bd35880b6b1ea1032b0505@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
-SUMMARY:Ziel Konvergenz Recht: Ich kann die Kalt-AG-Präsentation halten un
- d kenne SchKG\, Steuer-/SV-Recht und Datenschutz in Grundzügen.
-DESCRIPTION:To-do:\n☐ Präsentation Kalt AG (17.12.) proben\n☐ SchKG & 
- Verfahrensrecht (LC S. 130–153)\n☐ Steuer-/SV-Recht & Datenschutz (DSG
- )
+SUMMARY:Ziel Konvergenz Recht: Mein Teil der Fallbearbeitung Kalt AG steht 
+ und die Präsentation (17.12.) sitzt.
+DESCRIPTION:To-do:\n☐ Fallbearbeitung 2 Kalt AG: eigenen Teil fertigstell
+ en (Bewertungsraster beachten)\n☐ Präsentation Kalt AG proben\n☐ Imma
+ terialgüter- & Wettbewerbsrecht (Folien Ordner 06) + Kurztest dazu
 END:VEVENT
 BEGIN:VEVENT
-UID:a40eba9dec285e7667d423b50199080c@lernplan-hs26
+UID:ae60c31fcce55b8cfff6e1c08ab331c6@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:Ziel Konvergenz Rechnungswesen: Ich bin bereit für die formative P
- rüfung 3 (17.12.).
-DESCRIPTION:To-do:\n☐ Gemischte Serie wie Prüfung lösen\n☐ Fehlerlist
- e durchgehen\n☐ Schwächste Themen nochmals üben
+SUMMARY:Ziel Konvergenz Rechnungswesen: Ich kann Warenhandel buchen\, kalku
+ lieren\, eine mehrstufige ER und eine Geldflussrechnung erstellen – form
+ ative Prüfung 2 gelöst.
+DESCRIPTION:To-do:\n☐ Warenhandel & Kalkulation (Folien krw_8 + Aufgaben)
+ \n☐ Mehrstufige Erfolgsrechnung (Folien krw_9)\n☐ Geldflussrechnung (F
+ olien krw10\, Übung Fussballverein)\n☐ Formative Prüfung 2 ohne Lösun
+ g lösen\, dann korrigieren\n☐ Fehlerliste durchgehen (Vorbereitung FP3 
+ am 17.12.)
 END:VEVENT
 BEGIN:VEVENT
 UID:d691664d67755b49753a3d44e84abb43@lernplan-hs26
@@ -2487,6 +2505,6 @@ SUMMARY:Ziel Konvergenz BWL: Ich kann Versicherungsarten unterscheiden und
  Einkommens-/Vermögenssteuer berechnen.
 DESCRIPTION:To-do:\n☐ Versicherungen & Risk Management\n☐ Steuern rechn
  en (Vorlesung von gestern nachbereiten)\n☐ Nachholen vom 15.11.: formati
- ven BWL-Test lösen & korrigieren
+ ven BWL-Test lösen & korrigieren\n☐ Banken-Mini-Repetition (von 4.12.)
 END:VEVENT
 END:VCALENDAR
