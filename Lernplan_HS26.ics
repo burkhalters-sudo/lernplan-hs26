@@ -846,8 +846,10 @@ DESCRIPTION:TAGESZIEL: Ich kann Warenhandel buchen\, kalkulieren\, eine meh
  nk-KK = Wechselkonto\; private Ausgaben nicht erfolgswirksam\; Quiz 5: Sac
  heinlage-Buchung\, Gründungsaufwand = Verwaltungsaufwand\, Verlustvortrag
   vortragen oder ausbuchen\, nicht einbez. AK = Aktivkonto\, direkte Steuer
- n = Klasse 8\n\nSo lernen: Aufgaben aus dem Leimgruber zuerst ohne Lösung
-  lösen\, dann korrigieren. Jeden Fehler in die Fehlerliste schreiben.
+ n = Klasse 8\; Quiz 5 GmbH: GmbH = AG-Regeln (Reserven\, VSt)\, VSt-Buchun
+ gskette\, Verlust abbauen = Reserven an Verlustvortrag\n\nSo lernen: Aufga
+ ben aus dem Leimgruber zuerst ohne Lösung lösen\, dann korrigieren. Jede
+ n Fehler in die Fehlerliste schreiben.
 END:VEVENT
 BEGIN:VEVENT
 UID:93ed03921c165934136d1bf0b22c441c@lernplan-hs26
@@ -865,8 +867,10 @@ DESCRIPTION:TAGESZIEL: Ich kann Warenhandel buchen\, kalkulieren\, eine meh
  nk-KK = Wechselkonto\; private Ausgaben nicht erfolgswirksam\; Quiz 5: Sac
  heinlage-Buchung\, Gründungsaufwand = Verwaltungsaufwand\, Verlustvortrag
   vortragen oder ausbuchen\, nicht einbez. AK = Aktivkonto\, direkte Steuer
- n = Klasse 8\n\nSo lernen: Aufgaben aus dem Leimgruber zuerst ohne Lösung
-  lösen\, dann korrigieren. Jeden Fehler in die Fehlerliste schreiben.
+ n = Klasse 8\; Quiz 5 GmbH: GmbH = AG-Regeln (Reserven\, VSt)\, VSt-Buchun
+ gskette\, Verlust abbauen = Reserven an Verlustvortrag\n\nSo lernen: Aufga
+ ben aus dem Leimgruber zuerst ohne Lösung lösen\, dann korrigieren. Jede
+ n Fehler in die Fehlerliste schreiben.
 END:VEVENT
 BEGIN:VEVENT
 UID:2cdae13f5812c667a23c15ba37aa7d6b@lernplan-hs26
@@ -885,8 +889,10 @@ DESCRIPTION:TAGESZIEL: Ich kann Warenhandel buchen\, kalkulieren\, eine meh
  nk-KK = Wechselkonto\; private Ausgaben nicht erfolgswirksam\; Quiz 5: Sac
  heinlage-Buchung\, Gründungsaufwand = Verwaltungsaufwand\, Verlustvortrag
   vortragen oder ausbuchen\, nicht einbez. AK = Aktivkonto\, direkte Steuer
- n = Klasse 8\n\nSo lernen: Aufgaben aus dem Leimgruber zuerst ohne Lösung
-  lösen\, dann korrigieren. Jeden Fehler in die Fehlerliste schreiben.
+ n = Klasse 8\; Quiz 5 GmbH: GmbH = AG-Regeln (Reserven\, VSt)\, VSt-Buchun
+ gskette\, Verlust abbauen = Reserven an Verlustvortrag\n\nSo lernen: Aufga
+ ben aus dem Leimgruber zuerst ohne Lösung lösen\, dann korrigieren. Jede
+ n Fehler in die Fehlerliste schreiben.
 END:VEVENT
 BEGIN:VEVENT
 UID:eae0019daa3cd5ef5e0fbb63b73c50b4@lernplan-hs26
@@ -905,11 +911,13 @@ DESCRIPTION:TAGESZIEL: Ich kann Warenhandel buchen\, kalkulieren\, eine meh
  nk-KK = Wechselkonto\; private Ausgaben nicht erfolgswirksam\; Quiz 5: Sac
  heinlage-Buchung\, Gründungsaufwand = Verwaltungsaufwand\, Verlustvortrag
   vortragen oder ausbuchen\, nicht einbez. AK = Aktivkonto\, direkte Steuer
- n = Klasse 8\n\nSo lernen: Aufgaben aus dem Leimgruber zuerst ohne Lösung
-  lösen\, dann korrigieren. Jeden Fehler in die Fehlerliste schreiben.
+ n = Klasse 8\; Quiz 5 GmbH: GmbH = AG-Regeln (Reserven\, VSt)\, VSt-Buchun
+ gskette\, Verlust abbauen = Reserven an Verlustvortrag\n\nSo lernen: Aufga
+ ben aus dem Leimgruber zuerst ohne Lösung lösen\, dann korrigieren. Jede
+ n Fehler in die Fehlerliste schreiben.
 END:VEVENT
 BEGIN:VEVENT
-UID:fb57daf420bfa19437ef3cfb81c61fc0@lernplan-hs26
+UID:bb5529659f0ad077ad5fe7dde01512c2@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261215T151500
 DTEND;TZID=Europe/Zurich:20261215T160000
@@ -917,7 +925,9 @@ SUMMARY:Lernen krw: Fehlerliste durchgehen (Vorbereitung FP3 am 17.12.) –
   u.a. Quiz 4: AHV-Einkommen = Eigenlohn + Gewinn\; Bank-KK = Wechselkonto\
  ; private Ausgaben nicht erfolgswirksam\; Quiz 5: Sacheinlage-Buchung\, Gr
  ündungsaufwand = Verwaltungsaufwand\, Verlustvortrag vortragen oder ausbu
- chen\, nicht einbez. AK = Aktivkonto\, direkte Steuern = Klasse 8
+ chen\, nicht einbez. AK = Aktivkonto\, direkte Steuern = Klasse 8\; Quiz 5
+  GmbH: GmbH = AG-Regeln (Reserven\, VSt)\, VSt-Buchungskette\, Verlust abb
+ auen = Reserven an Verlustvortrag
 DESCRIPTION:TAGESZIEL: Ich kann Warenhandel buchen\, kalkulieren\, eine meh
  rstufige ER und eine Geldflussrechnung erstellen – formative Prüfung 2 
  gelöst.\n\nTo-do heute:\n☐ Warenhandel & Kalkulation (Folien krw_8 + Au
@@ -928,8 +938,10 @@ DESCRIPTION:TAGESZIEL: Ich kann Warenhandel buchen\, kalkulieren\, eine meh
  nk-KK = Wechselkonto\; private Ausgaben nicht erfolgswirksam\; Quiz 5: Sac
  heinlage-Buchung\, Gründungsaufwand = Verwaltungsaufwand\, Verlustvortrag
   vortragen oder ausbuchen\, nicht einbez. AK = Aktivkonto\, direkte Steuer
- n = Klasse 8\n\nSo lernen: Aufgaben aus dem Leimgruber zuerst ohne Lösung
-  lösen\, dann korrigieren. Jeden Fehler in die Fehlerliste schreiben.
+ n = Klasse 8\; Quiz 5 GmbH: GmbH = AG-Regeln (Reserven\, VSt)\, VSt-Buchun
+ gskette\, Verlust abbauen = Reserven an Verlustvortrag\n\nSo lernen: Aufga
+ ben aus dem Leimgruber zuerst ohne Lösung lösen\, dann korrigieren. Jede
+ n Fehler in die Fehlerliste schreiben.
 END:VEVENT
 BEGIN:VEVENT
 UID:09d7884d17dafaf85d3fdc3b7a57fc2a@lernplan-hs26
@@ -2507,7 +2519,8 @@ DESCRIPTION:To-do:\n☐ Warenhandel & Kalkulation (Folien krw_8 + Aufgaben)
   Wechselkonto\; private Ausgaben nicht erfolgswirksam\; Quiz 5: Sacheinlag
  e-Buchung\, Gründungsaufwand = Verwaltungsaufwand\, Verlustvortrag vortra
  gen oder ausbuchen\, nicht einbez. AK = Aktivkonto\, direkte Steuern = Kla
- sse 8
+ sse 8\; Quiz 5 GmbH: GmbH = AG-Regeln (Reserven\, VSt)\, VSt-Buchungskette
+ \, Verlust abbauen = Reserven an Verlustvortrag
 END:VEVENT
 BEGIN:VEVENT
 UID:d691664d67755b49753a3d44e84abb43@lernplan-hs26
