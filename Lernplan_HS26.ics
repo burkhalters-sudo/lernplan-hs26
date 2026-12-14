@@ -1184,18 +1184,36 @@ DESCRIPTION:333 Fragen Nr. 78–107 (Kap. 4 Marktforschung)\n\nSo lernen: 3
   Ca. 30 Fragen pro Block.\n\nLernziel nachher im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
-UID:9aa9fea9aa5c5d8134b7ec0dc08f64d0@lernplan-hs26
+UID:cd8f1040cc7d70887b5608872b67faa1@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261221T160000
 DTEND;TZID=Europe/Zurich:20261221T170000
-SUMMARY:Lernen beor: Optimale Bestellmenge (Andler) üben: Formel herleiten
+SUMMARY:Lernen beor: Formel-Check (10 Min.\, alle Formeln aus dem Kopf\, Do
+ c «Formelsammlung BOR») · Optimale Bestellmenge (Andler) üben: Formel 
+ herleiten\, Probeprüfung Aufg. 2 neu rechnen\, Übungen V08 (Andlerformel
+ \, Bedarfsermittlung\, Bestandsverlauf) · Meldebestand/Mindestbestand
+DESCRIPTION:Formel-Check (10 Min.\, alle Formeln aus dem Kopf\, Doc «Forme
+ lsammlung BOR») · Optimale Bestellmenge (Andler) üben: Formel herleiten
  \, Probeprüfung Aufg. 2 neu rechnen\, Übungen V08 (Andlerformel\, Bedarf
- sermittlung\, Bestandsverlauf) · Meldebestand/Mindestbestand
-DESCRIPTION:Optimale Bestellmenge (Andler) üben: Formel herleiten\, Probep
- rüfung Aufg. 2 neu rechnen\, Übungen V08 (Andlerformel\, Bedarfsermittlu
- ng\, Bestandsverlauf) · Meldebestand/Mindestbestand\n\nSo lernen: Kapitel
-  der Zusammenfassung durchgehen und mit eigenem Beispiel (Hotelküche/Food
- truck) verknüpfen.\n\nLernziel nachher im Tracker abhaken.
+ sermittlung\, Bestandsverlauf) · Meldebestand/Mindestbestand\n\nSo lernen
+ : Kapitel der Zusammenfassung durchgehen und mit eigenem Beispiel (Hotelk
+ üche/Foodtruck) verknüpfen.\n\nLernziel nachher im Tracker abhaken.
+END:VEVENT
+BEGIN:VEVENT
+UID:cd8f1040cc7d70887b5608872b67faa1@lernplan-hs26
+DTSTAMP:20261023T120000Z
+DTSTART;TZID=Europe/Zurich:20261221T160000
+DTEND;TZID=Europe/Zurich:20261221T170000
+SUMMARY:Lernen beor: Formel-Check (10 Min.\, alle Formeln aus dem Kopf\, Do
+ c «Formelsammlung BOR») · Optimale Bestellmenge (Andler) üben: Formel 
+ herleiten\, Probeprüfung Aufg. 2 neu rechnen\, Übungen V08 (Andlerformel
+ \, Bedarfsermittlung\, Bestandsverlauf) · Meldebestand/Mindestbestand
+DESCRIPTION:Formel-Check (10 Min.\, alle Formeln aus dem Kopf\, Doc «Forme
+ lsammlung BOR») · Optimale Bestellmenge (Andler) üben: Formel herleiten
+ \, Probeprüfung Aufg. 2 neu rechnen\, Übungen V08 (Andlerformel\, Bedarf
+ sermittlung\, Bestandsverlauf) · Meldebestand/Mindestbestand\n\nSo lernen
+ : Kapitel der Zusammenfassung durchgehen und mit eigenem Beispiel (Hotelk
+ üche/Foodtruck) verknüpfen.\n\nLernziel nachher im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
 UID:c4d402dc72098daf72bc3ad383890e67@lernplan-hs26
@@ -1356,18 +1374,20 @@ DESCRIPTION:Steuer- & Sozialversicherungsrecht\n\nSo lernen: Fall lösen mi
   dem Unterricht nutzen.\n\nLernziel nachher im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
-UID:48c6198ac74e528133ed2e303c1be3e8@lernplan-hs26
+UID:25f412446adcda9a48a9cdf3ac821aa1@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261228T144500
 DTEND;TZID=Europe/Zurich:20261228T154500
-SUMMARY:Lernen beor: Organisation\, Führung\, Absatz\, Entwicklung + Eisbe
+SUMMARY:Lernen beor: Formel-Check (10 Min.\, alle Formeln aus dem Kopf\, Do
+ c «Formelsammlung BOR») · Organisation\, Führung\, Absatz\, Entwicklun
+ g + Eisbergfragen V1–V6 (Konstruktion: 4 Stufen Planen–Konzipieren–E
+ ntwerfen–Ausarbeiten)
+DESCRIPTION:Formel-Check (10 Min.\, alle Formeln aus dem Kopf\, Doc «Forme
+ lsammlung BOR») · Organisation\, Führung\, Absatz\, Entwicklung + Eisbe
  rgfragen V1–V6 (Konstruktion: 4 Stufen Planen–Konzipieren–Entwerfen
- –Ausarbeiten)
-DESCRIPTION:Organisation\, Führung\, Absatz\, Entwicklung + Eisbergfragen 
- V1–V6 (Konstruktion: 4 Stufen Planen–Konzipieren–Entwerfen–Ausarbe
- iten)\n\nSo lernen: Kapitel der Zusammenfassung durchgehen und mit eigenem
-  Beispiel (Hotelküche/Foodtruck) verknüpfen.\n\nLernziel nachher im Trac
- ker abhaken.
+ –Ausarbeiten)\n\nSo lernen: Kapitel der Zusammenfassung durchgehen und m
+ it eigenem Beispiel (Hotelküche/Foodtruck) verknüpfen.\n\nLernziel nachh
+ er im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
 UID:4dd13cd8eeaab3c674607bd2321a8835@lernplan-hs26
@@ -1637,18 +1657,20 @@ DESCRIPTION:Repetition LE11–19\n\nSo lernen: Methode an einem eigenen Bei
  .\n\nLernziel nachher im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
-UID:e6f03bd57b646d74dee5c4cec9d9733c@lernplan-hs26
+UID:8dd3065d8f133dbab3c23f1c574510f4@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20270106T144500
 DTEND;TZID=Europe/Zurich:20270106T154500
-SUMMARY:Lernen beor: Beschaffung\, Fertigung\, Logistik + Eisbergfragen V7
+SUMMARY:Lernen beor: Formel-Check (10 Min.\, alle Formeln aus dem Kopf\, Do
+ c «Formelsammlung BOR») · Beschaffung\, Fertigung\, Logistik + Eisbergf
+ ragen V7–V10 · Grobkapazitätsplanung (Übung V07 + Probeprüfung Aufg.
+  3 inkl. Belastungsdiagramm)
+DESCRIPTION:Formel-Check (10 Min.\, alle Formeln aus dem Kopf\, Doc «Forme
+ lsammlung BOR») · Beschaffung\, Fertigung\, Logistik + Eisbergfragen V7
  –V10 · Grobkapazitätsplanung (Übung V07 + Probeprüfung Aufg. 3 inkl.
-  Belastungsdiagramm)
-DESCRIPTION:Beschaffung\, Fertigung\, Logistik + Eisbergfragen V7–V10 · 
- Grobkapazitätsplanung (Übung V07 + Probeprüfung Aufg. 3 inkl. Belastung
- sdiagramm)\n\nSo lernen: Kapitel der Zusammenfassung durchgehen und mit ei
- genem Beispiel (Hotelküche/Foodtruck) verknüpfen.\n\nLernziel nachher im
-  Tracker abhaken.
+  Belastungsdiagramm)\n\nSo lernen: Kapitel der Zusammenfassung durchgehen 
+ und mit eigenem Beispiel (Hotelküche/Foodtruck) verknüpfen.\n\nLernziel 
+ nachher im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
 UID:5dc18b4dbad16b3659631c6be8a5de0c@lernplan-hs26
@@ -1921,18 +1943,20 @@ DESCRIPTION:Netzwerke-Mix\n\nSo lernen: Kurzes Erklärvideo\, dann Aufgaben
  hi + ZF.\n\nLernziel nachher im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
-UID:ee4072f26d89d3b845e89868982ca3e9@lernplan-hs26
+UID:91a231d6ec75a17dc948c821bd21e020@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20270113T144500
 DTEND;TZID=Europe/Zurich:20270113T154500
-SUMMARY:Lernen beor: Controlling (Eisbergfragen V11\, Kalkulation Serien 50
+SUMMARY:Lernen beor: Formel-Check (10 Min.\, alle Formeln aus dem Kopf\, Do
+ c «Formelsammlung BOR») · Controlling (Eisbergfragen V11\, Kalkulation 
+ Serien 50/200 = Probeprüfung Aufg. 4) + QM (Eisbergfragen V12) + Probepr
+ üfung komplett wiederholen
+DESCRIPTION:Formel-Check (10 Min.\, alle Formeln aus dem Kopf\, Doc «Forme
+ lsammlung BOR») · Controlling (Eisbergfragen V11\, Kalkulation Serien 50
  /200 = Probeprüfung Aufg. 4) + QM (Eisbergfragen V12) + Probeprüfung kom
- plett wiederholen
-DESCRIPTION:Controlling (Eisbergfragen V11\, Kalkulation Serien 50/200 = Pr
- obeprüfung Aufg. 4) + QM (Eisbergfragen V12) + Probeprüfung komplett wie
- derholen\n\nSo lernen: Kapitel der Zusammenfassung durchgehen und mit eige
- nem Beispiel (Hotelküche/Foodtruck) verknüpfen.\n\nLernziel nachher im T
- racker abhaken.
+ plett wiederholen\n\nSo lernen: Kapitel der Zusammenfassung durchgehen und
+  mit eigenem Beispiel (Hotelküche/Foodtruck) verknüpfen.\n\nLernziel nac
+ hher im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
 UID:2fd2d2de76e3f6698e22b133d7a9b700@lernplan-hs26
@@ -2336,14 +2360,16 @@ DESCRIPTION:Lücken schliessen\n\nSo lernen: Fall lösen mit OR/ZGB in der
  nutzen.\n\nLernziel nachher im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
-UID:1fd8a903415383fd82124e0d06dfb37b@lernplan-hs26
+UID:4faee26ba7c56cd7c25450fd79268309@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20270128T083000
 DTEND;TZID=Europe/Zurich:20270128T093000
-SUMMARY:Lernen beor: System\, Organisation\, Führung
-DESCRIPTION:System\, Organisation\, Führung\n\nSo lernen: Kapitel der Zusa
- mmenfassung durchgehen und mit eigenem Beispiel (Hotelküche/Foodtruck) ve
- rknüpfen.\n\nLernziel nachher im Tracker abhaken.
+SUMMARY:Lernen beor: Formel-Check (10 Min.\, alle Formeln aus dem Kopf\, Do
+ c «Formelsammlung BOR») · System\, Organisation\, Führung
+DESCRIPTION:Formel-Check (10 Min.\, alle Formeln aus dem Kopf\, Doc «Forme
+ lsammlung BOR») · System\, Organisation\, Führung\n\nSo lernen: Kapitel
+  der Zusammenfassung durchgehen und mit eigenem Beispiel (Hotelküche/Food
+ truck) verknüpfen.\n\nLernziel nachher im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
 UID:e4397b8079f277a0a673dc13cd01030b@lernplan-hs26
