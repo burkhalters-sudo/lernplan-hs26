@@ -1184,6 +1184,20 @@ DESCRIPTION:333 Fragen Nr. 78–107 (Kap. 4 Marktforschung)\n\nSo lernen: 3
   Ca. 30 Fragen pro Block.\n\nLernziel nachher im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
+UID:9aa9fea9aa5c5d8134b7ec0dc08f64d0@lernplan-hs26
+DTSTAMP:20261023T120000Z
+DTSTART;TZID=Europe/Zurich:20261221T160000
+DTEND;TZID=Europe/Zurich:20261221T170000
+SUMMARY:Lernen beor: Optimale Bestellmenge (Andler) üben: Formel herleiten
+ \, Probeprüfung Aufg. 2 neu rechnen\, Übungen V08 (Andlerformel\, Bedarf
+ sermittlung\, Bestandsverlauf) · Meldebestand/Mindestbestand
+DESCRIPTION:Optimale Bestellmenge (Andler) üben: Formel herleiten\, Probep
+ rüfung Aufg. 2 neu rechnen\, Übungen V08 (Andlerformel\, Bedarfsermittlu
+ ng\, Bestandsverlauf) · Meldebestand/Mindestbestand\n\nSo lernen: Kapitel
+  der Zusammenfassung durchgehen und mit eigenem Beispiel (Hotelküche/Food
+ truck) verknüpfen.\n\nLernziel nachher im Tracker abhaken.
+END:VEVENT
+BEGIN:VEVENT
 UID:c4d402dc72098daf72bc3ad383890e67@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261222T083000
@@ -1342,14 +1356,18 @@ DESCRIPTION:Steuer- & Sozialversicherungsrecht\n\nSo lernen: Fall lösen mi
   dem Unterricht nutzen.\n\nLernziel nachher im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
-UID:92dc79cfae48eeb4a3c5d83e6cadd05f@lernplan-hs26
+UID:48c6198ac74e528133ed2e303c1be3e8@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261228T144500
 DTEND;TZID=Europe/Zurich:20261228T154500
-SUMMARY:Lernen beor: Organisation\, Führung\, Absatz\, Entwicklung
-DESCRIPTION:Organisation\, Führung\, Absatz\, Entwicklung\n\nSo lernen: Ka
- pitel der Zusammenfassung durchgehen und mit eigenem Beispiel (Hotelküche
- /Foodtruck) verknüpfen.\n\nLernziel nachher im Tracker abhaken.
+SUMMARY:Lernen beor: Organisation\, Führung\, Absatz\, Entwicklung + Eisbe
+ rgfragen V1–V6 (Konstruktion: 4 Stufen Planen–Konzipieren–Entwerfen
+ –Ausarbeiten)
+DESCRIPTION:Organisation\, Führung\, Absatz\, Entwicklung + Eisbergfragen 
+ V1–V6 (Konstruktion: 4 Stufen Planen–Konzipieren–Entwerfen–Ausarbe
+ iten)\n\nSo lernen: Kapitel der Zusammenfassung durchgehen und mit eigenem
+  Beispiel (Hotelküche/Foodtruck) verknüpfen.\n\nLernziel nachher im Trac
+ ker abhaken.
 END:VEVENT
 BEGIN:VEVENT
 UID:4dd13cd8eeaab3c674607bd2321a8835@lernplan-hs26
@@ -1619,14 +1637,18 @@ DESCRIPTION:Repetition LE11–19\n\nSo lernen: Methode an einem eigenen Bei
  .\n\nLernziel nachher im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
-UID:a43efe6c7f7006c2938314908fe8da05@lernplan-hs26
+UID:e6f03bd57b646d74dee5c4cec9d9733c@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20270106T144500
 DTEND;TZID=Europe/Zurich:20270106T154500
-SUMMARY:Lernen beor: Beschaffung\, Fertigung\, Logistik
-DESCRIPTION:Beschaffung\, Fertigung\, Logistik\n\nSo lernen: Kapitel der Zu
- sammenfassung durchgehen und mit eigenem Beispiel (Hotelküche/Foodtruck) 
- verknüpfen.\n\nLernziel nachher im Tracker abhaken.
+SUMMARY:Lernen beor: Beschaffung\, Fertigung\, Logistik + Eisbergfragen V7
+ –V10 · Grobkapazitätsplanung (Übung V07 + Probeprüfung Aufg. 3 inkl.
+  Belastungsdiagramm)
+DESCRIPTION:Beschaffung\, Fertigung\, Logistik + Eisbergfragen V7–V10 · 
+ Grobkapazitätsplanung (Übung V07 + Probeprüfung Aufg. 3 inkl. Belastung
+ sdiagramm)\n\nSo lernen: Kapitel der Zusammenfassung durchgehen und mit ei
+ genem Beispiel (Hotelküche/Foodtruck) verknüpfen.\n\nLernziel nachher im
+  Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
 UID:5dc18b4dbad16b3659631c6be8a5de0c@lernplan-hs26
@@ -1899,14 +1921,18 @@ DESCRIPTION:Netzwerke-Mix\n\nSo lernen: Kurzes Erklärvideo\, dann Aufgaben
  hi + ZF.\n\nLernziel nachher im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
-UID:c332a4d14d380708732c203918a1ee74@lernplan-hs26
+UID:ee4072f26d89d3b845e89868982ca3e9@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20270113T144500
 DTEND;TZID=Europe/Zurich:20270113T154500
-SUMMARY:Lernen beor: Controlling\, QM + Probeprüfung wiederholen
-DESCRIPTION:Controlling\, QM + Probeprüfung wiederholen\n\nSo lernen: Kapi
- tel der Zusammenfassung durchgehen und mit eigenem Beispiel (Hotelküche/F
- oodtruck) verknüpfen.\n\nLernziel nachher im Tracker abhaken.
+SUMMARY:Lernen beor: Controlling (Eisbergfragen V11\, Kalkulation Serien 50
+ /200 = Probeprüfung Aufg. 4) + QM (Eisbergfragen V12) + Probeprüfung kom
+ plett wiederholen
+DESCRIPTION:Controlling (Eisbergfragen V11\, Kalkulation Serien 50/200 = Pr
+ obeprüfung Aufg. 4) + QM (Eisbergfragen V12) + Probeprüfung komplett wie
+ derholen\n\nSo lernen: Kapitel der Zusammenfassung durchgehen und mit eige
+ nem Beispiel (Hotelküche/Foodtruck) verknüpfen.\n\nLernziel nachher im T
+ racker abhaken.
 END:VEVENT
 BEGIN:VEVENT
 UID:2fd2d2de76e3f6698e22b133d7a9b700@lernplan-hs26
