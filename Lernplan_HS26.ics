@@ -948,6 +948,25 @@ DESCRIPTION:TAGESZIEL: Mein Kalt-AG-Teil ist fertig und geprobt\, und ich k
  dann korrigieren. Jeden Fehler in die Fehlerliste schreiben.
 END:VEVENT
 BEGIN:VEVENT
+UID:d7b43b761d48585b15917b66d6e0dc9d@lernplan-hs26
+DTSTAMP:20261023T120000Z
+DTSTART;TZID=Europe/Zurich:20261215T161500
+DTEND;TZID=Europe/Zurich:20261215T170000
+SUMMARY:Lernen krw: Nachholen 8.12.: Quiz Fibu 6b (Forderungsverluste) + Qu
+ iz Fibu 8 (Abgrenzungen/Rückstellungen) lösen\, mit Lösung vergleichen\
+ , Fotos an Claude
+DESCRIPTION:TAGESZIEL: Mein Kalt-AG-Teil ist fertig und geprobt\, und ich k
+ ann Warenhandel und Kalkulation lösen.\n\nTo-do heute:\n☐ Kalt AG: eige
+ nen Teil fertigstellen (Bewertungsraster beachten) – Präsentation Do 17
+ .12.!\n☐ Präsentation Kalt AG laut proben\, Zeit stoppen\n☐ Warenhand
+ el & Kalkulation (Folien krw_8 + Aufgaben)\n☐ Formative Prüfung 2 ohne 
+ Lösung lösen (enthält mehrstufige ER)\, dann korrigieren\n☐ Fehlerlis
+ te (FP3 am 17.12.): Quiz 4–6a-Lücken + Abendtest Aufg. 3 (indirekt = WB
+ -Konto\, Restwert) und 11 (Ertrag im Voraus = Ertrag an PRA) nochmals lös
+ en\n\nSo lernen: Aufgaben aus dem Leimgruber zuerst ohne Lösung lösen\, 
+ dann korrigieren. Jeden Fehler in die Fehlerliste schreiben.
+END:VEVENT
+BEGIN:VEVENT
 UID:62887c0e47e6f04cd26606ffaee8a558@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261216T083000
@@ -984,6 +1003,23 @@ DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261216T104500
 DTEND;TZID=Europe/Zurich:20261216T114500
 SUMMARY:Lernen infgl: 2. formative Prüfung vorbereiten (heute Abend)
+DESCRIPTION:TAGESZIEL: Ich bin bereit für FP3 Rechnungswesen und die 2. fo
+ rmative Prüfung Informatik heute Abend.\n\nTo-do heute:\n☐ Geldflussrec
+ hnung (Folien krw10\, Übung Fussballverein) + mehrstufige ER kurz repetie
+ ren\n☐ Kalt AG: letzter Durchlauf laut\, allein\n☐ 2. formative Prüfu
+ ng vorbereiten (heute Abend)\n☐ Subnetting-Repetition (von 9.12.): 5 Sch
+ ritte · 10.0.5.200/27 · uebungsaufgaben_IP_1–3 ohne Lösung\n\nSo lern
+ en: Kurzes Erklärvideo\, dann Aufgaben rechnen bis es ohne Hilfe klappt. 
+ Material: Informatik ZF Aufgaben_Alen_Thi + ZF.
+END:VEVENT
+BEGIN:VEVENT
+UID:e465820fbfaa22e25c6b12d3ab47c039@lernplan-hs26
+DTSTAMP:20261023T120000Z
+DTSTART;TZID=Europe/Zurich:20261216T114500
+DTEND;TZID=Europe/Zurich:20261216T123000
+SUMMARY:Lernen infgl: Nachholen 9.12.: Datenbanken & Normalisierung – 1./
+ 2./3. Normalform mit uebungNormalformen (kommt evtl. in der 2. FP heute Ab
+ end)
 DESCRIPTION:TAGESZIEL: Ich bin bereit für FP3 Rechnungswesen und die 2. fo
  rmative Prüfung Informatik heute Abend.\n\nTo-do heute:\n☐ Geldflussrec
  hnung (Folien krw10\, Übung Fussballverein) + mehrstufige ER kurz repetie
@@ -1182,6 +1218,22 @@ DESCRIPTION:333 Fragen Nr. 78–107 (Kap. 4 Marktforschung)\n\nSo lernen: 3
   formulieren\, erst dann in Teil II vergleichen. Falsche oder unsichere Fr
  agen-Nummern notieren (Fehlerliste) – die kommen im 2. Durchgang wieder.
   Ca. 30 Fragen pro Block.\n\nLernziel nachher im Tracker abhaken.
+END:VEVENT
+BEGIN:VEVENT
+UID:cd8f1040cc7d70887b5608872b67faa1@lernplan-hs26
+DTSTAMP:20261023T120000Z
+DTSTART;TZID=Europe/Zurich:20261221T160000
+DTEND;TZID=Europe/Zurich:20261221T170000
+SUMMARY:Lernen beor: Formel-Check (10 Min.\, alle Formeln aus dem Kopf\, Do
+ c «Formelsammlung BOR») · Optimale Bestellmenge (Andler) üben: Formel 
+ herleiten\, Probeprüfung Aufg. 2 neu rechnen\, Übungen V08 (Andlerformel
+ \, Bedarfsermittlung\, Bestandsverlauf) · Meldebestand/Mindestbestand
+DESCRIPTION:Formel-Check (10 Min.\, alle Formeln aus dem Kopf\, Doc «Forme
+ lsammlung BOR») · Optimale Bestellmenge (Andler) üben: Formel herleiten
+ \, Probeprüfung Aufg. 2 neu rechnen\, Übungen V08 (Andlerformel\, Bedarf
+ sermittlung\, Bestandsverlauf) · Meldebestand/Mindestbestand\n\nSo lernen
+ : Kapitel der Zusammenfassung durchgehen und mit eigenem Beispiel (Hotelk
+ üche/Foodtruck) verknüpfen.\n\nLernziel nachher im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
 UID:cd8f1040cc7d70887b5608872b67faa1@lernplan-hs26
