@@ -790,221 +790,237 @@ DESCRIPTION:TAGESZIEL: Marketingplan ist abgabebereit (Sa 12.12.\, 12:00) u
  Durchgang wieder. Ca. 30 Fragen pro Block.
 END:VEVENT
 BEGIN:VEVENT
-UID:77b8a7aa1676d83e0801d7fafe8a98d6@lernplan-hs26
+UID:b798f62c4d76c8b282c54ba8ff7b7d8e@lernplan-hs26
 DTSTAMP:20261023T120000Z
-DTSTART;TZID=Europe/Zurich:20261214T083000
-DTEND;TZID=Europe/Zurich:20261214T093000
-SUMMARY:Lernen krecht: Fallbearbeitung 2 Kalt AG: eigenen Teil fertigstelle
- n (Bewertungsraster beachten)
-DESCRIPTION:TAGESZIEL: Mein Teil der Fallbearbeitung Kalt AG steht und die 
- Präsentation (17.12.) sitzt.\n\nTo-do heute:\n☐ Fallbearbeitung 2 Kalt 
- AG: eigenen Teil fertigstellen (Bewertungsraster beachten)\n☐ Präsentat
- ion Kalt AG proben\n☐ Immaterialgüter- & Wettbewerbsrecht (Folien Ordne
- r 06) + Kurztest dazu\n\nSo lernen: Fall lösen mit OR/ZGB in der Hand\; Z
- usammenfassung + Legal Controlling. Quizfragen aus dem Unterricht nutzen.
+DTSTART;TZID=Europe/Zurich:20261214T103000
+DTEND;TZID=Europe/Zurich:20261214T111500
+SUMMARY:Lernen mkt: Präsentationstext Runde 1: in Abschnitte teilen\, Stic
+ hwortkarte (1 Wort pro Abschnitt)\, 3× laut lesen
+DESCRIPTION:TAGESZIEL: Die BOR-Probeprüfung ist bis 15:00 abgegeben und ic
+ h kann meinen Marketing-Text auswendig vortragen.\n\nTo-do heute:\n☐ Pr
+ äsentationstext Runde 1: in Abschnitte teilen\, Stichwortkarte (1 Wort pr
+ o Abschnitt)\, 3× laut lesen\n☐ BOR-Probeprüfung lösen (Abgabe heute 
+ 15:00!) – danach sofort abgeben\n☐ Präsentationstext Runde 2+3: nur m
+ it Stichwortkarte\, dann ganz frei\, Zeit stoppen\n☐ Meeting Team + Absc
+ hlusspräsentation Marketing\n\nSo lernen: 333 Fragen: Frage in Teil I les
+ en\, Antwort laut oder stichwortartig selbst formulieren\, erst dann in Te
+ il II vergleichen. Falsche oder unsichere Fragen-Nummern notieren (Fehlerl
+ iste) – die kommen im 2. Durchgang wieder. Ca. 30 Fragen pro Block.
 END:VEVENT
 BEGIN:VEVENT
-UID:c9176dadefa737c5eff5fba5ee37dcdd@lernplan-hs26
+UID:721120e7f8331e3ac350706f77935a2b@lernplan-hs26
 DTSTAMP:20261023T120000Z
-DTSTART;TZID=Europe/Zurich:20261214T094500
-DTEND;TZID=Europe/Zurich:20261214T104500
-SUMMARY:Lernen krecht: Präsentation Kalt AG proben
-DESCRIPTION:TAGESZIEL: Mein Teil der Fallbearbeitung Kalt AG steht und die 
- Präsentation (17.12.) sitzt.\n\nTo-do heute:\n☐ Fallbearbeitung 2 Kalt 
- AG: eigenen Teil fertigstellen (Bewertungsraster beachten)\n☐ Präsentat
- ion Kalt AG proben\n☐ Immaterialgüter- & Wettbewerbsrecht (Folien Ordne
- r 06) + Kurztest dazu\n\nSo lernen: Fall lösen mit OR/ZGB in der Hand\; Z
- usammenfassung + Legal Controlling. Quizfragen aus dem Unterricht nutzen.
+DTSTART;TZID=Europe/Zurich:20261214T111500
+DTEND;TZID=Europe/Zurich:20261214T123000
+SUMMARY:Lernen beor: BOR-Probeprüfung lösen (Abgabe heute 15:00!) – dan
+ ach sofort abgeben
+DESCRIPTION:TAGESZIEL: Die BOR-Probeprüfung ist bis 15:00 abgegeben und ic
+ h kann meinen Marketing-Text auswendig vortragen.\n\nTo-do heute:\n☐ Pr
+ äsentationstext Runde 1: in Abschnitte teilen\, Stichwortkarte (1 Wort pr
+ o Abschnitt)\, 3× laut lesen\n☐ BOR-Probeprüfung lösen (Abgabe heute 
+ 15:00!) – danach sofort abgeben\n☐ Präsentationstext Runde 2+3: nur m
+ it Stichwortkarte\, dann ganz frei\, Zeit stoppen\n☐ Meeting Team + Absc
+ hlusspräsentation Marketing\n\nSo lernen: Kapitel der Zusammenfassung dur
+ chgehen und mit eigenem Beispiel (Hotelküche/Foodtruck) verknüpfen.
 END:VEVENT
 BEGIN:VEVENT
-UID:46ffcc313fc030d6fcf5eb7ca1f02593@lernplan-hs26
+UID:d0c341b4768ee928409c77645c91fb1e@lernplan-hs26
+DTSTAMP:20261023T120000Z
+DTSTART;TZID=Europe/Zurich:20261214T130000
+DTEND;TZID=Europe/Zurich:20261214T134500
+SUMMARY:Lernen mkt: Präsentationstext Runde 2+3: nur mit Stichwortkarte\, 
+ dann ganz frei\, Zeit stoppen
+DESCRIPTION:TAGESZIEL: Die BOR-Probeprüfung ist bis 15:00 abgegeben und ic
+ h kann meinen Marketing-Text auswendig vortragen.\n\nTo-do heute:\n☐ Pr
+ äsentationstext Runde 1: in Abschnitte teilen\, Stichwortkarte (1 Wort pr
+ o Abschnitt)\, 3× laut lesen\n☐ BOR-Probeprüfung lösen (Abgabe heute 
+ 15:00!) – danach sofort abgeben\n☐ Präsentationstext Runde 2+3: nur m
+ it Stichwortkarte\, dann ganz frei\, Zeit stoppen\n☐ Meeting Team + Absc
+ hlusspräsentation Marketing\n\nSo lernen: 333 Fragen: Frage in Teil I les
+ en\, Antwort laut oder stichwortartig selbst formulieren\, erst dann in Te
+ il II vergleichen. Falsche oder unsichere Fragen-Nummern notieren (Fehlerl
+ iste) – die kommen im 2. Durchgang wieder. Ca. 30 Fragen pro Block.
+END:VEVENT
+BEGIN:VEVENT
+UID:6770854cc29b524ccc2f4333982056b1@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261214T140000
 DTEND;TZID=Europe/Zurich:20261214T150000
-SUMMARY:Lernen krecht: Immaterialgüter- & Wettbewerbsrecht (Folien Ordner 
- 06) + Kurztest dazu
-DESCRIPTION:TAGESZIEL: Mein Teil der Fallbearbeitung Kalt AG steht und die 
- Präsentation (17.12.) sitzt.\n\nTo-do heute:\n☐ Fallbearbeitung 2 Kalt 
- AG: eigenen Teil fertigstellen (Bewertungsraster beachten)\n☐ Präsentat
- ion Kalt AG proben\n☐ Immaterialgüter- & Wettbewerbsrecht (Folien Ordne
- r 06) + Kurztest dazu\n\nSo lernen: Fall lösen mit OR/ZGB in der Hand\; Z
- usammenfassung + Legal Controlling. Quizfragen aus dem Unterricht nutzen.
+SUMMARY:Lernen mkt: Meeting Team + Abschlusspräsentation Marketing
+DESCRIPTION:TAGESZIEL: Die BOR-Probeprüfung ist bis 15:00 abgegeben und ic
+ h kann meinen Marketing-Text auswendig vortragen.\n\nTo-do heute:\n☐ Pr
+ äsentationstext Runde 1: in Abschnitte teilen\, Stichwortkarte (1 Wort pr
+ o Abschnitt)\, 3× laut lesen\n☐ BOR-Probeprüfung lösen (Abgabe heute 
+ 15:00!) – danach sofort abgeben\n☐ Präsentationstext Runde 2+3: nur m
+ it Stichwortkarte\, dann ganz frei\, Zeit stoppen\n☐ Meeting Team + Absc
+ hlusspräsentation Marketing\n\nSo lernen: 333 Fragen: Frage in Teil I les
+ en\, Antwort laut oder stichwortartig selbst formulieren\, erst dann in Te
+ il II vergleichen. Falsche oder unsichere Fragen-Nummern notieren (Fehlerl
+ iste) – die kommen im 2. Durchgang wieder. Ca. 30 Fragen pro Block.
 END:VEVENT
 BEGIN:VEVENT
-UID:83349f73205e5af4d6590f2bef8a2662@lernplan-hs26
+UID:47581bc62f74842a8965bfda915ef94d@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261215T083000
 DTEND;TZID=Europe/Zurich:20261215T093000
-SUMMARY:Lernen krw: Warenhandel & Kalkulation (Folien krw_8 + Aufgaben)
-DESCRIPTION:TAGESZIEL: Ich kann Warenhandel buchen\, kalkulieren\, eine meh
- rstufige ER und eine Geldflussrechnung erstellen – formative Prüfung 2 
- gelöst.\n\nTo-do heute:\n☐ Warenhandel & Kalkulation (Folien krw_8 + Au
- fgaben)\n☐ Mehrstufige Erfolgsrechnung (Folien krw_9)\n☐ Geldflussrech
- nung (Folien krw10\, Übung Fussballverein)\n☐ Formative Prüfung 2 ohne
-  Lösung lösen\, dann korrigieren\n☐ Fehlerliste durchgehen (Vorbereitu
- ng FP3 am 17.12.) – u.a. Quiz 4: AHV-Einkommen = Eigenlohn + Gewinn\; Ba
- nk-KK = Wechselkonto\; private Ausgaben nicht erfolgswirksam\; Quiz 5: Sac
- heinlage-Buchung\, Gründungsaufwand = Verwaltungsaufwand\, Verlustvortrag
-  vortragen oder ausbuchen\, nicht einbez. AK = Aktivkonto\, direkte Steuer
- n = Klasse 8\; Quiz 5 GmbH: GmbH = AG-Regeln (Reserven\, VSt)\, VSt-Buchun
- gskette\, Verlust abbauen = Reserven an Verlustvortrag\; Quiz 6a: linear r
- ückwärts mit Restwert\, Veräusserungsgewinn = a.o. Ertrag\, Abschreibun
- g sichert Mittel für Ersatz\; ABENDTEST 8.12.: Aufg. 1\, 9\, 10 am 10.12.
-  korrigiert ✓ – offen: Aufg. 3 (indirekt = WB-Konto\, Restwert) und 11
-  (Ertrag im Voraus erhalten = Ertrag an PRA)\n\nSo lernen: Aufgaben aus de
- m Leimgruber zuerst ohne Lösung lösen\, dann korrigieren. Jeden Fehler i
- n die Fehlerliste schreiben.
+SUMMARY:Lernen krecht: Kalt AG: eigenen Teil fertigstellen (Bewertungsraste
+ r beachten) – Präsentation Do 17.12.!
+DESCRIPTION:TAGESZIEL: Mein Kalt-AG-Teil ist fertig und geprobt\, und ich k
+ ann Warenhandel und Kalkulation lösen.\n\nTo-do heute:\n☐ Kalt AG: eige
+ nen Teil fertigstellen (Bewertungsraster beachten) – Präsentation Do 17
+ .12.!\n☐ Präsentation Kalt AG laut proben\, Zeit stoppen\n☐ Warenhand
+ el & Kalkulation (Folien krw_8 + Aufgaben)\n☐ Formative Prüfung 2 ohne 
+ Lösung lösen (enthält mehrstufige ER)\, dann korrigieren\n☐ Fehlerlis
+ te (FP3 am 17.12.): Quiz 4–6a-Lücken + Abendtest Aufg. 3 (indirekt = WB
+ -Konto\, Restwert) und 11 (Ertrag im Voraus = Ertrag an PRA) nochmals lös
+ en\n\nSo lernen: Fall lösen mit OR/ZGB in der Hand\; Zusammenfassung + Le
+ gal Controlling. Quizfragen aus dem Unterricht nutzen.
 END:VEVENT
 BEGIN:VEVENT
-UID:93ed03921c165934136d1bf0b22c441c@lernplan-hs26
+UID:ac4f4bc98174585a8eb524c9a64003d4@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261215T094500
 DTEND;TZID=Europe/Zurich:20261215T104500
-SUMMARY:Lernen krw: Mehrstufige Erfolgsrechnung (Folien krw_9)
-DESCRIPTION:TAGESZIEL: Ich kann Warenhandel buchen\, kalkulieren\, eine meh
- rstufige ER und eine Geldflussrechnung erstellen – formative Prüfung 2 
- gelöst.\n\nTo-do heute:\n☐ Warenhandel & Kalkulation (Folien krw_8 + Au
- fgaben)\n☐ Mehrstufige Erfolgsrechnung (Folien krw_9)\n☐ Geldflussrech
- nung (Folien krw10\, Übung Fussballverein)\n☐ Formative Prüfung 2 ohne
-  Lösung lösen\, dann korrigieren\n☐ Fehlerliste durchgehen (Vorbereitu
- ng FP3 am 17.12.) – u.a. Quiz 4: AHV-Einkommen = Eigenlohn + Gewinn\; Ba
- nk-KK = Wechselkonto\; private Ausgaben nicht erfolgswirksam\; Quiz 5: Sac
- heinlage-Buchung\, Gründungsaufwand = Verwaltungsaufwand\, Verlustvortrag
-  vortragen oder ausbuchen\, nicht einbez. AK = Aktivkonto\, direkte Steuer
- n = Klasse 8\; Quiz 5 GmbH: GmbH = AG-Regeln (Reserven\, VSt)\, VSt-Buchun
- gskette\, Verlust abbauen = Reserven an Verlustvortrag\; Quiz 6a: linear r
- ückwärts mit Restwert\, Veräusserungsgewinn = a.o. Ertrag\, Abschreibun
- g sichert Mittel für Ersatz\; ABENDTEST 8.12.: Aufg. 1\, 9\, 10 am 10.12.
-  korrigiert ✓ – offen: Aufg. 3 (indirekt = WB-Konto\, Restwert) und 11
-  (Ertrag im Voraus erhalten = Ertrag an PRA)\n\nSo lernen: Aufgaben aus de
- m Leimgruber zuerst ohne Lösung lösen\, dann korrigieren. Jeden Fehler i
- n die Fehlerliste schreiben.
+SUMMARY:Lernen krecht: Präsentation Kalt AG laut proben\, Zeit stoppen
+DESCRIPTION:TAGESZIEL: Mein Kalt-AG-Teil ist fertig und geprobt\, und ich k
+ ann Warenhandel und Kalkulation lösen.\n\nTo-do heute:\n☐ Kalt AG: eige
+ nen Teil fertigstellen (Bewertungsraster beachten) – Präsentation Do 17
+ .12.!\n☐ Präsentation Kalt AG laut proben\, Zeit stoppen\n☐ Warenhand
+ el & Kalkulation (Folien krw_8 + Aufgaben)\n☐ Formative Prüfung 2 ohne 
+ Lösung lösen (enthält mehrstufige ER)\, dann korrigieren\n☐ Fehlerlis
+ te (FP3 am 17.12.): Quiz 4–6a-Lücken + Abendtest Aufg. 3 (indirekt = WB
+ -Konto\, Restwert) und 11 (Ertrag im Voraus = Ertrag an PRA) nochmals lös
+ en\n\nSo lernen: Fall lösen mit OR/ZGB in der Hand\; Zusammenfassung + Le
+ gal Controlling. Quizfragen aus dem Unterricht nutzen.
 END:VEVENT
 BEGIN:VEVENT
-UID:2cdae13f5812c667a23c15ba37aa7d6b@lernplan-hs26
+UID:bd572d9c61b976c495b6c827b9ab0570@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261215T110000
 DTEND;TZID=Europe/Zurich:20261215T120000
-SUMMARY:Lernen krw: Geldflussrechnung (Folien krw10\, Übung Fussballverein
- )
-DESCRIPTION:TAGESZIEL: Ich kann Warenhandel buchen\, kalkulieren\, eine meh
- rstufige ER und eine Geldflussrechnung erstellen – formative Prüfung 2 
- gelöst.\n\nTo-do heute:\n☐ Warenhandel & Kalkulation (Folien krw_8 + Au
- fgaben)\n☐ Mehrstufige Erfolgsrechnung (Folien krw_9)\n☐ Geldflussrech
- nung (Folien krw10\, Übung Fussballverein)\n☐ Formative Prüfung 2 ohne
-  Lösung lösen\, dann korrigieren\n☐ Fehlerliste durchgehen (Vorbereitu
- ng FP3 am 17.12.) – u.a. Quiz 4: AHV-Einkommen = Eigenlohn + Gewinn\; Ba
- nk-KK = Wechselkonto\; private Ausgaben nicht erfolgswirksam\; Quiz 5: Sac
- heinlage-Buchung\, Gründungsaufwand = Verwaltungsaufwand\, Verlustvortrag
-  vortragen oder ausbuchen\, nicht einbez. AK = Aktivkonto\, direkte Steuer
- n = Klasse 8\; Quiz 5 GmbH: GmbH = AG-Regeln (Reserven\, VSt)\, VSt-Buchun
- gskette\, Verlust abbauen = Reserven an Verlustvortrag\; Quiz 6a: linear r
- ückwärts mit Restwert\, Veräusserungsgewinn = a.o. Ertrag\, Abschreibun
- g sichert Mittel für Ersatz\; ABENDTEST 8.12.: Aufg. 1\, 9\, 10 am 10.12.
-  korrigiert ✓ – offen: Aufg. 3 (indirekt = WB-Konto\, Restwert) und 11
-  (Ertrag im Voraus erhalten = Ertrag an PRA)\n\nSo lernen: Aufgaben aus de
- m Leimgruber zuerst ohne Lösung lösen\, dann korrigieren. Jeden Fehler i
- n die Fehlerliste schreiben.
+SUMMARY:Lernen krw: Warenhandel & Kalkulation (Folien krw_8 + Aufgaben)
+DESCRIPTION:TAGESZIEL: Mein Kalt-AG-Teil ist fertig und geprobt\, und ich k
+ ann Warenhandel und Kalkulation lösen.\n\nTo-do heute:\n☐ Kalt AG: eige
+ nen Teil fertigstellen (Bewertungsraster beachten) – Präsentation Do 17
+ .12.!\n☐ Präsentation Kalt AG laut proben\, Zeit stoppen\n☐ Warenhand
+ el & Kalkulation (Folien krw_8 + Aufgaben)\n☐ Formative Prüfung 2 ohne 
+ Lösung lösen (enthält mehrstufige ER)\, dann korrigieren\n☐ Fehlerlis
+ te (FP3 am 17.12.): Quiz 4–6a-Lücken + Abendtest Aufg. 3 (indirekt = WB
+ -Konto\, Restwert) und 11 (Ertrag im Voraus = Ertrag an PRA) nochmals lös
+ en\n\nSo lernen: Aufgaben aus dem Leimgruber zuerst ohne Lösung lösen\, 
+ dann korrigieren. Jeden Fehler in die Fehlerliste schreiben.
 END:VEVENT
 BEGIN:VEVENT
-UID:eae0019daa3cd5ef5e0fbb63b73c50b4@lernplan-hs26
+UID:9c54c01d5be82edf73772e2743cf50dd@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261215T140000
 DTEND;TZID=Europe/Zurich:20261215T150000
-SUMMARY:Lernen krw: Formative Prüfung 2 ohne Lösung lösen\, dann korrigi
- eren
-DESCRIPTION:TAGESZIEL: Ich kann Warenhandel buchen\, kalkulieren\, eine meh
- rstufige ER und eine Geldflussrechnung erstellen – formative Prüfung 2 
- gelöst.\n\nTo-do heute:\n☐ Warenhandel & Kalkulation (Folien krw_8 + Au
- fgaben)\n☐ Mehrstufige Erfolgsrechnung (Folien krw_9)\n☐ Geldflussrech
- nung (Folien krw10\, Übung Fussballverein)\n☐ Formative Prüfung 2 ohne
-  Lösung lösen\, dann korrigieren\n☐ Fehlerliste durchgehen (Vorbereitu
- ng FP3 am 17.12.) – u.a. Quiz 4: AHV-Einkommen = Eigenlohn + Gewinn\; Ba
- nk-KK = Wechselkonto\; private Ausgaben nicht erfolgswirksam\; Quiz 5: Sac
- heinlage-Buchung\, Gründungsaufwand = Verwaltungsaufwand\, Verlustvortrag
-  vortragen oder ausbuchen\, nicht einbez. AK = Aktivkonto\, direkte Steuer
- n = Klasse 8\; Quiz 5 GmbH: GmbH = AG-Regeln (Reserven\, VSt)\, VSt-Buchun
- gskette\, Verlust abbauen = Reserven an Verlustvortrag\; Quiz 6a: linear r
- ückwärts mit Restwert\, Veräusserungsgewinn = a.o. Ertrag\, Abschreibun
- g sichert Mittel für Ersatz\; ABENDTEST 8.12.: Aufg. 1\, 9\, 10 am 10.12.
-  korrigiert ✓ – offen: Aufg. 3 (indirekt = WB-Konto\, Restwert) und 11
-  (Ertrag im Voraus erhalten = Ertrag an PRA)\n\nSo lernen: Aufgaben aus de
- m Leimgruber zuerst ohne Lösung lösen\, dann korrigieren. Jeden Fehler i
- n die Fehlerliste schreiben.
+SUMMARY:Lernen krw: Formative Prüfung 2 ohne Lösung lösen (enthält mehr
+ stufige ER)\, dann korrigieren
+DESCRIPTION:TAGESZIEL: Mein Kalt-AG-Teil ist fertig und geprobt\, und ich k
+ ann Warenhandel und Kalkulation lösen.\n\nTo-do heute:\n☐ Kalt AG: eige
+ nen Teil fertigstellen (Bewertungsraster beachten) – Präsentation Do 17
+ .12.!\n☐ Präsentation Kalt AG laut proben\, Zeit stoppen\n☐ Warenhand
+ el & Kalkulation (Folien krw_8 + Aufgaben)\n☐ Formative Prüfung 2 ohne 
+ Lösung lösen (enthält mehrstufige ER)\, dann korrigieren\n☐ Fehlerlis
+ te (FP3 am 17.12.): Quiz 4–6a-Lücken + Abendtest Aufg. 3 (indirekt = WB
+ -Konto\, Restwert) und 11 (Ertrag im Voraus = Ertrag an PRA) nochmals lös
+ en\n\nSo lernen: Aufgaben aus dem Leimgruber zuerst ohne Lösung lösen\, 
+ dann korrigieren. Jeden Fehler in die Fehlerliste schreiben.
 END:VEVENT
 BEGIN:VEVENT
-UID:990961e8a0e6d55e3b44c60a5e2b9235@lernplan-hs26
+UID:542d7ffe0ed816527be28d2fb4122dfc@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261215T151500
 DTEND;TZID=Europe/Zurich:20261215T160000
-SUMMARY:Lernen krw: Fehlerliste durchgehen (Vorbereitung FP3 am 17.12.) –
-  u.a. Quiz 4: AHV-Einkommen = Eigenlohn + Gewinn\; Bank-KK = Wechselkonto\
- ; private Ausgaben nicht erfolgswirksam\; Quiz 5: Sacheinlage-Buchung\, Gr
- ündungsaufwand = Verwaltungsaufwand\, Verlustvortrag vortragen oder ausbu
- chen\, nicht einbez. AK = Aktivkonto\, direkte Steuern = Klasse 8\; Quiz 5
-  GmbH: GmbH = AG-Regeln (Reserven\, VSt)\, VSt-Buchungskette\, Verlust abb
- auen = Reserven an Verlustvortrag\; Quiz 6a: linear rückwärts mit Restwe
- rt\, Veräusserungsgewinn = a.o. Ertrag\, Abschreibung sichert Mittel für
-  Ersatz\; ABENDTEST 8.12.: Aufg. 1\, 9\, 10 am 10.12. korrigiert ✓ – o
- ffen: Aufg. 3 (indirekt = WB-Konto\, Restwert) und 11 (Ertrag im Voraus er
- halten = Ertrag an PRA)
-DESCRIPTION:TAGESZIEL: Ich kann Warenhandel buchen\, kalkulieren\, eine meh
- rstufige ER und eine Geldflussrechnung erstellen – formative Prüfung 2 
- gelöst.\n\nTo-do heute:\n☐ Warenhandel & Kalkulation (Folien krw_8 + Au
- fgaben)\n☐ Mehrstufige Erfolgsrechnung (Folien krw_9)\n☐ Geldflussrech
- nung (Folien krw10\, Übung Fussballverein)\n☐ Formative Prüfung 2 ohne
-  Lösung lösen\, dann korrigieren\n☐ Fehlerliste durchgehen (Vorbereitu
- ng FP3 am 17.12.) – u.a. Quiz 4: AHV-Einkommen = Eigenlohn + Gewinn\; Ba
- nk-KK = Wechselkonto\; private Ausgaben nicht erfolgswirksam\; Quiz 5: Sac
- heinlage-Buchung\, Gründungsaufwand = Verwaltungsaufwand\, Verlustvortrag
-  vortragen oder ausbuchen\, nicht einbez. AK = Aktivkonto\, direkte Steuer
- n = Klasse 8\; Quiz 5 GmbH: GmbH = AG-Regeln (Reserven\, VSt)\, VSt-Buchun
- gskette\, Verlust abbauen = Reserven an Verlustvortrag\; Quiz 6a: linear r
- ückwärts mit Restwert\, Veräusserungsgewinn = a.o. Ertrag\, Abschreibun
- g sichert Mittel für Ersatz\; ABENDTEST 8.12.: Aufg. 1\, 9\, 10 am 10.12.
-  korrigiert ✓ – offen: Aufg. 3 (indirekt = WB-Konto\, Restwert) und 11
-  (Ertrag im Voraus erhalten = Ertrag an PRA)\n\nSo lernen: Aufgaben aus de
- m Leimgruber zuerst ohne Lösung lösen\, dann korrigieren. Jeden Fehler i
- n die Fehlerliste schreiben.
+SUMMARY:Lernen krw: Fehlerliste (FP3 am 17.12.): Quiz 4–6a-Lücken + Aben
+ dtest Aufg. 3 (indirekt = WB-Konto\, Restwert) und 11 (Ertrag im Voraus = 
+ Ertrag an PRA) nochmals lösen
+DESCRIPTION:TAGESZIEL: Mein Kalt-AG-Teil ist fertig und geprobt\, und ich k
+ ann Warenhandel und Kalkulation lösen.\n\nTo-do heute:\n☐ Kalt AG: eige
+ nen Teil fertigstellen (Bewertungsraster beachten) – Präsentation Do 17
+ .12.!\n☐ Präsentation Kalt AG laut proben\, Zeit stoppen\n☐ Warenhand
+ el & Kalkulation (Folien krw_8 + Aufgaben)\n☐ Formative Prüfung 2 ohne 
+ Lösung lösen (enthält mehrstufige ER)\, dann korrigieren\n☐ Fehlerlis
+ te (FP3 am 17.12.): Quiz 4–6a-Lücken + Abendtest Aufg. 3 (indirekt = WB
+ -Konto\, Restwert) und 11 (Ertrag im Voraus = Ertrag an PRA) nochmals lös
+ en\n\nSo lernen: Aufgaben aus dem Leimgruber zuerst ohne Lösung lösen\, 
+ dann korrigieren. Jeden Fehler in die Fehlerliste schreiben.
 END:VEVENT
 BEGIN:VEVENT
-UID:09d7884d17dafaf85d3fdc3b7a57fc2a@lernplan-hs26
+UID:62887c0e47e6f04cd26606ffaee8a558@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261216T083000
 DTEND;TZID=Europe/Zurich:20261216T093000
-SUMMARY:Lernen infgl: 2. formative Prüfung vorbereiten
-DESCRIPTION:TAGESZIEL: Ich bin bereit für die 2. formative Prüfung und ka
- nn HTML/CSS-Grundlagen und Struktogramme lesen.\n\nTo-do heute:\n☐ 2. fo
- rmative Prüfung vorbereiten\n☐ HTML & CSS: kleine Seite nachbauen\n☐ 
- Struktogramme lesen & zeichnen\n\nSo lernen: Kurzes Erklärvideo\, dann Au
- fgaben rechnen bis es ohne Hilfe klappt. Material: Informatik ZF Aufgaben_
- Alen_Thi + ZF.
+SUMMARY:Lernen krw: Geldflussrechnung (Folien krw10\, Übung Fussballverein
+ ) + mehrstufige ER kurz repetieren
+DESCRIPTION:TAGESZIEL: Ich bin bereit für FP3 Rechnungswesen und die 2. fo
+ rmative Prüfung Informatik heute Abend.\n\nTo-do heute:\n☐ Geldflussrec
+ hnung (Folien krw10\, Übung Fussballverein) + mehrstufige ER kurz repetie
+ ren\n☐ Kalt AG: letzter Durchlauf laut\, allein\n☐ 2. formative Prüfu
+ ng vorbereiten (heute Abend)\n☐ Subnetting-Repetition (von 9.12.): 5 Sch
+ ritte · 10.0.5.200/27 · uebungsaufgaben_IP_1–3 ohne Lösung\n\nSo lern
+ en: Aufgaben aus dem Leimgruber zuerst ohne Lösung lösen\, dann korrigie
+ ren. Jeden Fehler in die Fehlerliste schreiben.
 END:VEVENT
 BEGIN:VEVENT
-UID:93549ea6037a62d6b90637eca8995e3e@lernplan-hs26
+UID:18d541c492088216188ac028082ba051@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261216T094500
-DTEND;TZID=Europe/Zurich:20261216T104500
-SUMMARY:Lernen infgl: HTML & CSS: kleine Seite nachbauen
-DESCRIPTION:TAGESZIEL: Ich bin bereit für die 2. formative Prüfung und ka
- nn HTML/CSS-Grundlagen und Struktogramme lesen.\n\nTo-do heute:\n☐ 2. fo
- rmative Prüfung vorbereiten\n☐ HTML & CSS: kleine Seite nachbauen\n☐ 
- Struktogramme lesen & zeichnen\n\nSo lernen: Kurzes Erklärvideo\, dann Au
- fgaben rechnen bis es ohne Hilfe klappt. Material: Informatik ZF Aufgaben_
- Alen_Thi + ZF.
+DTEND;TZID=Europe/Zurich:20261216T103000
+SUMMARY:Lernen krecht: Kalt AG: letzter Durchlauf laut\, allein
+DESCRIPTION:TAGESZIEL: Ich bin bereit für FP3 Rechnungswesen und die 2. fo
+ rmative Prüfung Informatik heute Abend.\n\nTo-do heute:\n☐ Geldflussrec
+ hnung (Folien krw10\, Übung Fussballverein) + mehrstufige ER kurz repetie
+ ren\n☐ Kalt AG: letzter Durchlauf laut\, allein\n☐ 2. formative Prüfu
+ ng vorbereiten (heute Abend)\n☐ Subnetting-Repetition (von 9.12.): 5 Sch
+ ritte · 10.0.5.200/27 · uebungsaufgaben_IP_1–3 ohne Lösung\n\nSo lern
+ en: Fall lösen mit OR/ZGB in der Hand\; Zusammenfassung + Legal Controlli
+ ng. Quizfragen aus dem Unterricht nutzen.
 END:VEVENT
 BEGIN:VEVENT
-UID:941a0857b90132e82a4db31e62a1c8da@lernplan-hs26
+UID:77e4cbe25c575ecfd89fad8784147766@lernplan-hs26
+DTSTAMP:20261023T120000Z
+DTSTART;TZID=Europe/Zurich:20261216T104500
+DTEND;TZID=Europe/Zurich:20261216T114500
+SUMMARY:Lernen infgl: 2. formative Prüfung vorbereiten (heute Abend)
+DESCRIPTION:TAGESZIEL: Ich bin bereit für FP3 Rechnungswesen und die 2. fo
+ rmative Prüfung Informatik heute Abend.\n\nTo-do heute:\n☐ Geldflussrec
+ hnung (Folien krw10\, Übung Fussballverein) + mehrstufige ER kurz repetie
+ ren\n☐ Kalt AG: letzter Durchlauf laut\, allein\n☐ 2. formative Prüfu
+ ng vorbereiten (heute Abend)\n☐ Subnetting-Repetition (von 9.12.): 5 Sch
+ ritte · 10.0.5.200/27 · uebungsaufgaben_IP_1–3 ohne Lösung\n\nSo lern
+ en: Kurzes Erklärvideo\, dann Aufgaben rechnen bis es ohne Hilfe klappt. 
+ Material: Informatik ZF Aufgaben_Alen_Thi + ZF.
+END:VEVENT
+BEGIN:VEVENT
+UID:988d2c999fb9ef8e3709765b060c942b@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261216T140000
 DTEND;TZID=Europe/Zurich:20261216T150000
-SUMMARY:Lernen infgl: Struktogramme lesen & zeichnen
-DESCRIPTION:TAGESZIEL: Ich bin bereit für die 2. formative Prüfung und ka
- nn HTML/CSS-Grundlagen und Struktogramme lesen.\n\nTo-do heute:\n☐ 2. fo
- rmative Prüfung vorbereiten\n☐ HTML & CSS: kleine Seite nachbauen\n☐ 
- Struktogramme lesen & zeichnen\n\nSo lernen: Kurzes Erklärvideo\, dann Au
- fgaben rechnen bis es ohne Hilfe klappt. Material: Informatik ZF Aufgaben_
- Alen_Thi + ZF.
+SUMMARY:Lernen infgl: Subnetting-Repetition (von 9.12.): 5 Schritte · 10.0
+ .5.200/27 · uebungsaufgaben_IP_1–3 ohne Lösung
+DESCRIPTION:TAGESZIEL: Ich bin bereit für FP3 Rechnungswesen und die 2. fo
+ rmative Prüfung Informatik heute Abend.\n\nTo-do heute:\n☐ Geldflussrec
+ hnung (Folien krw10\, Übung Fussballverein) + mehrstufige ER kurz repetie
+ ren\n☐ Kalt AG: letzter Durchlauf laut\, allein\n☐ 2. formative Prüfu
+ ng vorbereiten (heute Abend)\n☐ Subnetting-Repetition (von 9.12.): 5 Sch
+ ritte · 10.0.5.200/27 · uebungsaufgaben_IP_1–3 ohne Lösung\n\nSo lern
+ en: Kurzes Erklärvideo\, dann Aufgaben rechnen bis es ohne Hilfe klappt. 
+ Material: Informatik ZF Aufgaben_Alen_Thi + ZF.
+END:VEVENT
+BEGIN:VEVENT
+UID:baba8f2639edbc3eb95f9127f9457863@lernplan-hs26
+DTSTAMP:20261023T120000Z
+DTSTART;TZID=Europe/Zurich:20261217T083000
+DTEND;TZID=Europe/Zurich:20261217T090000
+SUMMARY:Lernen krecht: Kalt AG: Stichworte einmal durchgehen\, Technik-Chec
+ k
+DESCRIPTION:TAGESZIEL: Vorlesungstag: Kalt AG präsentiert (12:15) und FP3 
+ Rechnungswesen geschrieben.\n\nTo-do heute:\n☐ Kalt AG: Stichworte einma
+ l durchgehen\, Technik-Check\n\nSo lernen: Fall lösen mit OR/ZGB in der H
+ and\; Zusammenfassung + Legal Controlling. Quizfragen aus dem Unterricht n
+ utzen.
 END:VEVENT
 BEGIN:VEVENT
 UID:9c1897cdcdcb69f34d927650f6fbc2ad@lernplan-hs26
@@ -1012,12 +1028,16 @@ DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261218T083000
 DTEND;TZID=Europe/Zurich:20261218T093000
 SUMMARY:Lernen kbwl: Versicherungen & Risk Management
-DESCRIPTION:TAGESZIEL: Ich kann Versicherungsarten unterscheiden und Einkom
- mens-/Vermögenssteuer berechnen.\n\nTo-do heute:\n☐ Versicherungen & Ri
- sk Management\n☐ Steuern rechnen (Vorlesung von gestern nachbereiten)\n
- ☐ Nachholen vom 15.11.: formativen BWL-Test lösen & korrigieren\n☐ Ba
- nken-Mini-Repetition (von 4.12.)\n\nSo lernen: Aufgaben/formative Tests l
- ösen\; Begriffe laut in eigenen Worten erklären (keine Karteikarten).
+DESCRIPTION:TAGESZIEL: Ich kann Versicherungen\, Steuern und Banken erklär
+ en und habe den formativen BWL-Test gelöst.\n\nTo-do heute:\n☐ Versiche
+ rungen & Risk Management\n☐ Steuern rechnen (Vorlesung von gestern nachb
+ ereiten)\n☐ Nachholen vom 15.11.: formativen BWL-Test lösen & korrigier
+ en\n☐ Banken-Mini-Repetition: aktiv/passiv/indifferent · 4 Zinsfaktoren
+  · Hypothekenrechnung (Zins auf Hypothekenbetrag!)\n☐ Falls keine Schic
+ ht: 333 Fragen Nr. 1–52 (von 11.12.)\, Fehler notieren\n☐ Falls keine 
+ Schicht: Struktogramme lesen & zeichnen (von 16.12.)\n\nSo lernen: Aufgabe
+ n/formative Tests lösen\; Begriffe laut in eigenen Worten erklären (kein
+ e Karteikarten).
 END:VEVENT
 BEGIN:VEVENT
 UID:13d743a941184743170ad6ac05a71db6@lernplan-hs26
@@ -1025,12 +1045,16 @@ DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261218T094500
 DTEND;TZID=Europe/Zurich:20261218T104500
 SUMMARY:Lernen kbwl: Steuern rechnen (Vorlesung von gestern nachbereiten)
-DESCRIPTION:TAGESZIEL: Ich kann Versicherungsarten unterscheiden und Einkom
- mens-/Vermögenssteuer berechnen.\n\nTo-do heute:\n☐ Versicherungen & Ri
- sk Management\n☐ Steuern rechnen (Vorlesung von gestern nachbereiten)\n
- ☐ Nachholen vom 15.11.: formativen BWL-Test lösen & korrigieren\n☐ Ba
- nken-Mini-Repetition (von 4.12.)\n\nSo lernen: Aufgaben/formative Tests l
- ösen\; Begriffe laut in eigenen Worten erklären (keine Karteikarten).
+DESCRIPTION:TAGESZIEL: Ich kann Versicherungen\, Steuern und Banken erklär
+ en und habe den formativen BWL-Test gelöst.\n\nTo-do heute:\n☐ Versiche
+ rungen & Risk Management\n☐ Steuern rechnen (Vorlesung von gestern nachb
+ ereiten)\n☐ Nachholen vom 15.11.: formativen BWL-Test lösen & korrigier
+ en\n☐ Banken-Mini-Repetition: aktiv/passiv/indifferent · 4 Zinsfaktoren
+  · Hypothekenrechnung (Zins auf Hypothekenbetrag!)\n☐ Falls keine Schic
+ ht: 333 Fragen Nr. 1–52 (von 11.12.)\, Fehler notieren\n☐ Falls keine 
+ Schicht: Struktogramme lesen & zeichnen (von 16.12.)\n\nSo lernen: Aufgabe
+ n/formative Tests lösen\; Begriffe laut in eigenen Worten erklären (kein
+ e Karteikarten).
 END:VEVENT
 BEGIN:VEVENT
 UID:8ad59b9f222b4a4f1c3f828c4758b195@lernplan-hs26
@@ -1039,27 +1063,72 @@ DTSTART;TZID=Europe/Zurich:20261218T110000
 DTEND;TZID=Europe/Zurich:20261218T120000
 SUMMARY:Lernen kbwl: Nachholen vom 15.11.: formativen BWL-Test lösen & kor
  rigieren
-DESCRIPTION:TAGESZIEL: Ich kann Versicherungsarten unterscheiden und Einkom
- mens-/Vermögenssteuer berechnen.\n\nTo-do heute:\n☐ Versicherungen & Ri
- sk Management\n☐ Steuern rechnen (Vorlesung von gestern nachbereiten)\n
- ☐ Nachholen vom 15.11.: formativen BWL-Test lösen & korrigieren\n☐ Ba
- nken-Mini-Repetition (von 4.12.)\n\nSo lernen: Aufgaben/formative Tests l
- ösen\; Begriffe laut in eigenen Worten erklären (keine Karteikarten).
+DESCRIPTION:TAGESZIEL: Ich kann Versicherungen\, Steuern und Banken erklär
+ en und habe den formativen BWL-Test gelöst.\n\nTo-do heute:\n☐ Versiche
+ rungen & Risk Management\n☐ Steuern rechnen (Vorlesung von gestern nachb
+ ereiten)\n☐ Nachholen vom 15.11.: formativen BWL-Test lösen & korrigier
+ en\n☐ Banken-Mini-Repetition: aktiv/passiv/indifferent · 4 Zinsfaktoren
+  · Hypothekenrechnung (Zins auf Hypothekenbetrag!)\n☐ Falls keine Schic
+ ht: 333 Fragen Nr. 1–52 (von 11.12.)\, Fehler notieren\n☐ Falls keine 
+ Schicht: Struktogramme lesen & zeichnen (von 16.12.)\n\nSo lernen: Aufgabe
+ n/formative Tests lösen\; Begriffe laut in eigenen Worten erklären (kein
+ e Karteikarten).
 END:VEVENT
 BEGIN:VEVENT
-UID:ffbfa4f42c3a72265492fb79f9e5e163@lernplan-hs26
+UID:cdb159e68a2e4b097aba45ffb3543c7f@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261218T120000
 DTEND;TZID=Europe/Zurich:20261218T124500
-SUMMARY:Lernen kbwl: Banken-Mini-Repetition (von 4.12.): aktiv/passiv/indif
- ferent · 4 Zinsfaktoren · Hypothekenrechnung (Zins auf Hypothekenbetrag!
- )
-DESCRIPTION:TAGESZIEL: Ich kann Versicherungsarten unterscheiden und Einkom
- mens-/Vermögenssteuer berechnen.\n\nTo-do heute:\n☐ Versicherungen & Ri
- sk Management\n☐ Steuern rechnen (Vorlesung von gestern nachbereiten)\n
- ☐ Nachholen vom 15.11.: formativen BWL-Test lösen & korrigieren\n☐ Ba
- nken-Mini-Repetition (von 4.12.)\n\nSo lernen: Aufgaben/formative Tests l
- ösen\; Begriffe laut in eigenen Worten erklären (keine Karteikarten).
+SUMMARY:Lernen kbwl: Banken-Mini-Repetition: aktiv/passiv/indifferent · 4 
+ Zinsfaktoren · Hypothekenrechnung (Zins auf Hypothekenbetrag!)
+DESCRIPTION:TAGESZIEL: Ich kann Versicherungen\, Steuern und Banken erklär
+ en und habe den formativen BWL-Test gelöst.\n\nTo-do heute:\n☐ Versiche
+ rungen & Risk Management\n☐ Steuern rechnen (Vorlesung von gestern nachb
+ ereiten)\n☐ Nachholen vom 15.11.: formativen BWL-Test lösen & korrigier
+ en\n☐ Banken-Mini-Repetition: aktiv/passiv/indifferent · 4 Zinsfaktoren
+  · Hypothekenrechnung (Zins auf Hypothekenbetrag!)\n☐ Falls keine Schic
+ ht: 333 Fragen Nr. 1–52 (von 11.12.)\, Fehler notieren\n☐ Falls keine 
+ Schicht: Struktogramme lesen & zeichnen (von 16.12.)\n\nSo lernen: Aufgabe
+ n/formative Tests lösen\; Begriffe laut in eigenen Worten erklären (kein
+ e Karteikarten).
+END:VEVENT
+BEGIN:VEVENT
+UID:b7c103acec89988083b5df47651d869f@lernplan-hs26
+DTSTAMP:20261023T120000Z
+DTSTART;TZID=Europe/Zurich:20261218T140000
+DTEND;TZID=Europe/Zurich:20261218T150000
+SUMMARY:Lernen mkt: Falls keine Schicht: 333 Fragen Nr. 1–52 (von 11.12.)
+ \, Fehler notieren
+DESCRIPTION:TAGESZIEL: Ich kann Versicherungen\, Steuern und Banken erklär
+ en und habe den formativen BWL-Test gelöst.\n\nTo-do heute:\n☐ Versiche
+ rungen & Risk Management\n☐ Steuern rechnen (Vorlesung von gestern nachb
+ ereiten)\n☐ Nachholen vom 15.11.: formativen BWL-Test lösen & korrigier
+ en\n☐ Banken-Mini-Repetition: aktiv/passiv/indifferent · 4 Zinsfaktoren
+  · Hypothekenrechnung (Zins auf Hypothekenbetrag!)\n☐ Falls keine Schic
+ ht: 333 Fragen Nr. 1–52 (von 11.12.)\, Fehler notieren\n☐ Falls keine 
+ Schicht: Struktogramme lesen & zeichnen (von 16.12.)\n\nSo lernen: 333 Fra
+ gen: Frage in Teil I lesen\, Antwort laut oder stichwortartig selbst formu
+ lieren\, erst dann in Teil II vergleichen. Falsche oder unsichere Fragen-N
+ ummern notieren (Fehlerliste) – die kommen im 2. Durchgang wieder. Ca. 3
+ 0 Fragen pro Block.
+END:VEVENT
+BEGIN:VEVENT
+UID:58bf638796ec6a8d001eb64deb99d7cb@lernplan-hs26
+DTSTAMP:20261023T120000Z
+DTSTART;TZID=Europe/Zurich:20261218T151500
+DTEND;TZID=Europe/Zurich:20261218T161500
+SUMMARY:Lernen infgl: Falls keine Schicht: Struktogramme lesen & zeichnen (
+ von 16.12.)
+DESCRIPTION:TAGESZIEL: Ich kann Versicherungen\, Steuern und Banken erklär
+ en und habe den formativen BWL-Test gelöst.\n\nTo-do heute:\n☐ Versiche
+ rungen & Risk Management\n☐ Steuern rechnen (Vorlesung von gestern nachb
+ ereiten)\n☐ Nachholen vom 15.11.: formativen BWL-Test lösen & korrigier
+ en\n☐ Banken-Mini-Repetition: aktiv/passiv/indifferent · 4 Zinsfaktoren
+  · Hypothekenrechnung (Zins auf Hypothekenbetrag!)\n☐ Falls keine Schic
+ ht: 333 Fragen Nr. 1–52 (von 11.12.)\, Fehler notieren\n☐ Falls keine 
+ Schicht: Struktogramme lesen & zeichnen (von 16.12.)\n\nSo lernen: Kurzes 
+ Erklärvideo\, dann Aufgaben rechnen bis es ohne Hilfe klappt. Material: I
+ nformatik ZF Aufgaben_Alen_Thi + ZF.
 END:VEVENT
 BEGIN:VEVENT
 UID:6ea3e86926fb86ee8bbf783d52d43e20@lernplan-hs26
@@ -2517,58 +2586,69 @@ DESCRIPTION:To-do:\n☐ Marketingplan: eigenen Teil (Mitbewerberanalyse) fe
   1–52\, Fehler notieren
 END:VEVENT
 BEGIN:VEVENT
-UID:afe5fbb377bd35880b6b1ea1032b0505@lernplan-hs26
+UID:f8471991dd9ff8433f822a3e438c365e@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
-SUMMARY:Ziel Konvergenz Recht: Mein Teil der Fallbearbeitung Kalt AG steht 
- und die Präsentation (17.12.) sitzt.
-DESCRIPTION:To-do:\n☐ Fallbearbeitung 2 Kalt AG: eigenen Teil fertigstell
- en (Bewertungsraster beachten)\n☐ Präsentation Kalt AG proben\n☐ Imma
- terialgüter- & Wettbewerbsrecht (Folien Ordner 06) + Kurztest dazu
+SUMMARY:Ziel Nachholtag: Die BOR-Probeprüfung ist bis 15:00 abgegeben und 
+ ich kann meinen Marketing-Text auswendig vortragen.
+DESCRIPTION:To-do:\n☐ Präsentationstext Runde 1: in Abschnitte teilen\, 
+ Stichwortkarte (1 Wort pro Abschnitt)\, 3× laut lesen\n☐ BOR-Probeprüf
+ ung lösen (Abgabe heute 15:00!) – danach sofort abgeben\n☐ Präsentat
+ ionstext Runde 2+3: nur mit Stichwortkarte\, dann ganz frei\, Zeit stoppen
+ \n☐ Meeting Team + Abschlusspräsentation Marketing
 END:VEVENT
 BEGIN:VEVENT
-UID:ae60c31fcce55b8cfff6e1c08ab331c6@lernplan-hs26
+UID:fbdaa242fc3fb9d6b3240256cf2d8506@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:Ziel Konvergenz Rechnungswesen: Ich kann Warenhandel buchen\, kalku
- lieren\, eine mehrstufige ER und eine Geldflussrechnung erstellen – form
- ative Prüfung 2 gelöst.
-DESCRIPTION:To-do:\n☐ Warenhandel & Kalkulation (Folien krw_8 + Aufgaben)
- \n☐ Mehrstufige Erfolgsrechnung (Folien krw_9)\n☐ Geldflussrechnung (F
- olien krw10\, Übung Fussballverein)\n☐ Formative Prüfung 2 ohne Lösun
- g lösen\, dann korrigieren\n☐ Fehlerliste durchgehen (Vorbereitung FP3 
- am 17.12.) – u.a. Quiz 4: AHV-Einkommen = Eigenlohn + Gewinn\; Bank-KK =
-  Wechselkonto\; private Ausgaben nicht erfolgswirksam\; Quiz 5: Sacheinlag
- e-Buchung\, Gründungsaufwand = Verwaltungsaufwand\, Verlustvortrag vortra
- gen oder ausbuchen\, nicht einbez. AK = Aktivkonto\, direkte Steuern = Kla
- sse 8\; Quiz 5 GmbH: GmbH = AG-Regeln (Reserven\, VSt)\, VSt-Buchungskette
- \, Verlust abbauen = Reserven an Verlustvortrag\; Quiz 6a: linear rückwä
- rts mit Restwert\, Veräusserungsgewinn = a.o. Ertrag\, Abschreibung siche
- rt Mittel für Ersatz\; ABENDTEST 8.12.: Aufg. 1\, 9\, 10 am 10.12. korrig
- iert ✓ – offen: Aufg. 3 (indirekt = WB-Konto\, Restwert) und 11 (Ertra
- g im Voraus erhalten = Ertrag an PRA)
+SUMMARY:Ziel Nachholtag: Mein Kalt-AG-Teil ist fertig und geprobt\, und ich
+  kann Warenhandel und Kalkulation lösen.
+DESCRIPTION:To-do:\n☐ Kalt AG: eigenen Teil fertigstellen (Bewertungsrast
+ er beachten) – Präsentation Do 17.12.!\n☐ Präsentation Kalt AG laut 
+ proben\, Zeit stoppen\n☐ Warenhandel & Kalkulation (Folien krw_8 + Aufga
+ ben)\n☐ Formative Prüfung 2 ohne Lösung lösen (enthält mehrstufige E
+ R)\, dann korrigieren\n☐ Fehlerliste (FP3 am 17.12.): Quiz 4–6a-Lücke
+ n + Abendtest Aufg. 3 (indirekt = WB-Konto\, Restwert) und 11 (Ertrag im V
+ oraus = Ertrag an PRA) nochmals lösen
 END:VEVENT
 BEGIN:VEVENT
-UID:d691664d67755b49753a3d44e84abb43@lernplan-hs26
+UID:c4116d8db95912179ec44827ea356a57@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:Ziel Informatik Grundlagen: Ich bin bereit für die 2. formative Pr
- üfung und kann HTML/CSS-Grundlagen und Struktogramme lesen.
-DESCRIPTION:To-do:\n☐ 2. formative Prüfung vorbereiten\n☐ HTML & CSS: 
- kleine Seite nachbauen\n☐ Struktogramme lesen & zeichnen
+SUMMARY:Ziel Nachholtag: Ich bin bereit für FP3 Rechnungswesen und die 2. 
+ formative Prüfung Informatik heute Abend.
+DESCRIPTION:To-do:\n☐ Geldflussrechnung (Folien krw10\, Übung Fussballve
+ rein) + mehrstufige ER kurz repetieren\n☐ Kalt AG: letzter Durchlauf lau
+ t\, allein\n☐ 2. formative Prüfung vorbereiten (heute Abend)\n☐ Subne
+ tting-Repetition (von 9.12.): 5 Schritte · 10.0.5.200/27 · uebungsaufgab
+ en_IP_1–3 ohne Lösung
 END:VEVENT
 BEGIN:VEVENT
-UID:e0d0ea28e75fe3e2f573e7d4b1c12f0a@lernplan-hs26
+UID:07d620b743094fdf9841b7bf3908f4ed@lernplan-hs26
+DTSTAMP:20261023T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Ziel Nachholtag: Vorlesungstag: Kalt AG präsentiert (12:15) und FP
+ 3 Rechnungswesen geschrieben.
+DESCRIPTION:To-do:\n☐ Kalt AG: Stichworte einmal durchgehen\, Technik-Che
+ ck
+END:VEVENT
+BEGIN:VEVENT
+UID:af7aa7bb5ca3d508a886d1569730220f@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-SUMMARY:Ziel Konvergenz BWL: Ich kann Versicherungsarten unterscheiden und 
- Einkommens-/Vermögenssteuer berechnen.
+SUMMARY:Ziel Konvergenz BWL: Ich kann Versicherungen\, Steuern und Banken e
+ rklären und habe den formativen BWL-Test gelöst.
 DESCRIPTION:To-do:\n☐ Versicherungen & Risk Management\n☐ Steuern rechn
  en (Vorlesung von gestern nachbereiten)\n☐ Nachholen vom 15.11.: formati
- ven BWL-Test lösen & korrigieren\n☐ Banken-Mini-Repetition (von 4.12.)
+ ven BWL-Test lösen & korrigieren\n☐ Banken-Mini-Repetition: aktiv/passi
+ v/indifferent · 4 Zinsfaktoren · Hypothekenrechnung (Zins auf Hypotheken
+ betrag!)\n☐ Falls keine Schicht: 333 Fragen Nr. 1–52 (von 11.12.)\, Fe
+ hler notieren\n☐ Falls keine Schicht: Struktogramme lesen & zeichnen (vo
+ n 16.12.)
 END:VEVENT
 END:VCALENDAR
