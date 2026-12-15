@@ -929,13 +929,14 @@ DESCRIPTION:TAGESZIEL: Mein Kalt-AG-Teil ist fertig und geprobt\, und ich k
  dann korrigieren. Jeden Fehler in die Fehlerliste schreiben.
 END:VEVENT
 BEGIN:VEVENT
-UID:542d7ffe0ed816527be28d2fb4122dfc@lernplan-hs26
+UID:0ddf66132248da61ed7723b435c35d1e@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261215T151500
 DTEND;TZID=Europe/Zurich:20261215T160000
 SUMMARY:Lernen krw: Fehlerliste (FP3 am 17.12.): Quiz 4–6a-Lücken + Aben
  dtest Aufg. 3 (indirekt = WB-Konto\, Restwert) und 11 (Ertrag im Voraus = 
- Ertrag an PRA) nochmals lösen
+ Ertrag an PRA) nochmals lösen · FP2-Fehler: Doc «RW Übungen zu deinen 
+ FP2-Fehlern» Serie 1 (7 Aufgaben)
 DESCRIPTION:TAGESZIEL: Mein Kalt-AG-Teil ist fertig und geprobt\, und ich k
  ann Warenhandel und Kalkulation lösen.\n\nTo-do heute:\n☐ Kalt AG: eige
  nen Teil fertigstellen (Bewertungsraster beachten) – Präsentation Do 17
@@ -1044,6 +1045,23 @@ DESCRIPTION:TAGESZIEL: Ich bin bereit für FP3 Rechnungswesen und die 2. fo
  ritte · 10.0.5.200/27 · uebungsaufgaben_IP_1–3 ohne Lösung\n\nSo lern
  en: Kurzes Erklärvideo\, dann Aufgaben rechnen bis es ohne Hilfe klappt. 
  Material: Informatik ZF Aufgaben_Alen_Thi + ZF.
+END:VEVENT
+BEGIN:VEVENT
+UID:63d85a42d7ceef8fe0a146d3aaa46f9b@lernplan-hs26
+DTSTAMP:20261023T120000Z
+DTSTART;TZID=Europe/Zurich:20261216T151500
+DTEND;TZID=Europe/Zurich:20261216T160000
+SUMMARY:Lernen krw: FP2-Fehler Serie 2 (Doc «RW Übungen zu deinen FP2-Feh
+ lern»): Gewinnvortrag\, Eintausch mit Gewinn\, Forderungen/WB auf Endbest
+ and\, Marchzins\, Rabatte\, Rückstellung zu klein – vor FP3 morgen
+DESCRIPTION:TAGESZIEL: Ich bin bereit für FP3 Rechnungswesen und die 2. fo
+ rmative Prüfung Informatik heute Abend.\n\nTo-do heute:\n☐ Geldflussrec
+ hnung (Folien krw10\, Übung Fussballverein) + mehrstufige ER kurz repetie
+ ren\n☐ Kalt AG: letzter Durchlauf laut\, allein\n☐ 2. formative Prüfu
+ ng vorbereiten (heute Abend)\n☐ Subnetting-Repetition (von 9.12.): 5 Sch
+ ritte · 10.0.5.200/27 · uebungsaufgaben_IP_1–3 ohne Lösung\n\nSo lern
+ en: Aufgaben aus dem Leimgruber zuerst ohne Lösung lösen\, dann korrigie
+ ren. Jeden Fehler in die Fehlerliste schreiben.
 END:VEVENT
 BEGIN:VEVENT
 UID:baba8f2639edbc3eb95f9127f9457863@lernplan-hs26
@@ -1178,14 +1196,18 @@ DESCRIPTION:Serie: Bilanz & Buchungssätze Grundlagen\n\nSo lernen: Aufgabe
  n.
 END:VEVENT
 BEGIN:VEVENT
-UID:81137ed82e6851384fcfd013f19c4fcb@lernplan-hs26
+UID:97c22e8d5a7b6f705b2b62a5fd107968@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261221T094500
 DTEND;TZID=Europe/Zurich:20261221T104500
-SUMMARY:Lernen krw: Einzelunternehmung & AG/GmbH-Abschluss
-DESCRIPTION:Einzelunternehmung & AG/GmbH-Abschluss\n\nSo lernen: Aufgaben a
- us dem Leimgruber zuerst ohne Lösung lösen\, dann korrigieren. Jeden Feh
- ler in die Fehlerliste schreiben.\n\nLernziel nachher im Tracker abhaken.
+SUMMARY:Lernen krw: Einzelunternehmung & AG/GmbH-Abschluss · Gewinnverteil
+ ung: Bilanzgewinn = Gewinnvortrag + Jahresgewinn\, max. ganze % Dividende\
+ , EK danach
+DESCRIPTION:Einzelunternehmung & AG/GmbH-Abschluss · Gewinnverteilung: Bil
+ anzgewinn = Gewinnvortrag + Jahresgewinn\, max. ganze % Dividende\, EK dan
+ ach\n\nSo lernen: Aufgaben aus dem Leimgruber zuerst ohne Lösung lösen\,
+  dann korrigieren. Jeden Fehler in die Fehlerliste schreiben.\n\nLernziel 
+ nachher im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
 UID:11b395b9c72bbd2d2c39f2fb48f58174@lernplan-hs26
@@ -1268,6 +1290,22 @@ DESCRIPTION:Formel-Check (10 Min.\, alle Formeln aus dem Kopf\, Doc «Forme
  üche/Foodtruck) verknüpfen.\n\nLernziel nachher im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
+UID:cd8f1040cc7d70887b5608872b67faa1@lernplan-hs26
+DTSTAMP:20261023T120000Z
+DTSTART;TZID=Europe/Zurich:20261221T160000
+DTEND;TZID=Europe/Zurich:20261221T170000
+SUMMARY:Lernen beor: Formel-Check (10 Min.\, alle Formeln aus dem Kopf\, Do
+ c «Formelsammlung BOR») · Optimale Bestellmenge (Andler) üben: Formel 
+ herleiten\, Probeprüfung Aufg. 2 neu rechnen\, Übungen V08 (Andlerformel
+ \, Bedarfsermittlung\, Bestandsverlauf) · Meldebestand/Mindestbestand
+DESCRIPTION:Formel-Check (10 Min.\, alle Formeln aus dem Kopf\, Doc «Forme
+ lsammlung BOR») · Optimale Bestellmenge (Andler) üben: Formel herleiten
+ \, Probeprüfung Aufg. 2 neu rechnen\, Übungen V08 (Andlerformel\, Bedarf
+ sermittlung\, Bestandsverlauf) · Meldebestand/Mindestbestand\n\nSo lernen
+ : Kapitel der Zusammenfassung durchgehen und mit eigenem Beispiel (Hotelk
+ üche/Foodtruck) verknüpfen.\n\nLernziel nachher im Tracker abhaken.
+END:VEVENT
+BEGIN:VEVENT
 UID:c4d402dc72098daf72bc3ad383890e67@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261222T083000
@@ -1298,14 +1336,20 @@ DESCRIPTION:Haftpflicht & Gesellschaftsrecht\n\nSo lernen: Fall lösen mit
  em Unterricht nutzen.\n\nLernziel nachher im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
-UID:538d1c166d61222bbfbdc04c715af0af@lernplan-hs26
+UID:9e3c5da87d8e280cf2cda0ba02280ba4@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261222T133000
 DTEND;TZID=Europe/Zurich:20261222T143000
-SUMMARY:Lernen krw: Abschreibungen & Debitorenverluste
-DESCRIPTION:Abschreibungen & Debitorenverluste\n\nSo lernen: Aufgaben aus d
- em Leimgruber zuerst ohne Lösung lösen\, dann korrigieren. Jeden Fehler 
- in die Fehlerliste schreiben.\n\nLernziel nachher im Tracker abhaken.
+SUMMARY:Lernen krw: Abschreibungen & Debitorenverluste · Eintausch/Verkauf
+  mit Gewinn (a.o. Ertrag) und Verlust (Abschreibungen) · WB Forderungen a
+ uf Endbestand · Betreibungskosten · Ertragsminderungen · Eröffnungsbuc
+ hungen
+DESCRIPTION:Abschreibungen & Debitorenverluste · Eintausch/Verkauf mit Gew
+ inn (a.o. Ertrag) und Verlust (Abschreibungen) · WB Forderungen auf Endbe
+ stand · Betreibungskosten · Ertragsminderungen · Eröffnungsbuchungen\n
+ \nSo lernen: Aufgaben aus dem Leimgruber zuerst ohne Lösung lösen\, dann
+  korrigieren. Jeden Fehler in die Fehlerliste schreiben.\n\nLernziel nachh
+ er im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
 UID:6aaf07e730bad9f145aef4680a91b433@lernplan-hs26
@@ -1352,14 +1396,18 @@ DESCRIPTION:SchKG & Verfahrensrecht\n\nSo lernen: Fall lösen mit OR/ZGB in
  icht nutzen.\n\nLernziel nachher im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
-UID:a13e3a8172a968c8b7a3e8b97e998cd6@lernplan-hs26
+UID:62785591da0cfc3617c4bd5f0e247151@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261223T110000
 DTEND;TZID=Europe/Zurich:20261223T120000
-SUMMARY:Lernen krw: Abgrenzungen & Rückstellungen
-DESCRIPTION:Abgrenzungen & Rückstellungen\n\nSo lernen: Aufgaben aus dem L
- eimgruber zuerst ohne Lösung lösen\, dann korrigieren. Jeden Fehler in d
- ie Fehlerliste schreiben.\n\nLernziel nachher im Tracker abhaken.
+SUMMARY:Lernen krw: Abgrenzungen & Rückstellungen · Marchzins (Monate sei
+ t letztem Zinstermin) · Rabatte an Kunden = Warenertrag an PRA · Rückst
+ ellung: Rechnung erhalten = an VerL+L
+DESCRIPTION:Abgrenzungen & Rückstellungen · Marchzins (Monate seit letzte
+ m Zinstermin) · Rabatte an Kunden = Warenertrag an PRA · Rückstellung: 
+ Rechnung erhalten = an VerL+L\n\nSo lernen: Aufgaben aus dem Leimgruber zu
+ erst ohne Lösung lösen\, dann korrigieren. Jeden Fehler in die Fehlerlis
+ te schreiben.\n\nLernziel nachher im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
 UID:f5b74ccb67387af95d312b48b2ce13a4@lernplan-hs26
@@ -2021,14 +2069,16 @@ DESCRIPTION:Gesamtserie 2\n\nSo lernen: Aufgaben aus dem Leimgruber zuerst
  hreiben.\n\nLernziel nachher im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
-UID:bbe79b66da96823678925b29e182f644@lernplan-hs26
+UID:9ee971e90a0b7ef143f060701d7fcd02@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20270114T094500
 DTEND;TZID=Europe/Zurich:20270114T104500
-SUMMARY:Lernen krw: Schwächen aus Fehlerliste
-DESCRIPTION:Schwächen aus Fehlerliste\n\nSo lernen: Aufgaben aus dem Leimg
- ruber zuerst ohne Lösung lösen\, dann korrigieren. Jeden Fehler in die F
- ehlerliste schreiben.\n\nLernziel nachher im Tracker abhaken.
+SUMMARY:Lernen krw: Schwächen aus Fehlerliste · FP2-Fehlerthemen ein letz
+ tes Mal: je 1 Aufgabe pro Thema ohne Unterlagen
+DESCRIPTION:Schwächen aus Fehlerliste · FP2-Fehlerthemen ein letztes Mal:
+  je 1 Aufgabe pro Thema ohne Unterlagen\n\nSo lernen: Aufgaben aus dem Lei
+ mgruber zuerst ohne Lösung lösen\, dann korrigieren. Jeden Fehler in die
+  Fehlerliste schreiben.\n\nLernziel nachher im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
 UID:c9cc2e659443352fddc328ed0b93818d@lernplan-hs26
