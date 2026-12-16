@@ -1064,6 +1064,24 @@ DESCRIPTION:TAGESZIEL: Ich bin bereit für FP3 Rechnungswesen und die 2. fo
  ren. Jeden Fehler in die Fehlerliste schreiben.
 END:VEVENT
 BEGIN:VEVENT
+UID:7c3a8c16da709eaeca95f78ec151d8c3@lernplan-hs26
+DTSTAMP:20261023T120000Z
+DTSTART;TZID=Europe/Zurich:20261216T160000
+DTEND;TZID=Europe/Zurich:20261216T164500
+SUMMARY:Lernen krw: Standortbestimmung-Fehler vor FP3: Rückstellungen (Bil
+ dung/Verwendung)\, AG-Gründung mit Agio\, Privatkonto Einzelunternehmung\
+ , Kontenarten Aufwand/Ertrag – Korrektur im Doc «Standortbestimmung Rec
+ hnungswesen»
+DESCRIPTION:TAGESZIEL: Ich bin bereit für FP3 Rechnungswesen und die 2. fo
+ rmative Prüfung Informatik heute Abend.\n\nTo-do heute:\n☐ Geldflussrec
+ hnung (Folien krw10\, Übung Fussballverein) + mehrstufige ER kurz repetie
+ ren\n☐ Kalt AG: letzter Durchlauf laut\, allein\n☐ 2. formative Prüfu
+ ng vorbereiten (heute Abend)\n☐ Subnetting-Repetition (von 9.12.): 5 Sch
+ ritte · 10.0.5.200/27 · uebungsaufgaben_IP_1–3 ohne Lösung\n\nSo lern
+ en: Aufgaben aus dem Leimgruber zuerst ohne Lösung lösen\, dann korrigie
+ ren. Jeden Fehler in die Fehlerliste schreiben.
+END:VEVENT
+BEGIN:VEVENT
 UID:baba8f2639edbc3eb95f9127f9457863@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261217T083000
@@ -1196,18 +1214,20 @@ DESCRIPTION:Serie: Bilanz & Buchungssätze Grundlagen\n\nSo lernen: Aufgabe
  n.
 END:VEVENT
 BEGIN:VEVENT
-UID:97c22e8d5a7b6f705b2b62a5fd107968@lernplan-hs26
+UID:9cacc83483c4c515b28a1e1b4224e803@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261221T094500
 DTEND;TZID=Europe/Zurich:20261221T104500
 SUMMARY:Lernen krw: Einzelunternehmung & AG/GmbH-Abschluss · Gewinnverteil
  ung: Bilanzgewinn = Gewinnvortrag + Jahresgewinn\, max. ganze % Dividende\
- , EK danach
+ , EK danach · Einzelunternehmung: Eigenlohn/Eigenzins an Privat\, Privat 
+ ausgleichen\, AHV-Einkommen
 DESCRIPTION:Einzelunternehmung & AG/GmbH-Abschluss · Gewinnverteilung: Bil
  anzgewinn = Gewinnvortrag + Jahresgewinn\, max. ganze % Dividende\, EK dan
- ach\n\nSo lernen: Aufgaben aus dem Leimgruber zuerst ohne Lösung lösen\,
-  dann korrigieren. Jeden Fehler in die Fehlerliste schreiben.\n\nLernziel 
- nachher im Tracker abhaken.
+ ach · Einzelunternehmung: Eigenlohn/Eigenzins an Privat\, Privat ausgleic
+ hen\, AHV-Einkommen\n\nSo lernen: Aufgaben aus dem Leimgruber zuerst ohne 
+ Lösung lösen\, dann korrigieren. Jeden Fehler in die Fehlerliste schreib
+ en.\n\nLernziel nachher im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
 UID:11b395b9c72bbd2d2c39f2fb48f58174@lernplan-hs26
@@ -1240,6 +1260,22 @@ DESCRIPTION:333 Fragen Nr. 78–107 (Kap. 4 Marktforschung)\n\nSo lernen: 3
   formulieren\, erst dann in Teil II vergleichen. Falsche oder unsichere Fr
  agen-Nummern notieren (Fehlerliste) – die kommen im 2. Durchgang wieder.
   Ca. 30 Fragen pro Block.\n\nLernziel nachher im Tracker abhaken.
+END:VEVENT
+BEGIN:VEVENT
+UID:cd8f1040cc7d70887b5608872b67faa1@lernplan-hs26
+DTSTAMP:20261023T120000Z
+DTSTART;TZID=Europe/Zurich:20261221T160000
+DTEND;TZID=Europe/Zurich:20261221T170000
+SUMMARY:Lernen beor: Formel-Check (10 Min.\, alle Formeln aus dem Kopf\, Do
+ c «Formelsammlung BOR») · Optimale Bestellmenge (Andler) üben: Formel 
+ herleiten\, Probeprüfung Aufg. 2 neu rechnen\, Übungen V08 (Andlerformel
+ \, Bedarfsermittlung\, Bestandsverlauf) · Meldebestand/Mindestbestand
+DESCRIPTION:Formel-Check (10 Min.\, alle Formeln aus dem Kopf\, Doc «Forme
+ lsammlung BOR») · Optimale Bestellmenge (Andler) üben: Formel herleiten
+ \, Probeprüfung Aufg. 2 neu rechnen\, Übungen V08 (Andlerformel\, Bedarf
+ sermittlung\, Bestandsverlauf) · Meldebestand/Mindestbestand\n\nSo lernen
+ : Kapitel der Zusammenfassung durchgehen und mit eigenem Beispiel (Hotelk
+ üche/Foodtruck) verknüpfen.\n\nLernziel nachher im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
 UID:cd8f1040cc7d70887b5608872b67faa1@lernplan-hs26
@@ -1434,14 +1470,16 @@ DESCRIPTION:333 Fragen Nr. 139–170 (Kap. 6 Strategien Teil 2\, Kap. 7 Pro
  im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
-UID:95c3c0c614a7a53dc3b6ba72a9c34f67@lernplan-hs26
+UID:f458011198286abd017c2b3863dc0b4b@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261228T083000
 DTEND;TZID=Europe/Zurich:20261228T093000
-SUMMARY:Lernen krw: Warenhandel & Kalkulation
-DESCRIPTION:Warenhandel & Kalkulation\n\nSo lernen: Aufgaben aus dem Leimgr
- uber zuerst ohne Lösung lösen\, dann korrigieren. Jeden Fehler in die Fe
- hlerliste schreiben.\n\nLernziel nachher im Tracker abhaken.
+SUMMARY:Lernen krw: Warenhandel & Kalkulation · Kalkulation rückwärts: S
+ konto/Rabatt = ÷ (1 − %)
+DESCRIPTION:Warenhandel & Kalkulation · Kalkulation rückwärts: Skonto/Ra
+ batt = ÷ (1 − %)\n\nSo lernen: Aufgaben aus dem Leimgruber zuerst ohne 
+ Lösung lösen\, dann korrigieren. Jeden Fehler in die Fehlerliste schreib
+ en.\n\nLernziel nachher im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
 UID:66326c1d61dbe709ee8b1c7191c3f307@lernplan-hs26
@@ -1568,14 +1606,18 @@ DESCRIPTION:Legal Audit & Legal Risk Management\n\nSo lernen: Fall lösen m
  s dem Unterricht nutzen.\n\nLernziel nachher im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
-UID:159492930b5d2ca2317c3e058a3f4551@lernplan-hs26
+UID:3d1aa65c5cb7c5eeb5877bfc2dedf921@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261230T094500
 DTEND;TZID=Europe/Zurich:20261230T104500
-SUMMARY:Lernen krw: Geldflussrechnung
-DESCRIPTION:Geldflussrechnung\n\nSo lernen: Aufgaben aus dem Leimgruber zue
- rst ohne Lösung lösen\, dann korrigieren. Jeden Fehler in die Fehlerlist
- e schreiben.\n\nLernziel nachher im Tracker abhaken.
+SUMMARY:Lernen krw: Geldflussrechnung · Geldflussrechnung von Grund auf (i
+ n der Standortbestimmung noch nicht gekonnt) + Teil F der Standortbestimmu
+ ng lösen
+DESCRIPTION:Geldflussrechnung · Geldflussrechnung von Grund auf (in der St
+ andortbestimmung noch nicht gekonnt) + Teil F der Standortbestimmung löse
+ n\n\nSo lernen: Aufgaben aus dem Leimgruber zuerst ohne Lösung lösen\, d
+ ann korrigieren. Jeden Fehler in die Fehlerliste schreiben.\n\nLernziel na
+ chher im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
 UID:1a14305c8541de142015613ecb9107dc@lernplan-hs26
