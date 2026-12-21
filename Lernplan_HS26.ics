@@ -968,118 +968,17 @@ DESCRIPTION:TAGESZIEL: Mein Kalt-AG-Teil ist fertig und geprobt\, und ich k
  dann korrigieren. Jeden Fehler in die Fehlerliste schreiben.
 END:VEVENT
 BEGIN:VEVENT
-UID:62887c0e47e6f04cd26606ffaee8a558@lernplan-hs26
-DTSTAMP:20261023T120000Z
-DTSTART;TZID=Europe/Zurich:20261216T083000
-DTEND;TZID=Europe/Zurich:20261216T093000
-SUMMARY:Lernen krw: Geldflussrechnung (Folien krw10\, Übung Fussballverein
- ) + mehrstufige ER kurz repetieren
-DESCRIPTION:TAGESZIEL: Ich bin bereit für FP3 Rechnungswesen und die 2. fo
- rmative Prüfung Informatik heute Abend.\n\nTo-do heute:\n☐ Geldflussrec
- hnung (Folien krw10\, Übung Fussballverein) + mehrstufige ER kurz repetie
- ren\n☐ Kalt AG: letzter Durchlauf laut\, allein\n☐ 2. formative Prüfu
- ng vorbereiten (heute Abend)\n☐ Subnetting-Repetition (von 9.12.): 5 Sch
- ritte · 10.0.5.200/27 · uebungsaufgaben_IP_1–3 ohne Lösung\n\nSo lern
- en: Aufgaben aus dem Leimgruber zuerst ohne Lösung lösen\, dann korrigie
- ren. Jeden Fehler in die Fehlerliste schreiben.
-END:VEVENT
-BEGIN:VEVENT
 UID:18d541c492088216188ac028082ba051@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261216T094500
 DTEND;TZID=Europe/Zurich:20261216T103000
 SUMMARY:Lernen krecht: Kalt AG: letzter Durchlauf laut\, allein
-DESCRIPTION:TAGESZIEL: Ich bin bereit für FP3 Rechnungswesen und die 2. fo
- rmative Prüfung Informatik heute Abend.\n\nTo-do heute:\n☐ Geldflussrec
- hnung (Folien krw10\, Übung Fussballverein) + mehrstufige ER kurz repetie
- ren\n☐ Kalt AG: letzter Durchlauf laut\, allein\n☐ 2. formative Prüfu
- ng vorbereiten (heute Abend)\n☐ Subnetting-Repetition (von 9.12.): 5 Sch
- ritte · 10.0.5.200/27 · uebungsaufgaben_IP_1–3 ohne Lösung\n\nSo lern
- en: Fall lösen mit OR/ZGB in der Hand\; Zusammenfassung + Legal Controlli
- ng. Quizfragen aus dem Unterricht nutzen.
-END:VEVENT
-BEGIN:VEVENT
-UID:77e4cbe25c575ecfd89fad8784147766@lernplan-hs26
-DTSTAMP:20261023T120000Z
-DTSTART;TZID=Europe/Zurich:20261216T104500
-DTEND;TZID=Europe/Zurich:20261216T114500
-SUMMARY:Lernen infgl: 2. formative Prüfung vorbereiten (heute Abend)
-DESCRIPTION:TAGESZIEL: Ich bin bereit für FP3 Rechnungswesen und die 2. fo
- rmative Prüfung Informatik heute Abend.\n\nTo-do heute:\n☐ Geldflussrec
- hnung (Folien krw10\, Übung Fussballverein) + mehrstufige ER kurz repetie
- ren\n☐ Kalt AG: letzter Durchlauf laut\, allein\n☐ 2. formative Prüfu
- ng vorbereiten (heute Abend)\n☐ Subnetting-Repetition (von 9.12.): 5 Sch
- ritte · 10.0.5.200/27 · uebungsaufgaben_IP_1–3 ohne Lösung\n\nSo lern
- en: Kurzes Erklärvideo\, dann Aufgaben rechnen bis es ohne Hilfe klappt. 
- Material: Informatik ZF Aufgaben_Alen_Thi + ZF.
-END:VEVENT
-BEGIN:VEVENT
-UID:e465820fbfaa22e25c6b12d3ab47c039@lernplan-hs26
-DTSTAMP:20261023T120000Z
-DTSTART;TZID=Europe/Zurich:20261216T114500
-DTEND;TZID=Europe/Zurich:20261216T123000
-SUMMARY:Lernen infgl: Nachholen 9.12.: Datenbanken & Normalisierung – 1./
- 2./3. Normalform mit uebungNormalformen (kommt evtl. in der 2. FP heute Ab
- end)
-DESCRIPTION:TAGESZIEL: Ich bin bereit für FP3 Rechnungswesen und die 2. fo
- rmative Prüfung Informatik heute Abend.\n\nTo-do heute:\n☐ Geldflussrec
- hnung (Folien krw10\, Übung Fussballverein) + mehrstufige ER kurz repetie
- ren\n☐ Kalt AG: letzter Durchlauf laut\, allein\n☐ 2. formative Prüfu
- ng vorbereiten (heute Abend)\n☐ Subnetting-Repetition (von 9.12.): 5 Sch
- ritte · 10.0.5.200/27 · uebungsaufgaben_IP_1–3 ohne Lösung\n\nSo lern
- en: Kurzes Erklärvideo\, dann Aufgaben rechnen bis es ohne Hilfe klappt. 
- Material: Informatik ZF Aufgaben_Alen_Thi + ZF.
-END:VEVENT
-BEGIN:VEVENT
-UID:988d2c999fb9ef8e3709765b060c942b@lernplan-hs26
-DTSTAMP:20261023T120000Z
-DTSTART;TZID=Europe/Zurich:20261216T140000
-DTEND;TZID=Europe/Zurich:20261216T150000
-SUMMARY:Lernen infgl: Subnetting-Repetition (von 9.12.): 5 Schritte · 10.0
- .5.200/27 · uebungsaufgaben_IP_1–3 ohne Lösung
-DESCRIPTION:TAGESZIEL: Ich bin bereit für FP3 Rechnungswesen und die 2. fo
- rmative Prüfung Informatik heute Abend.\n\nTo-do heute:\n☐ Geldflussrec
- hnung (Folien krw10\, Übung Fussballverein) + mehrstufige ER kurz repetie
- ren\n☐ Kalt AG: letzter Durchlauf laut\, allein\n☐ 2. formative Prüfu
- ng vorbereiten (heute Abend)\n☐ Subnetting-Repetition (von 9.12.): 5 Sch
- ritte · 10.0.5.200/27 · uebungsaufgaben_IP_1–3 ohne Lösung\n\nSo lern
- en: Kurzes Erklärvideo\, dann Aufgaben rechnen bis es ohne Hilfe klappt. 
- Material: Informatik ZF Aufgaben_Alen_Thi + ZF.
-END:VEVENT
-BEGIN:VEVENT
-UID:63d85a42d7ceef8fe0a146d3aaa46f9b@lernplan-hs26
-DTSTAMP:20261023T120000Z
-DTSTART;TZID=Europe/Zurich:20261216T151500
-DTEND;TZID=Europe/Zurich:20261216T160000
-SUMMARY:Lernen krw: FP2-Fehler Serie 2 (Doc «RW Übungen zu deinen FP2-Feh
- lern»): Gewinnvortrag\, Eintausch mit Gewinn\, Forderungen/WB auf Endbest
- and\, Marchzins\, Rabatte\, Rückstellung zu klein – vor FP3 morgen
-DESCRIPTION:TAGESZIEL: Ich bin bereit für FP3 Rechnungswesen und die 2. fo
- rmative Prüfung Informatik heute Abend.\n\nTo-do heute:\n☐ Geldflussrec
- hnung (Folien krw10\, Übung Fussballverein) + mehrstufige ER kurz repetie
- ren\n☐ Kalt AG: letzter Durchlauf laut\, allein\n☐ 2. formative Prüfu
- ng vorbereiten (heute Abend)\n☐ Subnetting-Repetition (von 9.12.): 5 Sch
- ritte · 10.0.5.200/27 · uebungsaufgaben_IP_1–3 ohne Lösung\n\nSo lern
- en: Aufgaben aus dem Leimgruber zuerst ohne Lösung lösen\, dann korrigie
- ren. Jeden Fehler in die Fehlerliste schreiben.
-END:VEVENT
-BEGIN:VEVENT
-UID:7c3a8c16da709eaeca95f78ec151d8c3@lernplan-hs26
-DTSTAMP:20261023T120000Z
-DTSTART;TZID=Europe/Zurich:20261216T160000
-DTEND;TZID=Europe/Zurich:20261216T164500
-SUMMARY:Lernen krw: Standortbestimmung-Fehler vor FP3: Rückstellungen (Bil
- dung/Verwendung)\, AG-Gründung mit Agio\, Privatkonto Einzelunternehmung\
- , Kontenarten Aufwand/Ertrag – Korrektur im Doc «Standortbestimmung Rec
- hnungswesen»
-DESCRIPTION:TAGESZIEL: Ich bin bereit für FP3 Rechnungswesen und die 2. fo
- rmative Prüfung Informatik heute Abend.\n\nTo-do heute:\n☐ Geldflussrec
- hnung (Folien krw10\, Übung Fussballverein) + mehrstufige ER kurz repetie
- ren\n☐ Kalt AG: letzter Durchlauf laut\, allein\n☐ 2. formative Prüfu
- ng vorbereiten (heute Abend)\n☐ Subnetting-Repetition (von 9.12.): 5 Sch
- ritte · 10.0.5.200/27 · uebungsaufgaben_IP_1–3 ohne Lösung\n\nSo lern
- en: Aufgaben aus dem Leimgruber zuerst ohne Lösung lösen\, dann korrigie
- ren. Jeden Fehler in die Fehlerliste schreiben.
+DESCRIPTION:TAGESZIEL: Kalt AG ✓ – Rest verschoben (Neuplanung 21.12.).
+ \n\nTo-do heute:\n☐ Kalt AG letzter Durchlauf ✓\n☐ Geldfluss → Mo 
+ 21.12. · Datenbanken → Mo 21.12. · Subnetting → Di 22.12. · FP2 Ser
+ ie 2 → Di 22.12. · Standortbestimmung-Fehler → Mi 23.12. · FP-Vorber
+ eitung entfällt\n\nSo lernen: Fall lösen mit OR/ZGB in der Hand\; Zusamm
+ enfassung + Legal Controlling. Quizfragen aus dem Unterricht nutzen.
 END:VEVENT
 BEGIN:VEVENT
 UID:baba8f2639edbc3eb95f9127f9457863@lernplan-hs26
@@ -1095,123 +994,17 @@ DESCRIPTION:TAGESZIEL: Vorlesungstag: Kalt AG präsentiert (12:15) und FP3
  utzen.
 END:VEVENT
 BEGIN:VEVENT
-UID:9c1897cdcdcb69f34d927650f6fbc2ad@lernplan-hs26
-DTSTAMP:20261023T120000Z
-DTSTART;TZID=Europe/Zurich:20261218T083000
-DTEND;TZID=Europe/Zurich:20261218T093000
-SUMMARY:Lernen kbwl: Versicherungen & Risk Management
-DESCRIPTION:TAGESZIEL: Ich kann Versicherungen\, Steuern und Banken erklär
- en und habe den formativen BWL-Test gelöst.\n\nTo-do heute:\n☐ Versiche
- rungen & Risk Management\n☐ Steuern rechnen (Vorlesung von gestern nachb
- ereiten)\n☐ Nachholen vom 15.11.: formativen BWL-Test lösen & korrigier
- en\n☐ Banken-Mini-Repetition: aktiv/passiv/indifferent · 4 Zinsfaktoren
-  · Hypothekenrechnung (Zins auf Hypothekenbetrag!)\n☐ Falls keine Schic
- ht: 333 Fragen Nr. 1–52 (von 11.12.)\, Fehler notieren\n☐ Falls keine 
- Schicht: Struktogramme lesen & zeichnen (von 16.12.)\n\nSo lernen: Aufgabe
- n/formative Tests lösen\; Begriffe laut in eigenen Worten erklären (kein
- e Karteikarten).
-END:VEVENT
-BEGIN:VEVENT
-UID:13d743a941184743170ad6ac05a71db6@lernplan-hs26
-DTSTAMP:20261023T120000Z
-DTSTART;TZID=Europe/Zurich:20261218T094500
-DTEND;TZID=Europe/Zurich:20261218T104500
-SUMMARY:Lernen kbwl: Steuern rechnen (Vorlesung von gestern nachbereiten)
-DESCRIPTION:TAGESZIEL: Ich kann Versicherungen\, Steuern und Banken erklär
- en und habe den formativen BWL-Test gelöst.\n\nTo-do heute:\n☐ Versiche
- rungen & Risk Management\n☐ Steuern rechnen (Vorlesung von gestern nachb
- ereiten)\n☐ Nachholen vom 15.11.: formativen BWL-Test lösen & korrigier
- en\n☐ Banken-Mini-Repetition: aktiv/passiv/indifferent · 4 Zinsfaktoren
-  · Hypothekenrechnung (Zins auf Hypothekenbetrag!)\n☐ Falls keine Schic
- ht: 333 Fragen Nr. 1–52 (von 11.12.)\, Fehler notieren\n☐ Falls keine 
- Schicht: Struktogramme lesen & zeichnen (von 16.12.)\n\nSo lernen: Aufgabe
- n/formative Tests lösen\; Begriffe laut in eigenen Worten erklären (kein
- e Karteikarten).
-END:VEVENT
-BEGIN:VEVENT
-UID:8ad59b9f222b4a4f1c3f828c4758b195@lernplan-hs26
-DTSTAMP:20261023T120000Z
-DTSTART;TZID=Europe/Zurich:20261218T110000
-DTEND;TZID=Europe/Zurich:20261218T120000
-SUMMARY:Lernen kbwl: Nachholen vom 15.11.: formativen BWL-Test lösen & kor
- rigieren
-DESCRIPTION:TAGESZIEL: Ich kann Versicherungen\, Steuern und Banken erklär
- en und habe den formativen BWL-Test gelöst.\n\nTo-do heute:\n☐ Versiche
- rungen & Risk Management\n☐ Steuern rechnen (Vorlesung von gestern nachb
- ereiten)\n☐ Nachholen vom 15.11.: formativen BWL-Test lösen & korrigier
- en\n☐ Banken-Mini-Repetition: aktiv/passiv/indifferent · 4 Zinsfaktoren
-  · Hypothekenrechnung (Zins auf Hypothekenbetrag!)\n☐ Falls keine Schic
- ht: 333 Fragen Nr. 1–52 (von 11.12.)\, Fehler notieren\n☐ Falls keine 
- Schicht: Struktogramme lesen & zeichnen (von 16.12.)\n\nSo lernen: Aufgabe
- n/formative Tests lösen\; Begriffe laut in eigenen Worten erklären (kein
- e Karteikarten).
-END:VEVENT
-BEGIN:VEVENT
-UID:cdb159e68a2e4b097aba45ffb3543c7f@lernplan-hs26
-DTSTAMP:20261023T120000Z
-DTSTART;TZID=Europe/Zurich:20261218T120000
-DTEND;TZID=Europe/Zurich:20261218T124500
-SUMMARY:Lernen kbwl: Banken-Mini-Repetition: aktiv/passiv/indifferent · 4 
- Zinsfaktoren · Hypothekenrechnung (Zins auf Hypothekenbetrag!)
-DESCRIPTION:TAGESZIEL: Ich kann Versicherungen\, Steuern und Banken erklär
- en und habe den formativen BWL-Test gelöst.\n\nTo-do heute:\n☐ Versiche
- rungen & Risk Management\n☐ Steuern rechnen (Vorlesung von gestern nachb
- ereiten)\n☐ Nachholen vom 15.11.: formativen BWL-Test lösen & korrigier
- en\n☐ Banken-Mini-Repetition: aktiv/passiv/indifferent · 4 Zinsfaktoren
-  · Hypothekenrechnung (Zins auf Hypothekenbetrag!)\n☐ Falls keine Schic
- ht: 333 Fragen Nr. 1–52 (von 11.12.)\, Fehler notieren\n☐ Falls keine 
- Schicht: Struktogramme lesen & zeichnen (von 16.12.)\n\nSo lernen: Aufgabe
- n/formative Tests lösen\; Begriffe laut in eigenen Worten erklären (kein
- e Karteikarten).
-END:VEVENT
-BEGIN:VEVENT
-UID:b7c103acec89988083b5df47651d869f@lernplan-hs26
-DTSTAMP:20261023T120000Z
-DTSTART;TZID=Europe/Zurich:20261218T140000
-DTEND;TZID=Europe/Zurich:20261218T150000
-SUMMARY:Lernen mkt: Falls keine Schicht: 333 Fragen Nr. 1–52 (von 11.12.)
- \, Fehler notieren
-DESCRIPTION:TAGESZIEL: Ich kann Versicherungen\, Steuern und Banken erklär
- en und habe den formativen BWL-Test gelöst.\n\nTo-do heute:\n☐ Versiche
- rungen & Risk Management\n☐ Steuern rechnen (Vorlesung von gestern nachb
- ereiten)\n☐ Nachholen vom 15.11.: formativen BWL-Test lösen & korrigier
- en\n☐ Banken-Mini-Repetition: aktiv/passiv/indifferent · 4 Zinsfaktoren
-  · Hypothekenrechnung (Zins auf Hypothekenbetrag!)\n☐ Falls keine Schic
- ht: 333 Fragen Nr. 1–52 (von 11.12.)\, Fehler notieren\n☐ Falls keine 
- Schicht: Struktogramme lesen & zeichnen (von 16.12.)\n\nSo lernen: 333 Fra
- gen: Frage in Teil I lesen\, Antwort laut oder stichwortartig selbst formu
- lieren\, erst dann in Teil II vergleichen. Falsche oder unsichere Fragen-N
- ummern notieren (Fehlerliste) – die kommen im 2. Durchgang wieder. Ca. 3
- 0 Fragen pro Block.
-END:VEVENT
-BEGIN:VEVENT
-UID:58bf638796ec6a8d001eb64deb99d7cb@lernplan-hs26
-DTSTAMP:20261023T120000Z
-DTSTART;TZID=Europe/Zurich:20261218T151500
-DTEND;TZID=Europe/Zurich:20261218T161500
-SUMMARY:Lernen infgl: Falls keine Schicht: Struktogramme lesen & zeichnen (
- von 16.12.)
-DESCRIPTION:TAGESZIEL: Ich kann Versicherungen\, Steuern und Banken erklär
- en und habe den formativen BWL-Test gelöst.\n\nTo-do heute:\n☐ Versiche
- rungen & Risk Management\n☐ Steuern rechnen (Vorlesung von gestern nachb
- ereiten)\n☐ Nachholen vom 15.11.: formativen BWL-Test lösen & korrigier
- en\n☐ Banken-Mini-Repetition: aktiv/passiv/indifferent · 4 Zinsfaktoren
-  · Hypothekenrechnung (Zins auf Hypothekenbetrag!)\n☐ Falls keine Schic
- ht: 333 Fragen Nr. 1–52 (von 11.12.)\, Fehler notieren\n☐ Falls keine 
- Schicht: Struktogramme lesen & zeichnen (von 16.12.)\n\nSo lernen: Kurzes 
- Erklärvideo\, dann Aufgaben rechnen bis es ohne Hilfe klappt. Material: I
- nformatik ZF Aufgaben_Alen_Thi + ZF.
-END:VEVENT
-BEGIN:VEVENT
-UID:6ea3e86926fb86ee8bbf783d52d43e20@lernplan-hs26
+UID:5f4e43ea863b1f882a6629cba05afbe7@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261221T083000
 DTEND;TZID=Europe/Zurich:20261221T093000
-SUMMARY:Lernen krw: Serie: Bilanz & Buchungssätze Grundlagen
-DESCRIPTION:Serie: Bilanz & Buchungssätze Grundlagen\n\nSo lernen: Aufgabe
- n aus dem Leimgruber zuerst ohne Lösung lösen\, dann korrigieren. Jeden 
- Fehler in die Fehlerliste schreiben.\n\nLernziel nachher im Tracker abhake
- n.
+SUMMARY:Lernen krw: Geldflussrechnung + mehrstufige ER (von 16.12.): PDF «
+ Kontrollaufgaben ER und Geldflussrechnung» lösen\, Fotos an Claude
+DESCRIPTION:Geldflussrechnung + mehrstufige ER (von 16.12.): PDF «Kontroll
+ aufgaben ER und Geldflussrechnung» lösen\, Fotos an Claude\n\nSo lernen:
+  Aufgaben aus dem Leimgruber zuerst ohne Lösung lösen\, dann korrigieren
+ . Jeden Fehler in die Fehlerliste schreiben.\n\nLernziel nachher im Tracke
+ r abhaken.
 END:VEVENT
 BEGIN:VEVENT
 UID:9cacc83483c4c515b28a1e1b4224e803@lernplan-hs26
@@ -1240,26 +1033,28 @@ DESCRIPTION:Vertragsrecht-Fälle mit OR\n\nSo lernen: Fall lösen mit OR/ZG
  terricht nutzen.\n\nLernziel nachher im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
-UID:d2f017227ee6c40e0f338c1ed6971864@lernplan-hs26
+UID:5eda9eb503d950e0f20d704bf5a1b827@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261221T133000
 DTEND;TZID=Europe/Zurich:20261221T143000
-SUMMARY:Lernen infgl: Zahlensysteme-Serie
-DESCRIPTION:Zahlensysteme-Serie\n\nSo lernen: Kurzes Erklärvideo\, dann Au
- fgaben rechnen bis es ohne Hilfe klappt. Material: Informatik ZF Aufgaben_
- Alen_Thi + ZF.\n\nLernziel nachher im Tracker abhaken.
+SUMMARY:Lernen infgl: Datenbanken & Normalisierung (von 16.12.): 1./2./3. N
+ ormalform mit uebungNormalformen
+DESCRIPTION:Datenbanken & Normalisierung (von 16.12.): 1./2./3. Normalform 
+ mit uebungNormalformen\n\nSo lernen: Kurzes Erklärvideo\, dann Aufgaben r
+ echnen bis es ohne Hilfe klappt. Material: Informatik ZF Aufgaben_Alen_Thi
+  + ZF.\n\nLernziel nachher im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
-UID:121ebc7dc7cac7f0a463cabc96ba1dbe@lernplan-hs26
+UID:1570162f2985e44cfa20e3c32f4af877@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261221T144500
 DTEND;TZID=Europe/Zurich:20261221T154500
-SUMMARY:Lernen mkt: 333 Fragen Nr. 78–107 (Kap. 4 Marktforschung)
-DESCRIPTION:333 Fragen Nr. 78–107 (Kap. 4 Marktforschung)\n\nSo lernen: 3
- 33 Fragen: Frage in Teil I lesen\, Antwort laut oder stichwortartig selbst
-  formulieren\, erst dann in Teil II vergleichen. Falsche oder unsichere Fr
- agen-Nummern notieren (Fehlerliste) – die kommen im 2. Durchgang wieder.
-  Ca. 30 Fragen pro Block.\n\nLernziel nachher im Tracker abhaken.
+SUMMARY:Lernen mkt: 333 Fragen Nr. 1–52 (von 18.12.)\, Fehler notieren
+DESCRIPTION:333 Fragen Nr. 1–52 (von 18.12.)\, Fehler notieren\n\nSo lern
+ en: 333 Fragen: Frage in Teil I lesen\, Antwort laut oder stichwortartig s
+ elbst formulieren\, erst dann in Teil II vergleichen. Falsche oder unsiche
+ re Fragen-Nummern notieren (Fehlerliste) – die kommen im 2. Durchgang wi
+ eder. Ca. 30 Fragen pro Block.\n\nLernziel nachher im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
 UID:cd8f1040cc7d70887b5608872b67faa1@lernplan-hs26
@@ -1278,78 +1073,16 @@ DESCRIPTION:Formel-Check (10 Min.\, alle Formeln aus dem Kopf\, Doc «Forme
  üche/Foodtruck) verknüpfen.\n\nLernziel nachher im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
-UID:cd8f1040cc7d70887b5608872b67faa1@lernplan-hs26
-DTSTAMP:20261023T120000Z
-DTSTART;TZID=Europe/Zurich:20261221T160000
-DTEND;TZID=Europe/Zurich:20261221T170000
-SUMMARY:Lernen beor: Formel-Check (10 Min.\, alle Formeln aus dem Kopf\, Do
- c «Formelsammlung BOR») · Optimale Bestellmenge (Andler) üben: Formel 
- herleiten\, Probeprüfung Aufg. 2 neu rechnen\, Übungen V08 (Andlerformel
- \, Bedarfsermittlung\, Bestandsverlauf) · Meldebestand/Mindestbestand
-DESCRIPTION:Formel-Check (10 Min.\, alle Formeln aus dem Kopf\, Doc «Forme
- lsammlung BOR») · Optimale Bestellmenge (Andler) üben: Formel herleiten
- \, Probeprüfung Aufg. 2 neu rechnen\, Übungen V08 (Andlerformel\, Bedarf
- sermittlung\, Bestandsverlauf) · Meldebestand/Mindestbestand\n\nSo lernen
- : Kapitel der Zusammenfassung durchgehen und mit eigenem Beispiel (Hotelk
- üche/Foodtruck) verknüpfen.\n\nLernziel nachher im Tracker abhaken.
-END:VEVENT
-BEGIN:VEVENT
-UID:cd8f1040cc7d70887b5608872b67faa1@lernplan-hs26
-DTSTAMP:20261023T120000Z
-DTSTART;TZID=Europe/Zurich:20261221T160000
-DTEND;TZID=Europe/Zurich:20261221T170000
-SUMMARY:Lernen beor: Formel-Check (10 Min.\, alle Formeln aus dem Kopf\, Do
- c «Formelsammlung BOR») · Optimale Bestellmenge (Andler) üben: Formel 
- herleiten\, Probeprüfung Aufg. 2 neu rechnen\, Übungen V08 (Andlerformel
- \, Bedarfsermittlung\, Bestandsverlauf) · Meldebestand/Mindestbestand
-DESCRIPTION:Formel-Check (10 Min.\, alle Formeln aus dem Kopf\, Doc «Forme
- lsammlung BOR») · Optimale Bestellmenge (Andler) üben: Formel herleiten
- \, Probeprüfung Aufg. 2 neu rechnen\, Übungen V08 (Andlerformel\, Bedarf
- sermittlung\, Bestandsverlauf) · Meldebestand/Mindestbestand\n\nSo lernen
- : Kapitel der Zusammenfassung durchgehen und mit eigenem Beispiel (Hotelk
- üche/Foodtruck) verknüpfen.\n\nLernziel nachher im Tracker abhaken.
-END:VEVENT
-BEGIN:VEVENT
-UID:cd8f1040cc7d70887b5608872b67faa1@lernplan-hs26
-DTSTAMP:20261023T120000Z
-DTSTART;TZID=Europe/Zurich:20261221T160000
-DTEND;TZID=Europe/Zurich:20261221T170000
-SUMMARY:Lernen beor: Formel-Check (10 Min.\, alle Formeln aus dem Kopf\, Do
- c «Formelsammlung BOR») · Optimale Bestellmenge (Andler) üben: Formel 
- herleiten\, Probeprüfung Aufg. 2 neu rechnen\, Übungen V08 (Andlerformel
- \, Bedarfsermittlung\, Bestandsverlauf) · Meldebestand/Mindestbestand
-DESCRIPTION:Formel-Check (10 Min.\, alle Formeln aus dem Kopf\, Doc «Forme
- lsammlung BOR») · Optimale Bestellmenge (Andler) üben: Formel herleiten
- \, Probeprüfung Aufg. 2 neu rechnen\, Übungen V08 (Andlerformel\, Bedarf
- sermittlung\, Bestandsverlauf) · Meldebestand/Mindestbestand\n\nSo lernen
- : Kapitel der Zusammenfassung durchgehen und mit eigenem Beispiel (Hotelk
- üche/Foodtruck) verknüpfen.\n\nLernziel nachher im Tracker abhaken.
-END:VEVENT
-BEGIN:VEVENT
-UID:cd8f1040cc7d70887b5608872b67faa1@lernplan-hs26
-DTSTAMP:20261023T120000Z
-DTSTART;TZID=Europe/Zurich:20261221T160000
-DTEND;TZID=Europe/Zurich:20261221T170000
-SUMMARY:Lernen beor: Formel-Check (10 Min.\, alle Formeln aus dem Kopf\, Do
- c «Formelsammlung BOR») · Optimale Bestellmenge (Andler) üben: Formel 
- herleiten\, Probeprüfung Aufg. 2 neu rechnen\, Übungen V08 (Andlerformel
- \, Bedarfsermittlung\, Bestandsverlauf) · Meldebestand/Mindestbestand
-DESCRIPTION:Formel-Check (10 Min.\, alle Formeln aus dem Kopf\, Doc «Forme
- lsammlung BOR») · Optimale Bestellmenge (Andler) üben: Formel herleiten
- \, Probeprüfung Aufg. 2 neu rechnen\, Übungen V08 (Andlerformel\, Bedarf
- sermittlung\, Bestandsverlauf) · Meldebestand/Mindestbestand\n\nSo lernen
- : Kapitel der Zusammenfassung durchgehen und mit eigenem Beispiel (Hotelk
- üche/Foodtruck) verknüpfen.\n\nLernziel nachher im Tracker abhaken.
-END:VEVENT
-BEGIN:VEVENT
-UID:c4d402dc72098daf72bc3ad383890e67@lernplan-hs26
+UID:8e04d49d288c8d36e55d0e57813bf948@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261222T083000
 DTEND;TZID=Europe/Zurich:20261222T093000
-SUMMARY:Lernen infgl: Subnetting-Serie
-DESCRIPTION:Subnetting-Serie\n\nSo lernen: Kurzes Erklärvideo\, dann Aufga
- ben rechnen bis es ohne Hilfe klappt. Material: Informatik ZF Aufgaben_Ale
- n_Thi + ZF.\n\nLernziel nachher im Tracker abhaken.
+SUMMARY:Lernen infgl: Subnetting-Serie (inkl. Repetition 16.12.): 5 Schritt
+ e · 10.0.5.200/27 · uebungsaufgaben_IP_1–3 ohne Lösung
+DESCRIPTION:Subnetting-Serie (inkl. Repetition 16.12.): 5 Schritte · 10.0.
+ 5.200/27 · uebungsaufgaben_IP_1–3 ohne Lösung\n\nSo lernen: Kurzes Erk
+ lärvideo\, dann Aufgaben rechnen bis es ohne Hilfe klappt. Material: Info
+ rmatik ZF Aufgaben_Alen_Thi + ZF.\n\nLernziel nachher im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
 UID:ff542ac8035dd682748e0fdc7b716578@lernplan-hs26
@@ -1372,20 +1105,22 @@ DESCRIPTION:Haftpflicht & Gesellschaftsrecht\n\nSo lernen: Fall lösen mit
  em Unterricht nutzen.\n\nLernziel nachher im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
-UID:9e3c5da87d8e280cf2cda0ba02280ba4@lernplan-hs26
+UID:a70d51ddc210b72fcb46470db8863c7e@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261222T133000
 DTEND;TZID=Europe/Zurich:20261222T143000
 SUMMARY:Lernen krw: Abschreibungen & Debitorenverluste · Eintausch/Verkauf
   mit Gewinn (a.o. Ertrag) und Verlust (Abschreibungen) · WB Forderungen a
  uf Endbestand · Betreibungskosten · Ertragsminderungen · Eröffnungsbuc
- hungen
+ hungen · FP2-Fehler Serie 2 (Doc «RW Übungen zu deinen FP2-Fehlern»\, 
+ von 16.12.)
 DESCRIPTION:Abschreibungen & Debitorenverluste · Eintausch/Verkauf mit Gew
  inn (a.o. Ertrag) und Verlust (Abschreibungen) · WB Forderungen auf Endbe
- stand · Betreibungskosten · Ertragsminderungen · Eröffnungsbuchungen\n
- \nSo lernen: Aufgaben aus dem Leimgruber zuerst ohne Lösung lösen\, dann
-  korrigieren. Jeden Fehler in die Fehlerliste schreiben.\n\nLernziel nachh
- er im Tracker abhaken.
+ stand · Betreibungskosten · Ertragsminderungen · Eröffnungsbuchungen 
+ · FP2-Fehler Serie 2 (Doc «RW Übungen zu deinen FP2-Fehlern»\, von 16.
+ 12.)\n\nSo lernen: Aufgaben aus dem Leimgruber zuerst ohne Lösung lösen\
+ , dann korrigieren. Jeden Fehler in die Fehlerliste schreiben.\n\nLernziel
+  nachher im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
 UID:6aaf07e730bad9f145aef4680a91b433@lernplan-hs26
@@ -1432,28 +1167,32 @@ DESCRIPTION:SchKG & Verfahrensrecht\n\nSo lernen: Fall lösen mit OR/ZGB in
  icht nutzen.\n\nLernziel nachher im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
-UID:62785591da0cfc3617c4bd5f0e247151@lernplan-hs26
+UID:4516ab3468f7a74f6126e0999d5b1724@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261223T110000
 DTEND;TZID=Europe/Zurich:20261223T120000
 SUMMARY:Lernen krw: Abgrenzungen & Rückstellungen · Marchzins (Monate sei
  t letztem Zinstermin) · Rabatte an Kunden = Warenertrag an PRA · Rückst
- ellung: Rechnung erhalten = an VerL+L
+ ellung: Rechnung erhalten = an VerL+L · Standortbestimmung-Fehler (von 16
+ .12.): Rückstellungen Bildung/Verwendung\, AG-Gründung mit Agio\, Privat
+ konto EU\, Kontenarten
 DESCRIPTION:Abgrenzungen & Rückstellungen · Marchzins (Monate seit letzte
  m Zinstermin) · Rabatte an Kunden = Warenertrag an PRA · Rückstellung: 
- Rechnung erhalten = an VerL+L\n\nSo lernen: Aufgaben aus dem Leimgruber zu
- erst ohne Lösung lösen\, dann korrigieren. Jeden Fehler in die Fehlerlis
- te schreiben.\n\nLernziel nachher im Tracker abhaken.
+ Rechnung erhalten = an VerL+L · Standortbestimmung-Fehler (von 16.12.): R
+ ückstellungen Bildung/Verwendung\, AG-Gründung mit Agio\, Privatkonto EU
+ \, Kontenarten\n\nSo lernen: Aufgaben aus dem Leimgruber zuerst ohne Lösu
+ ng lösen\, dann korrigieren. Jeden Fehler in die Fehlerliste schreiben.\n
+ \nLernziel nachher im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
-UID:f5b74ccb67387af95d312b48b2ce13a4@lernplan-hs26
+UID:a0f99f6629aef684df457246f86cdd6e@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261223T133000
 DTEND;TZID=Europe/Zurich:20261223T143000
-SUMMARY:Lernen kbwl: Unternehmen\, Modell\, Strategie
-DESCRIPTION:Unternehmen\, Modell\, Strategie\n\nSo lernen: Aufgaben/formati
- ve Tests lösen\; Begriffe laut in eigenen Worten erklären (keine Karteik
- arten).\n\nLernziel nachher im Tracker abhaken.
+SUMMARY:Lernen kbwl: Versicherungen & Risk Management (von 18.12.)
+DESCRIPTION:Versicherungen & Risk Management (von 18.12.)\n\nSo lernen: Auf
+ gaben/formative Tests lösen\; Begriffe laut in eigenen Worten erklären (
+ keine Karteikarten).\n\nLernziel nachher im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
 UID:f3994edbf9ce84145ff5a002d714ac0b@lernplan-hs26
@@ -1644,14 +1383,14 @@ DESCRIPTION:333 Fragen Nr. 201–234 (Kap. 8 Price Teil 2\, Kap. 9 Place)\n
  aken.
 END:VEVENT
 BEGIN:VEVENT
-UID:18bf7cf2dfce0cec0aee5ee7d01a4052@lernplan-hs26
+UID:4cffb60455c3934d052435bf99f6970b@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20261230T144500
 DTEND;TZID=Europe/Zurich:20261230T154500
-SUMMARY:Lernen Flex: Flex-Block
-DESCRIPTION:Flex-Block\n\nSo lernen: Flex-Block: Fach mit dem grössten Rü
- ckstand laut Tracker (Empfehlung oben im Tracker).\n\nLernziel nachher im 
- Tracker abhaken.
+SUMMARY:Lernen kbwl: Formativen BWL-Test lösen & korrigieren (von 18.12.)
+DESCRIPTION:Formativen BWL-Test lösen & korrigieren (von 18.12.)\n\nSo ler
+ nen: Aufgaben/formative Tests lösen\; Begriffe laut in eigenen Worten erk
+ lären (keine Karteikarten).\n\nLernziel nachher im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
 UID:eb146eb2aedfc644627efdc9b9ba55f9@lernplan-hs26
@@ -1675,14 +1414,16 @@ DESCRIPTION:Buchführungsvorschriften & stille Reserven\n\nSo lernen: Aufga
  ken.
 END:VEVENT
 BEGIN:VEVENT
-UID:878fceba0168109796852d9002d1f8b3@lernplan-hs26
+UID:ba1eb0a7ee2d9a9f1205c80614e95f31@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20270104T110000
 DTEND;TZID=Europe/Zurich:20270104T120000
-SUMMARY:Lernen kbwl: Banken\, Wertpapiere\, Börse
-DESCRIPTION:Banken\, Wertpapiere\, Börse\n\nSo lernen: Aufgaben/formative 
- Tests lösen\; Begriffe laut in eigenen Worten erklären (keine Karteikart
- en).\n\nLernziel nachher im Tracker abhaken.
+SUMMARY:Lernen kbwl: Banken\, Wertpapiere\, Börse · Banken-Mini (von 18.1
+ 2.): aktiv/passiv/indifferent · 4 Zinsfaktoren · Hypothekenrechnung
+DESCRIPTION:Banken\, Wertpapiere\, Börse · Banken-Mini (von 18.12.): akti
+ v/passiv/indifferent · 4 Zinsfaktoren · Hypothekenrechnung\n\nSo lernen:
+  Aufgaben/formative Tests lösen\; Begriffe laut in eigenen Worten erklär
+ en (keine Karteikarten).\n\nLernziel nachher im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
 UID:f36f08cfe83d314759b0deeddeb013ec@lernplan-hs26
@@ -1716,14 +1457,16 @@ DESCRIPTION:Formative Prüfungen 1–3 nochmals lösen\n\nSo lernen: Aufgab
  en.
 END:VEVENT
 BEGIN:VEVENT
-UID:822e52df9ae59cafb3a566cb04e1011a@lernplan-hs26
+UID:bce36929b8f5c2ab1c193d5345867e27@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20270105T094500
 DTEND;TZID=Europe/Zurich:20270105T104500
-SUMMARY:Lernen kbwl: Versicherungen
-DESCRIPTION:Versicherungen\n\nSo lernen: Aufgaben/formative Tests lösen\; 
- Begriffe laut in eigenen Worten erklären (keine Karteikarten).\n\nLernzie
- l nachher im Tracker abhaken.
+SUMMARY:Lernen kbwl: Unternehmen\, Modell\, Strategie (von 23.12.) + Versic
+ herungen kurz repetieren
+DESCRIPTION:Unternehmen\, Modell\, Strategie (von 23.12.) + Versicherungen 
+ kurz repetieren\n\nSo lernen: Aufgaben/formative Tests lösen\; Begriffe l
+ aut in eigenen Worten erklären (keine Karteikarten).\n\nLernziel nachher 
+ im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
 UID:3e9894e772b7bb7e4ba3f5fa183687fc@lernplan-hs26
@@ -1827,14 +1570,16 @@ DESCRIPTION:333 Fragen Nr. 267–297 (Kap. 10 Promotion\, Teil 2)\n\nSo ler
  ieder. Ca. 30 Fragen pro Block.\n\nLernziel nachher im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
-UID:944b419836cbf766458bf8ec90ed1a15@lernplan-hs26
+UID:fb0d56f298c5713c63711512f6e077dc@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20270107T083000
 DTEND;TZID=Europe/Zurich:20270107T093000
-SUMMARY:Lernen kbwl: Steuern rechnen
-DESCRIPTION:Steuern rechnen\n\nSo lernen: Aufgaben/formative Tests lösen\;
-  Begriffe laut in eigenen Worten erklären (keine Karteikarten).\n\nLernzi
- el nachher im Tracker abhaken.
+SUMMARY:Lernen kbwl: Steuern rechnen (inkl. Vorlesung 17.12. nachbereiten\,
+  von 18.12.)
+DESCRIPTION:Steuern rechnen (inkl. Vorlesung 17.12. nachbereiten\, von 18.1
+ 2.)\n\nSo lernen: Aufgaben/formative Tests lösen\; Begriffe laut in eigen
+ en Worten erklären (keine Karteikarten).\n\nLernziel nachher im Tracker a
+ bhaken.
 END:VEVENT
 BEGIN:VEVENT
 UID:e699b73709074e268455c82452158326@lernplan-hs26
@@ -1921,14 +1666,18 @@ DESCRIPTION:Legal Audit & LRM wiederholen\n\nSo lernen: Fall lösen mit OR/
  Unterricht nutzen.\n\nLernziel nachher im Tracker abhaken.
 END:VEVENT
 BEGIN:VEVENT
-UID:46eb6fdd37b43d5a7f8454177a35d1d6@lernplan-hs26
+UID:24d0fff25130b3170d9678d92c85f124@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;TZID=Europe/Zurich:20270108T144500
 DTEND;TZID=Europe/Zurich:20270108T154500
-SUMMARY:Lernen Flex: Flex-Block
-DESCRIPTION:Flex-Block\n\nSo lernen: Flex-Block: Fach mit dem grössten Rü
- ckstand laut Tracker (Empfehlung oben im Tracker).\n\nLernziel nachher im 
- Tracker abhaken.
+SUMMARY:Lernen mkt: 333 Fragen Nr. 78–107 (Kap. 4 Marktforschung\, von 21
+ .12.)
+DESCRIPTION:333 Fragen Nr. 78–107 (Kap. 4 Marktforschung\, von 21.12.)\n\
+ nSo lernen: 333 Fragen: Frage in Teil I lesen\, Antwort laut oder stichwor
+ tartig selbst formulieren\, erst dann in Teil II vergleichen. Falsche oder
+  unsichere Fragen-Nummern notieren (Fehlerliste) – die kommen im 2. Durc
+ hgang wieder. Ca. 30 Fragen pro Block.\n\nLernziel nachher im Tracker abha
+ ken.
 END:VEVENT
 BEGIN:VEVENT
 UID:c76e46ec160a98e93d66c873299c127f@lernplan-hs26
@@ -2810,17 +2559,16 @@ DESCRIPTION:To-do:\n☐ Kalt AG: eigenen Teil fertigstellen (Bewertungsrast
  oraus = Ertrag an PRA) nochmals lösen
 END:VEVENT
 BEGIN:VEVENT
-UID:c4116d8db95912179ec44827ea356a57@lernplan-hs26
+UID:6060fe2b5c318f00f22e63e9749e4cec@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:Ziel Nachholtag: Ich bin bereit für FP3 Rechnungswesen und die 2. 
- formative Prüfung Informatik heute Abend.
-DESCRIPTION:To-do:\n☐ Geldflussrechnung (Folien krw10\, Übung Fussballve
- rein) + mehrstufige ER kurz repetieren\n☐ Kalt AG: letzter Durchlauf lau
- t\, allein\n☐ 2. formative Prüfung vorbereiten (heute Abend)\n☐ Subne
- tting-Repetition (von 9.12.): 5 Schritte · 10.0.5.200/27 · uebungsaufgab
- en_IP_1–3 ohne Lösung
+SUMMARY:Ziel Nachholtag: Kalt AG ✓ – Rest verschoben (Neuplanung 21.12.
+ ).
+DESCRIPTION:To-do:\n☐ Kalt AG letzter Durchlauf ✓\n☐ Geldfluss → Mo
+  21.12. · Datenbanken → Mo 21.12. · Subnetting → Di 22.12. · FP2 Se
+ rie 2 → Di 22.12. · Standortbestimmung-Fehler → Mi 23.12. · FP-Vorbe
+ reitung entfällt
 END:VEVENT
 BEGIN:VEVENT
 UID:07d620b743094fdf9841b7bf3908f4ed@lernplan-hs26
@@ -2833,18 +2581,14 @@ DESCRIPTION:To-do:\n☐ Kalt AG: Stichworte einmal durchgehen\, Technik-Che
  ck
 END:VEVENT
 BEGIN:VEVENT
-UID:af7aa7bb5ca3d508a886d1569730220f@lernplan-hs26
+UID:8961c310986acf698e56513e062f0647@lernplan-hs26
 DTSTAMP:20261023T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-SUMMARY:Ziel Konvergenz BWL: Ich kann Versicherungen\, Steuern und Banken e
- rklären und habe den formativen BWL-Test gelöst.
-DESCRIPTION:To-do:\n☐ Versicherungen & Risk Management\n☐ Steuern rechn
- en (Vorlesung von gestern nachbereiten)\n☐ Nachholen vom 15.11.: formati
- ven BWL-Test lösen & korrigieren\n☐ Banken-Mini-Repetition: aktiv/passi
- v/indifferent · 4 Zinsfaktoren · Hypothekenrechnung (Zins auf Hypotheken
- betrag!)\n☐ Falls keine Schicht: 333 Fragen Nr. 1–52 (von 11.12.)\, Fe
- hler notieren\n☐ Falls keine Schicht: Struktogramme lesen & zeichnen (vo
- n 16.12.)
+SUMMARY:Ziel Konvergenz BWL: Nicht gemacht – verschoben (Neuplanung 21.12
+ .).
+DESCRIPTION:To-do:\n☐ Versicherungen → Mi 23.12. · Steuern → Do 7.1.
+  · BWL-Test → Mi 30.12. · Banken-Mini → Mo 4.1. · 333 Fragen 1–52
+  → Mo 21.12. · Struktogramme → Di 5.1.
 END:VEVENT
 END:VCALENDAR
